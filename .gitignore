@@ -1,0 +1,7 @@
+# Never commit local API keys, admin auth hashes, env files, or backups to GitHub
+.env
+data/config.json
+data/auth.json
+backup_before_*/
+__pycache__/
+*.pyc
