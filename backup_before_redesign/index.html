@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Study Guru — Software Engineering (Unit 1–6)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+</head>
+<body>
+  <header class="topbar no-print">
+    <div class="brand">
+      <span class="brand-badge">AI</span>
+      <div>
+        <h1>AI Study Guru</h1>
+        <p class="subtitle">Software Engineering • सॉफ़्टवेयर इंजीनियरिंग (Free &amp; Open Source)</p>
+      </div>
+    </div>
+
+    <div class="topbar-actions">
+      <label class="select-wrap" for="subjectSelect">
+        <span>Subject:</span>
+        <select id="subjectSelect"></select>
+      </label>
+
+      <label class="select-wrap" for="langSelect">
+        <span>Language:</span>
+        <select id="langSelect">
+          <option value="bilingual">Hindi + English (दोनों)</option>
+          <option value="en">English Only</option>
+          <option value="hi">हिन्दी (Hindi)</option>
+        </select>
+      </label>
+
+      <button id="toggleAdminBtn" class="btn btn-outline" type="button">
+        Admin Mode: OFF
+      </button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar no-print" aria-label="Units Navigation">
+      <div class="sidebar-header">
+        <h2>Units (1 – 6)</h2>
+        <span id="syllabusProgress" class="pill pill-warn">0 / 6 Ready</span>
+      </div>
+      <nav id="unitNav" class="unit-nav"></nav>
+
+      <div class="sidebar-note">
+        <strong>Free Tier &amp; Accuracy Rule:</strong>
+        <p>Uses Gemini Free Tier only. Generated notes are saved locally so you never waste API quota, and AI-predicted questions are strictly separated from verified PYQs.</p>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <section id="statusBanner" class="banner banner-info no-print"></section>
+
+      <!-- Admin: Gemini Free Tier Setup -->
+      <section id="geminiSetupCard" class="card admin-card hidden no-print">
+        <div class="admin-header">
+          <div>
+            <span class="pill pill-admin">Gemini Free Tier Setup</span>
+            <h3>Connect Free Gemini API Key</h3>
+            <p class="muted">
+              Get a free API key from Google AI Studio (<code>aistudio.google.com</code>) without enabling billing. Saved locally in <code>data/config.json</code>.
+            </p>
+          </div>
+          <span id="apiKeyStatusBadge" class="pill pill-warn">Not Configured</span>
+        </div>
+
+        <form id="configForm" class="admin-form inline-grid">
+          <div class="form-row">
+            <label for="geminiKeyInput">Gemini Free Tier API Key</label>
+            <input id="geminiKeyInput" type="password" placeholder="Paste your free Gemini API key..." />
+          </div>
+
+          <div class="form-row">
+            <label for="geminiModelSelect">Free Tier Model</label>
+            <select id="geminiModelSelect">
+              <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (Recommended Free Tier)</option>
+              <option value="gemini-3.5-flash">gemini-3.5-flash (Free Tier)</option>
+              <option value="gemini-2.5-flash-lite">gemini-2.5-flash-lite (Free Tier)</option>
+            </select>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Save Free API Config</button>
+            <span id="configFeedback" class="save-feedback" role="status"></span>
+          </div>
+        </form>
+      </section>
+
+      <!-- Unit Overview & Topic List -->
+      <section id="unitOverview" class="card no-print">
+        <div class="unit-header">
+          <div>
+            <span id="unitBadge" class="pill">Unit 1</span>
+            <h2 id="unitTitle">Loading...</h2>
+            <p id="unitTitleHi" class="hindi-sub"></p>
+          </div>
+          <div class="unit-header-right">
+            <span id="unitStatusBadge" class="pill"></span>
+          </div>
+        </div>
+
+        <div id="incompleteNotice" class="alert-box hidden"></div>
+
+        <div id="topicsSection">
+          <div class="section-top-row">
+            <h3>Official Syllabus Topics (आधिकारिक सिलेबस विषय)</h3>
+            <div class="gen-btn-group">
+              <button id="generateNextBtn" class="btn btn-primary hidden" type="button">
+                Generate Next Pending Topic
+              </button>
+              <button id="generateSeqBtn" class="btn btn-outline hidden" type="button">
+                Generate All Pending (Step-by-Step)
+              </button>
+            </div>
+          </div>
+          <div id="unitProgressStats" class="progress-stats"></div>
+          <p id="generationProgressMsg" class="muted"></p>
+          <ul id="topicList" class="topic-list"></ul>
+        </div>
+      </section>
+
+      <!-- Selected Topic Study Material Workspace -->
+      <section id="topicWorkspace" class="card hidden">
+        <div class="workspace-header">
+          <div>
+            <span id="topicMaterialBadge" class="pill pill-info">Topic Study Material</span>
+            <h2 id="selectedTopicTitle"></h2>
+          </div>
+
+          <div class="workspace-actions no-print">
+            <button id="markCompletedBtn" class="btn btn-outline hidden" type="button">
+              Mark Completed
+            </button>
+            <button id="downloadPdfBtn" class="btn btn-outline hidden" type="button">
+              Download PDF
+            </button>
+            <button id="generateTopicBtn" class="btn btn-primary hidden" type="button">
+              Generate with Gemini Free Tier
+            </button>
+          </div>
+        </div>
+
+        <!-- Professional Indian Voice Settings Panel -->
+        <div id="voicePanel" class="voice-panel hidden no-print">
+          <div class="admin-header">
+            <div>
+              <span class="pill pill-info">Indian Voice Studio (hi-IN &amp; en-IN)</span>
+              <h3>AI Voice Narration Settings</h3>
+            </div>
+            <div class="voice-btns">
+              <button id="speakBtn" class="btn btn-primary" type="button">Play Full Topic</button>
+              <button id="pauseSpeakBtn" class="btn btn-outline" type="button" disabled>Pause</button>
+              <button id="resumeSpeakBtn" class="btn btn-outline" type="button" disabled>Resume</button>
+              <button id="stopSpeakBtn" class="btn btn-outline" type="button" disabled>Stop</button>
+            </div>
+          </div>
+
+          <div class="voice-grid">
+            <div class="voice-lang-card">
+              <label for="hiVoiceSelect"><strong>Hindi (India) Voice</strong></label>
+              <div class="voice-select-row">
+                <select id="hiVoiceSelect"></select>
+                <button id="previewHiVoiceBtn" class="btn btn-outline" type="button">Preview</button>
+              </div>
+              <span id="hiVoiceInfo" class="muted"></span>
+            </div>
+
+            <div class="voice-lang-card">
+              <label for="enVoiceSelect"><strong>English (India) Voice</strong></label>
+              <div class="voice-select-row">
+                <select id="enVoiceSelect"></select>
+                <button id="previewEnVoiceBtn" class="btn btn-outline" type="button">Preview</button>
+              </div>
+              <span id="enVoiceInfo" class="muted"></span>
+            </div>
+          </div>
+
+          <div class="voice-controls-row" style="margin-top:10px;">
+            <label class="select-wrap" for="voiceLangSelect">
+              <span>Active Narration:</span>
+              <select id="voiceLangSelect">
+                <option value="hi-IN">हिन्दी (Hindi — hi-IN)</option>
+                <option value="en-IN">English (en-IN)</option>
+              </select>
+            </label>
+            <label class="select-wrap" for="voiceRateInput">
+              <span>Speed (<span id="voiceRateVal">1x</span>):</span>
+              <input id="voiceRateInput" type="range" min="0.5" max="4" step="0.25" value="1" />
+            </label>
+            <label class="select-wrap" for="voiceVolInput">
+              <span>Volume (<span id="voiceVolVal">100%</span>):</span>
+              <input id="voiceVolInput" type="range" min="0" max="1" step="0.1" value="1" />
+            </label>
+          </div>
+          <div id="voiceStatusMsg" class="muted voice-status"></div>
+        </div>
+
+        <!-- Professional Topic-wise YouTube / MX-Style Video Player -->
+        <div id="videoLectureSection" class="video-panel hidden no-print">
+          <div class="video-topbar">
+            <div>
+              <span class="pill pill-info">Interactive Teaching Lecture</span>
+              <h3 id="videoLectureTitle" style="margin:4px 0 0;">Topic Video Lecture</h3>
+            </div>
+            <div class="video-top-actions">
+              <button id="audioOnlyBtn" class="btn btn-outline btn-sm" type="button">Audio-Only</button>
+              <button id="minimizePlayerBtn" class="btn btn-outline btn-sm" type="button">Minimize</button>
+              <button id="expandPlayerBtn" class="btn btn-outline btn-sm" type="button">Expand</button>
+            </div>
+          </div>
+
+          <div id="videoStage" class="video-stage">
+            <canvas id="lectureCanvas" width="1920" height="1080"></canvas>
+
+            <!-- Touch & Mouse Gesture Layer -->
+            <div id="gestureLayer" class="gesture-layer" aria-label="Video Gesture Area"></div>
+
+            <!-- Temporary MX-Style Gesture HUD -->
+            <div id="gestureHud" class="gesture-hud hidden"></div>
+
+            <div id="audioOnlyOverlay" class="audio-only-overlay hidden">
+              <div class="audio-only-badge">Audio-Only Listening Mode</div>
+              <p id="audioOnlyChapterText">Listening to topic narration...</p>
+            </div>
+
+            <!-- Subtitles above bottom overlay -->
+            <div id="videoSubtitle" class="video-subtitle-overlay">Press Play to start the interactive topic lecture.</div>
+
+            <!-- Auto-hiding YouTube-Style Bottom Overlay Controls -->
+            <div id="playerOverlayControls" class="player-overlay-controls">
+              <div class="timeline-row">
+                <input id="seekTimeline" class="seek-timeline" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek timeline" />
+              </div>
+              <div class="overlay-btn-row">
+                <div class="overlay-left">
+                  <button id="videoPlayBtn" class="ov-btn" type="button" title="Play (Space)">▶</button>
+                  <button id="videoPauseBtn" class="ov-btn hidden" type="button" title="Pause (Space)">⏸</button>
+                  <button id="videoRestartBtn" class="ov-btn" type="button" title="Restart">↺</button>
+                  <button id="muteBtn" class="ov-btn" type="button" title="Mute / Unmute">🔊</button>
+                  <input id="overlayVolSlider" class="ov-vol" type="range" min="0" max="1" step="0.05" value="1" aria-label="Volume" />
+                  <span id="timeDisplay" class="time-display">00:00 / 00:00</span>
+                  <span id="slideCounter" class="ov-pill">Ch 1/1</span>
+                </div>
+                <div class="overlay-right">
+                  <button id="videoResumeBtn" class="ov-btn ov-text hidden" type="button">Resume</button>
+                  <button id="zoomOutBtn" class="ov-btn ov-text" type="button" title="Zoom Out">-</button>
+                  <button id="zoomResetBtn" class="ov-btn ov-text" type="button" title="Reset Zoom">100%</button>
+                  <button id="zoomInBtn" class="ov-btn ov-text" type="button" title="Zoom In">+</button>
+                  <button id="pipBtn" class="ov-btn ov-text" type="button" title="Picture-in-Picture">PiP</button>
+                  <button id="playerSettingsBtn" class="ov-btn" type="button" title="Settings">⚙️</button>
+                  <button id="fullscreenBtn" class="ov-btn" type="button" title="Full Screen (F)">⛶</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Corner Settings Menu -->
+            <div id="playerSettingsMenu" class="player-settings-menu hidden">
+              <div class="settings-menu-header">
+                <strong>Video Settings</strong>
+                <button id="closeSettingsBtn" type="button" class="btn btn-outline btn-sm">✕</button>
+              </div>
+              <div class="settings-grid">
+                <label>Narration Language
+                  <select id="videoLangSelect">
+                    <option value="hi-IN">हिन्दी (Hindi — hi-IN)</option>
+                    <option value="en-IN">English (en-IN)</option>
+                  </select>
+                </label>
+                <label>Voice
+                  <select id="settingsVoiceSelect"></select>
+                </label>
+                <label>Video Quality
+                  <select id="videoQualitySelect">
+                    <option value="720p">720p HD (1280×720)</option>
+                    <option value="1080p" selected>1080p Full HD (1920×1080)</option>
+                    <option value="1440p">1440p 2K (2560×1440)</option>
+                    <option value="2160p">2160p 4K (3840×2160)</option>
+                  </select>
+                </label>
+                <label>Playback Speed
+                  <select id="videoSpeedSelect">
+                    <option value="0.5">0.5x</option>
+                    <option value="0.75">0.75x</option>
+                    <option value="1" selected>1x (Normal)</option>
+                    <option value="1.25">1.25x</option>
+                    <option value="1.5">1.5x</option>
+                    <option value="2">2x</option>
+                    <option value="3">3x</option>
+                    <option value="4">4x</option>
+                  </select>
+                </label>
+                <label>Subtitles
+                  <select id="subtitleToggleSelect">
+                    <option value="on" selected>ON</option>
+                    <option value="off">OFF</option>
+                  </select>
+                </label>
+                <label>Subtitle Language
+                  <select id="subtitleLangSelect">
+                    <option value="both" selected>Hindi + English</option>
+                    <option value="hi">Hindi Only</option>
+                    <option value="en">English Only</option>
+                  </select>
+                </label>
+                <label>Download Format
+                  <select id="videoFormatSelect"></select>
+                </label>
+                <div class="settings-btn-row">
+                  <button id="settingsPreviewVoiceBtn" class="btn btn-outline btn-sm" type="button">Preview Voice</button>
+                  <button id="settingsFullscreenBtn" class="btn btn-outline btn-sm" type="button">Full Screen</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Compact Chapter Markers + Prev/Next Topic Navigation -->
+          <div class="compact-below-player">
+            <div id="chapterMarkers" class="chapter-markers"></div>
+            <div class="topic-nav-compact">
+              <button id="prevTopicNavBtn" class="btn btn-outline btn-sm" type="button">← Previous Topic</button>
+              <button id="videoPrevBtn" class="btn btn-outline btn-sm" type="button">Prev Chapter</button>
+              <button id="videoNextBtn" class="btn btn-outline btn-sm" type="button">Next Chapter</button>
+              <button id="nextTopicNavBtn" class="btn btn-outline btn-sm" type="button">Next Topic →</button>
+            </div>
+          </div>
+
+          <!-- Video Download Bar -->
+          <div class="download-bar">
+            <strong>Download Video:</strong>
+            <select id="downloadResSelect">
+              <option value="720p">720p HD</option>
+              <option value="1080p" selected>1080p Full HD</option>
+              <option value="1440p">1440p (2K)</option>
+              <option value="2160p">2160p (4K)</option>
+            </select>
+            <select id="downloadFormatSelect"></select>
+            <button id="videoExportBtn" class="btn btn-primary btn-sm" type="button">Start Recording &amp; Download</button>
+            <button id="stopExportBtn" class="btn btn-outline btn-sm hidden" type="button">Stop &amp; Save Now</button>
+            <span id="downloadProgressInfo" class="muted"></span>
+          </div>
+
+          <div id="videoStatusMsg" class="muted voice-status"></div>
+          <p class="muted" style="margin-top:6px; font-size:0.8rem;">
+            <strong>Gestures &amp; Shortcuts:</strong> Double-tap Left/Right = -10s/+10s • Swipe Left/Right = Seek • Vertical Swipe Left/Right = Brightness/Volume • Double-click = Fullscreen • <code>Space</code> Play/Pause.
+            <br/><strong>Export Note:</strong> Browser security prevents capturing OS <code>speechSynthesis</code> audio directly into <code>MediaRecorder</code>, so exported video files contain HD slides, diagram zoom/highlights, and subtitles (video-only).
+          </p>
+        </div>
+
+        <div id="topicContentArea" class="topic-content"></div>
+
+        <!-- Admin Review & Publish Panel -->
+        <div id="adminReviewPanel" class="review-box hidden no-print">
+          <div class="admin-header">
+            <div>
+              <span class="pill pill-admin">Admin Review Before Publishing</span>
+              <h3>Review, Edit &amp; Add Verified PYQs</h3>
+              <p class="muted">Review the AI-generated draft below. You can edit explanations, add real verified Previous-Year Questions, and publish for students.</p>
+            </div>
+          </div>
+
+          <form id="reviewForm" class="admin-form">
+            <div class="form-row">
+              <label for="reviewDefEn">Definition (English)</label>
+              <textarea id="reviewDefEn" rows="2"></textarea>
+            </div>
+            <div class="form-row">
+              <label for="reviewDefHi">Definition (Hindi)</label>
+              <textarea id="reviewDefHi" rows="2"></textarea>
+            </div>
+            <div class="form-row">
+              <label for="reviewExpEn">Detailed Explanation (English)</label>
+              <textarea id="reviewExpEn" rows="4"></textarea>
+            </div>
+            <div class="form-row">
+              <label for="reviewExpHi">Detailed Explanation (Hindi)</label>
+              <textarea id="reviewExpHi" rows="4"></textarea>
+            </div>
+            <div class="form-row">
+              <label for="reviewMermaid">Mermaid Diagram / Flowchart Code</label>
+              <textarea id="reviewMermaid" rows="4" placeholder="flowchart TD ..."></textarea>
+            </div>
+
+            <div class="pyq-editor">
+              <h4>Verified Previous-Year Questions (सत्यापित PYQs)</h4>
+              <p class="muted">Only add real exam questions you have verified from official papers. AI never invents PYQs.</p>
+              <div id="verifiedPyqEditList" class="pyq-edit-list"></div>
+              <div class="pyq-add-row">
+                <input id="newPyqYear" type="text" placeholder="Year / Exam (e.g., 2023 Winter)" />
+                <input id="newPyqQuestion" type="text" placeholder="Enter exact verified PYQ..." />
+                <button id="addPyqBtn" type="button" class="btn btn-outline">Add Verified PYQ</button>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button id="saveDraftBtn" type="button" class="btn btn-outline">Save as Draft</button>
+              <button id="publishBtn" type="submit" class="btn btn-primary">Approve &amp; Publish</button>
+              <span id="reviewFeedback" class="save-feedback" role="status"></span>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- Admin: Syllabus Editor -->
+      <section id="adminPanel" class="card admin-card hidden no-print">
+        <div class="admin-header">
+          <div>
+            <span class="pill pill-admin">Syllabus Editor</span>
+            <h3>Edit Official Syllabus for <span id="adminUnitLabel">Unit 1</span></h3>
+            <p class="muted">Changes save directly to <code>data/syllabus.json</code>.</p>
+          </div>
+        </div>
+
+        <form id="syllabusForm" class="admin-form">
+          <div class="form-row">
+            <label for="adminUnitTitle">Official Unit Title (English)</label>
+            <input id="adminUnitTitle" type="text" required />
+          </div>
+
+          <div class="form-row">
+            <label for="adminUnitTitleHi">Unit Title (Hindi — optional)</label>
+            <input id="adminUnitTitleHi" type="text" />
+          </div>
+
+          <div class="form-row">
+            <label for="adminTopicsInput">Official Syllabus Topics (one per line)</label>
+            <textarea id="adminTopicsInput" rows="5"></textarea>
+          </div>
+
+          <div class="form-row">
+            <label for="adminUnitStatus">Unit Syllabus Status</label>
+            <select id="adminUnitStatus">
+              <option value="incomplete">Incomplete (Syllabus Pending)</option>
+              <option value="complete">Complete (Official Syllabus Verified)</option>
+            </select>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Save Unit Syllabus</button>
+            <span id="saveFeedback" class="save-feedback" role="status"></span>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="diagrams.js"></script>
+  <script src="player.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+{
+  "courseTitle": "Software Engineering",
+  "courseTitleHi": "सॉफ़्टवेयर इंजीनियरिंग",
+  "lastUpdated": "2026-12-03T17:05:02.683527+00:00",
+  "units": [
+    {
+      "id": "unit-1",
+      "number": 1,
+      "title": "Unit-1.0 Software Development Process",
+      "titleHi": "यूनिट 1.0 — सॉफ़्टवेयर डेवलपमेंट प्रोसेस",
+      "status": "complete",
+      "incompleteReason": "",
+      "topics": [
+        {
+          "id": "u1-t1",
+          "code": "1.1",
+          "title": "Type of software, need for software engineering, software engineering as layered approach, its characteristics.",
+          "status": "published"
+        },
+        {
+          "id": "u1-t2",
+          "code": "1.2",
+          "title": "Software development frame work.",
+          "status": "published"
+        },
+        {
+          "id": "u1-t3",
+          "code": "1.3",
+          "title": "Software process framework, process models: perspective process models, specialized process models.",
+          "status": "published"
+        },
+        {
+          "id": "u1-t4",
+          "code": "1.4",
+          "title": "Agile software development: agile process and its importance, extreme programming, adaptive software development, scrum, dynamics system development method (DSDM), crystal",
+          "status": "published"
+        },
+        {
+          "id": "u1-t5",
+          "code": "1.5",
+          "title": "Selection criteria for software process model.",
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "unit-2",
+      "number": 2,
+      "title": "Unit 2.0 Software Requirement Engineering",
+      "titleHi": "यूनिट 2.0 — सॉफ़्टवेयर रिक्वायरमेंट इंजीनियरिंग",
+      "status": "complete",
+      "incompleteReason": "",
+      "topics": [
+        {
+          "id": "u2-t1",
+          "code": "2.1",
+          "title": "Software engineering practices and its importance, core Principles.",
+          "status": "published"
+        },
+        {
+          "id": "u2-t2",
+          "code": "2.2",
+          "title": "Communication practices, planning practices, modeling Practices. Construction practices, software deployment (Statement and meaning of each Principles for each practice).",
+          "status": "published"
+        },
+        {
+          "id": "u2-t3",
+          "code": "2.3",
+          "title": "Requirement Engineering: Requirement gathering and Analysis, type of requirement (functional, product, organizational, external requirements) Electing requirements models, developing use cases building requirements models, requirement negotiation, validation.",
+          "status": "published"
+        },
+        {
+          "id": "u2-t4",
+          "code": "2.4",
+          "title": "Software Requirements Specification (SRS): need of SRS, Format, and its characteristic",
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "unit-3",
+      "number": 3,
+      "title": "Unit 3.0 Software Modeling and Design",
+      "titleHi": "यूनिट 3.0 — सॉफ़्टवेयर मॉडलिंग और डिज़ाइन",
+      "status": "complete",
+      "incompleteReason": "",
+      "topics": [
+        {
+          "id": "u3-t1",
+          "code": "3.1",
+          "title": "Translating requirement model into design model: data Modelling.",
+          "status": "published"
+        },
+        {
+          "id": "u3-t2",
+          "code": "3.2",
+          "title": "Analysis Modelling: Elements of Analysis model.",
+          "status": "published"
+        },
+        {
+          "id": "u3-t3",
+          "code": "3.3",
+          "title": "Design modelling: Fundamental design concept (Abstraction, Information hiding, structure, modularity, concurrency, verification, Aesthetics)",
+          "status": "published"
+        },
+        {
+          "id": "u3-t4",
+          "code": "3.4",
+          "title": "Design notations: Data Flow Diagram (DFD), Structure Flowcharts, Decision Tables.",
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "unit-4",
+      "number": 4,
+      "title": "Unit-4.0 Software Project Estimation",
+      "titleHi": "यूनिट 4.0 — सॉफ़्टवेयर प्रोजेक्ट एस्टिमेशन",
+      "status": "complete",
+      "incompleteReason": "",
+      "topics": [
+        {
+          "id": "u4-t1",
+          "code": "4.1",
+          "title": "The management spectrum-4P's",
+          "status": "published"
+        },
+        {
+          "id": "u4-t2",
+          "code": "4.2",
+          "title": "Metrics for size Estimation: Line of Code (LoC), Function Points (FP).",
+          "status": "published"
+        },
+        {
+          "id": "u4-t3",
+          "code": "4.3",
+          "title": "Project cost Estimation Approaches: Overview of Heuristic, Analytical, and Empirical Estimation.",
+          "status": "published"
+        },
+        {
+          "id": "u4-t4",
+          "code": "4.4",
+          "title": "COCOMO (Constructive Cost Model), COCOMO II.",
+          "status": "published"
+        },
+        {
+          "id": "u4-t5",
+          "code": "4.5",
+          "title": "Risk Management: Risk Identification, Risk Assessment, Risk Containment, RMMM Strategy.",
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "unit-5",
+      "number": 5,
+      "title": "Unit 5.0 Software Testing and Quality Assurance",
+      "titleHi": "यूनिट 5.0 — सॉफ़्टवेयर टेस्टिंग और क्वालिटी एश्योरेंस",
+      "status": "complete",
+      "incompleteReason": "",
+      "topics": [
+        {
+          "id": "u5-t1",
+          "code": "5.1",
+          "title": "Testing-Meaning and purpose, testing methods- Black- box and White box, level of testing-Unit testing.",
+          "status": "published"
+        },
+        {
+          "id": "u5-t2",
+          "code": "5.2",
+          "title": "Test Documentation- Test case Template, test plan, Introduction to defect Report, test summary report.",
+          "status": "published"
+        },
+        {
+          "id": "u5-t3",
+          "code": "5.3",
+          "title": "Test planning and management: Test Strategy, Test Plan, Test Estimation, Test Case Design, Test Data Preparation, Test Progress Monitoring and Reporting.",
+          "status": "published"
+        },
+        {
+          "id": "u5-t4",
+          "code": "5.4",
+          "title": "Software Quality Management vs. Software Quality Assurance. Phases of Software Quality Assurance: Planning, Activities Audit, and review.",
+          "status": "published"
+        },
+        {
+          "id": "u5-t5",
+          "code": "5.5",
+          "title": "Quality Evaluation standards: Six sigma, ISO for software, CMMI: Levels, process areas.",
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "unit-6",
+      "number": 6,
+      "title": "Unit 6.0 Software Project Management",
+      "titleHi": "यूनिट 6.0 — सॉफ़्टवेयर प्रोजेक्ट मैनेजमेंट",
+      "status": "complete",
+      "incompleteReason": "",
+      "topics": [
+        {
+          "id": "u6-t1",
+          "code": "6.1",
+          "title": "Overview of Project Management Activities, Tasks, Resources, Project Scheduling, WBS, Activity Network, CPM and PERT.",
+          "status": "published"
+        },
+        {
+          "id": "u6-t2",
+          "code": "6.2",
+          "title": "Project Tracking, Timeline Charts, Earned Value Analysis and Gantt Charts.",
+          "status": "published"
+        }
+      ]
+    }
+  ]
+}

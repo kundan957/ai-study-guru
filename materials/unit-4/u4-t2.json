@@ -1,0 +1,209 @@
+{
+  "unitId": "unit-4",
+  "unitNumber": 4,
+  "topicId": "u4-t2",
+  "topicCode": "4.2",
+  "topicTitle": "Metrics for size Estimation: Line of Code (LoC), Function Points (FP).",
+  "status": "published",
+  "verificationStatus": "Published",
+  "verificationIssues": [],
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T15:16:07.869699+00:00",
+  "updatedAt": "2026-12-03T17:01:51.212697+00:00",
+  "content": {
+    "definitionEn": "Software size estimation metrics are quantitative measures used to determine the overall size of a software product. Line of Code (LoC) measures size by counting the total number of source code instructions, whereas Function Points (FP) measure size based on the functionality delivered to the user, evaluated through inputs, outputs, inquiries, internal files, and external interfaces.",
+    "definitionHi": "सॉफ़्टवेयर आकार अनुमान मेट्रिक्स (Size Estimation Metrics) मात्रात्मक माप हैं जिनका उपयोग सॉफ़्टवेयर उत्पाद के कुल आकार को निर्धारित करने के लिए किया जाता है। LoC (Line of Code) स्रोत कोड लाइनों की कुल संख्या को गिनकर आकार मापता है, जबकि Function Points (FP) उपयोगकर्ता को प्रदान की जाने वाली कार्यक्षमता (Inputs, Outputs, Files आदि) के आधार पर आकार का आकलन करते हैं।",
+    "explanationEn": "Accurate software size estimation is crucial for predicting project cost, effort, and schedule. In software engineering, two primary metrics are used: Line of Code (LoC) and Function Points (FP).\n\nLine of Code (LoC) is a traditional metric that counts physical or logical lines of source code. While it is easy to understand and automatically countable by tools, it has major limitations. It is language-dependent (a task might take 50 lines in Python but 200 lines in Java) and penalizes efficient, concise coding. Furthermore, LoC cannot be measured effectively before coding begins.\n\nTo overcome the drawbacks of LoC, Allan Albrecht of IBM introduced Function Points (FP) in 1979. FP measures software size from a user's perspective by quantifying the functionality provided, independent of the programming language. It evaluates five major components: External Inputs (EI), External Outputs (EO), External Inquiries (EQ), Internal Logical Files (ILF), and External Interface Files (EIF). These counts are adjusted using a Value Adjustment Factor (VAF) based on 10 general system characteristics. Thus, FP can be calculated early in the requirements phase, making it highly valuable for early project planning.",
+    "explanationHi": "सॉफ़्टवेयर प्रोजेक्ट की लागत, प्रयास (Effort) और समय-सारणी (Schedule) का अनुमान लगाने के लिए सटीक आकार अनुमान बहुत महत्वपूर्ण है। सॉफ़्टवेयर इंजीनियरिंग में, दो मुख्य मेट्रिक्स का उपयोग किया जाता है: Line of Code (LoC) और Function Points (FP)।\n\nLine of Code (LoC) एक पारंपरिक मीट्रिक है जो स्रोत कोड की भौतिक या तार्किक लाइनों को गिनता है। हालांकि इसे समझना आसान है और टूल्स द्वारा स्वतः गिना जा सकता है, इसकी बड़ी सीमाएं हैं। यह भाषा पर निर्भर करता है (पायथन में जो काम 50 लाइनों में हो सकता है, वही जावा में 200 लाइनें ले सकता है)। इसके अलावा, कोडिंग शुरू होने से पहले LoC को मापा नहीं जा सकता।\n\nLoC की कमियों को दूर करने के लिए, IBM के एलन अल्ब्रेक्ट (Allan Albrecht) ने 1979 में Function Points (FP) पेश किया। FP प्रोग्रामिंग भाषा से स्वतंत्र होकर, उपयोगकर्ता के दृष्टिकोण से प्रदान की गई कार्यक्षमता को मापकर सॉफ़्टवेयर का आकार तय करता है। यह पांच प्रमुख घटकों का मूल्यांकन करता है: External Inputs (EI), External Outputs (EO), External Inquiries (EQ), Internal Logical Files (ILF), और External Interface Files (EIF)। इन्हें सिस्टम विशेषताओं (VAF) के आधार पर समायोजित किया जाता है। इस प्रकार, FP की गणना आवश्यकताओं के चरण में ही की जा सकती है।",
+    "keyConcepts": [
+      {
+        "en": "Line of Code (LoC) Metric",
+        "hi": "कोड की पंक्तियाँ (LoC) मीट्रिक"
+      },
+      {
+        "en": "Function Point (FP) Metric",
+        "hi": "फंक्शन पॉइंट (FP) मीट्रिक"
+      },
+      {
+        "en": "Language Independence",
+        "hi": "भाषा स्वतंत्रता (Language Independence)"
+      },
+      {
+        "en": "Value Adjustment Factor (VAF)",
+        "hi": "मूल्य समायोजन कारक (VAF)"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Language Dependency in LoC",
+        "en": "Writing a file-sorting algorithm requires 50 lines of code in C language, but only 10 lines in Python. The functional output is identical, showing that LoC fails to reflect true functional size across different languages.",
+        "hi": "फ़ाइल-सॉर्टिंग एल्गोरिदम लिखने के लिए C भाषा में 50 लाइनों के कोड की आवश्यकता होती है, लेकिन Python में केवल 10 लाइनों की। कार्यात्मक आउटपुट एक समान है, जो यह दर्शाता है कि LoC विभिन्न भाषाओं में वास्तविक कार्यात्मक आकार को दर्शाने में विफल रहता है।"
+      },
+      {
+        "title": "Function Point Assessment for an E-Commerce App",
+        "en": "An e-commerce mobile application is analyzed by counting its user login screen (Input), billing report (Output), product search query (Inquiry), customer database table (Internal File), and payment gateway API integration (External Interface File). These counts are combined to calculate the total Function Points.",
+        "hi": "एक ई-कॉमर्स मोबाइल एप्लिकेशन का विश्लेषण उसके यूजर लॉगिन स्क्रीन (इनपुट), बिलिंग रिपोर्ट (आउटपुट), उत्पाद खोज क्वेरी (इनक्वायरी), ग्राहक डेटाबेस टेबल (इंटरनल फ़ाइल), और पेमेंट गेटवे एपीआई एकीकरण (एक्सटर्नल इंटरफ़ेस फ़ाइल) की गणना करके किया जाता है।"
+      }
+    ],
+    "diagramType": "Function Point Analysis Workflow",
+    "diagramLayout": "flow",
+    "sourceReference": "Standard Software Engineering Convention & Albrecht Function Point Method",
+    "mermaidDiagram": "flowchart TD\n    A[Software Requirements Specification] --> B[Identify FP Components]\n    B --> C[Unadjusted Function Point Count UFP]\n    C --> D[General System Characteristics GSC]\n    D --> E[Value Adjustment Factor VAF]\n    E --> F[Final Adjusted Function Points FP]",
+    "diagramComponents": [
+      {
+        "id": "comp1",
+        "name": "Software Requirements Specification",
+        "nameHi": "सॉफ़्टवेयर आवश्यकता विनिर्देश (SRS)",
+        "roleEn": "Serves as the baseline document containing user requirements and system features.",
+        "roleHi": "यह बेसलाइन दस्तावेज़ के रूप में कार्य करता है जिसमें उपयोगकर्ता की आवश्यकताएं और सिस्टम विशेषताएं होती हैं।",
+        "exampleEn": "Project document describing login, report generation, and database interactions.",
+        "exampleHi": "लॉगिन, रिपोर्ट जनरेशन और डेटाबेस इंटरैक्शन का वर्णन करने वाला प्रोजेक्ट दस्तावेज़।",
+        "connectsTo": [
+          "Identify FP Components"
+        ]
+      },
+      {
+        "id": "comp2",
+        "name": "Identify FP Components",
+        "nameHi": "FP घटकों की पहचान करें",
+        "roleEn": "Classifies system elements into Inputs, Outputs, Inquiries, Internal Files, and Interfaces.",
+        "roleHi": "सिस्टम तत्वों को इनपुट, आउटपुट, पूछताछ, आंतरिक फ़ाइलों और इंटरफेस में वर्गीकृत करता है।",
+        "exampleEn": "Counting 5 Inputs and 3 Outputs from the SRS document.",
+        "exampleHi": "SRS दस्तावेज़ से 5 इनपुट और 3 आउटपुट गिनना।",
+        "connectsTo": [
+          "Unadjusted Function Point Count UFP"
+        ]
+      },
+      {
+        "id": "comp3",
+        "name": "Unadjusted Function Point Count UFP",
+        "nameHi": "असमायोजित फंक्शन पॉइंट गणना (UFP)",
+        "roleEn": "Computes the weighted sum of all identified function point components.",
+        "roleHi": "सभी पहचाने गए फंक्शन पॉइंट घटकों के भारित योग की गणना करता है।",
+        "exampleEn": "Calculating UFP using standard complexity weight matrices (Low, Average, High).",
+        "exampleHi": "मानक जटिलता भार मैट्रिक्स (कम, मध्यम, उच्च) का उपयोग करके UFP की गणना करना।",
+        "connectsTo": [
+          "General System Characteristics GSC"
+        ]
+      },
+      {
+        "id": "comp4",
+        "name": "Value Adjustment Factor VAF",
+        "nameHi": "मूल्य समायोजन कारक (VAF)",
+        "roleEn": "Adjusts the UFP based on 14 general system characteristics like performance and security.",
+        "roleHi": "प्रदर्शन और सुरक्षा जैसी 14 सामान्य सिस्टम विशेषताओं के आधार पर UFP को समायोजित करता है।",
+        "exampleEn": "Evaluating complexity factors on a scale of 0 to 5.",
+        "exampleHi": "0 से 5 के पैमाने पर जटिलता कारकों का मूल्यांकन करना।",
+        "connectsTo": [
+          "Final Adjusted Function Points FP"
+        ]
+      }
+    ],
+    "numericalExample": {
+      "applicable": true,
+      "problemEn": "Calculate the Unadjusted Function Point (UFP) given the following component counts and their respective average weights: External Inputs (EI) = 15 (weight 4), External Outputs (EO) = 10 (weight 5), External Inquiries (EQ) = 8 (weight 4), Internal Logical Files (ILF) = 5 (weight 10), and External Interface Files (EIF) = 3 (weight 7). Also, calculate the final Function Point (FP) if the Value Adjustment Factor (VAF) is 1.15.",
+      "problemHi": "निम्नलिखित घटक गणना और उनके औसत भार को देखते हुए Unadjusted Function Point (UFP) की गणना करें: External Inputs (EI) = 15 (भार 4), External Outputs (EO) = 10 (भार 5), External Inquiries (EQ) = 8 (भार 4), Internal Logical Files (ILF) = 5 (भार 10), और External Interface Files (EIF) = 3 (भार 7)। साथ ही, यदि Value Adjustment Factor (VAF) 1.15 है, तो अंतिम Function Point (FP) की गणना करें।",
+      "solutionSteps": [
+        "Step 1: Write down the formula for Unadjusted Function Point (UFP):\nUFP = (EI * weight) + (EO * weight) + (EQ * weight) + (ILF * weight) + (EIF * weight)",
+        "Step 2: Substitute the given values into the formula:\n- EI = 15 * 4 = 60\n- EO = 10 * 5 = 50\n- EQ = 8 * 4 = 32\n- ILF = 5 * 10 = 50\n- EIF = 3 * 7 = 21",
+        "Step 3: Sum all weighted counts to find UFP:\nUFP = 60 + 50 + 32 + 50 + 21 = 213",
+        "Step 4: Apply the Value Adjustment Factor (VAF) to calculate final FP:\nFP = UFP * VAF\nFP = 213 * 1.15 = 244.95"
+      ]
+    },
+    "shortQuestions": [
+      {
+        "question": "What is Line of Code (LoC) in software estimation?",
+        "answerEn": "LoC is a size estimation metric that counts the physical or logical lines of source code written for a software application.",
+        "answerHi": "LoC एक आकार अनुमान मीट्रिक है जो किसी सॉफ़्टवेयर एप्लिकेशन के लिए लिखे गए स्रोत कोड की भौतिक या तार्किक लाइनों को गिनता है।"
+      },
+      {
+        "question": "Why were Function Points introduced?",
+        "answerEn": "Function Points were introduced to measure software size based on user functionality, overcoming the language dependency and pre-coding measurement limitations of LoC.",
+        "answerHi": "फंक्शन पॉइंट्स को उपयोगकर्ता कार्यक्षमता के आधार पर सॉफ़्टवेयर आकार को मापने के लिए पेश किया गया था, जो LoC की भाषा निर्भरता और पूर्व-कोडिंग माप सीमाओं को दूर करता है।"
+      },
+      {
+        "question": "What are the five primary components of Function Point Analysis?",
+        "answerEn": "The five components are External Inputs (EI), External Outputs (EO), External Inquiries (EQ), Internal Logical Files (ILF), and External Interface Files (EIF).",
+        "answerHi": "पाँच घटक External Inputs (EI), External Outputs (EO), External Inquiries (EQ), Internal Logical Files (ILF), और External Interface Files (EIF) हैं।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain Line of Code (LoC) and Function Points (FP) in detail. Compare their advantages and disadvantages.",
+        "answerEn": "Line of Code (LoC) counts lines of source code. Advantages: easy to understand, automatically measurable. Disadvantages: language-dependent, penalizes concise code, cannot be used early in the lifecycle. Function Points (FP) measure functionality delivered to the user. Advantages: language-independent, can be computed from SRS requirements, user-focused. Disadvantages: subjective counting, complex calculation involving VAF.",
+        "answerHi": "Line of Code (LoC) स्रोत कोड की पंक्तियों को गिनता है। लाभ: समझने में आसान, स्वचालित रूप से मापने योग्य। हानियां: भाषा पर निर्भर, संक्षिप्त कोड को दंडित करता है, जीवन चक्र में जल्दी उपयोग नहीं किया जा सकता है। Function Points (FP) उपयोगकर्ता को दी गई कार्यक्षमता को मापते हैं। लाभ: भाषा-स्वतंत्र, SRS आवश्यकताओं से गणना की जा सकती है। हानियां: व्यक्तिपरक गिनती, VAF से जुड़ी जटिल गणना।"
+      },
+      {
+        "question": "What is Value Adjustment Factor (VAF) in Function Point Analysis? Explain how final Function Points are computed.",
+        "answerEn": "VAF is derived from 14 General System Characteristics (GSCs) that rate general application complexity such as data communications, distributed functions, performance, and heavy usage. The formula is VAF = (sum of characteristics * 0.01) + 0.65. Final Function Points are computed by multiplying the Unadjusted Function Point (UFP) by VAF: FP = UFP * VAF.",
+        "answerHi": "VAF 14 सामान्य सिस्टम विशेषताओं (GSCs) से प्राप्त होता है जो डेटा संचार, वितरित कार्य, प्रदर्शन और भारी उपयोग जैसे अनुप्रयोग जटिलता का मूल्यांकन करते हैं। इसका सूत्र VAF = (विशेषताओं का योग * 0.01) + 0.65 है। अंतिम फंक्शन पॉइंट्स की गणना Unadjusted Function Point (UFP) को VAF से गुणा करके की जाती है: FP = UFP * VAF।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which metric measures software size by counting instructions in the source code?",
+        "options": [
+          "Function Points",
+          "Line of Code (LoC)",
+          "Object Points",
+          "Value Adjustment Factor"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Line of Code (LoC) counts the physical or logical instructions or lines in the source code.",
+        "explanationHi": "Line of Code (LoC) स्रोत कोड में भौतिक या तार्किक निर्देशों या लाइनों को गिनता है।"
+      },
+      {
+        "question": "Who introduced Function Point Analysis?",
+        "options": [
+          "Barry Boehm",
+          "Roger Pressman",
+          "Allan Albrecht",
+          "Watts Humphrey"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Allan Albrecht of IBM introduced Function Point Analysis in 1979.",
+        "explanationHi": "आईबीएम के एलन अल्ब्रेक्ट (Allan Albrecht) ने 1979 में फंक्शन पॉइंट एनालिसिस की शुरुआत की थी।"
+      },
+      {
+        "question": "Which of the following is NOT a component of Function Point Analysis?",
+        "options": [
+          "External Inputs",
+          "Internal Logical Files",
+          "Source Code Lines",
+          "External Interface Files"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Source Code Lines belong to the LoC metric, not Function Point Analysis.",
+        "explanationHi": "स्रोत कोड लाइनें LoC मीट्रिक से संबंधित हैं, फंक्शन पॉइंट एनालिसिस से नहीं।"
+      },
+      {
+        "question": "What is the primary advantage of Function Points over LoC?",
+        "options": [
+          "They are language independent",
+          "They are easier to count automatically",
+          "They require zero estimation effort",
+          "They depend on the programming language used"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Function Points measure user functionality independent of the programming language used.",
+        "explanationHi": "फंक्शन पॉइंट्स उपयोग की जाने वाली प्रोग्रामिंग भाषा से स्वतंत्र रूप से उपयोगकर्ता कार्यक्षमता को मापते हैं।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Derive the difference between LoC and FP with suitable examples.",
+        "reason": "Frequently asked conceptual comparison question in university examinations."
+      },
+      {
+        "question": "Explain the 5 functional categories used in calculating Unadjusted Function Points.",
+        "reason": "Tests deep understanding of FP components (EI, EO, EQ, ILF, EIF)."
+      },
+      {
+        "question": "Numerical problem on computing FP given component counts, weights, and VAF.",
+        "reason": "Standard numerical problem regularly featured in semester assessments."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": ""
+}

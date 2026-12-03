@@ -1,0 +1,188 @@
+{
+  "unitId": "unit-3",
+  "unitNumber": 3,
+  "topicId": "u3-t3",
+  "topicCode": "3.3",
+  "topicTitle": "Design modelling: Fundamental design concept (Abstraction, Information hiding, structure, modularity, concurrency, verification, Aesthetics)",
+  "status": "published",
+  "verificationStatus": "Published",
+  "verificationIssues": [],
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T15:10:35.983444+00:00",
+  "updatedAt": "2026-12-03T17:00:48.364206+00:00",
+  "content": {
+    "definitionEn": "Design modeling consists of fundamental design concepts including abstraction, information hiding, structure, modularity, concurrency, verification, and aesthetics that guide engineers in creating a high-quality software architecture.",
+    "definitionHi": "डिज़ाइन मॉडलिंग में एब्स्ट्रक्शन, इन्फॉर्मेशन हाइडिंग, स्ट्रक्चर, मॉड्यूलरिटी, कॉनकुरेंसी, वेरिफिकेशन और एस्थेटिक्स जैसे बुनियादी डिज़ाइन कॉन्सेप्ट्स शामिल हैं जो इंजीनियरों को उच्च गुणवत्ता वाले सॉफ्टवेयर आर्किटेक्चर बनाने में मार्गदर्शन करते हैं।",
+    "explanationEn": "Design modeling is the crucial phase where software requirements are translated into a blueprint for implementing the software. Fundamental design concepts provide the philosophical and technical foundation required to manage complexity. Abstraction allows developers to focus on the core aspects of a problem while ignoring irrelevant details. Information hiding ensures that internal module details are concealed, preventing unintended side effects. Structure defines how system components are organized, while modularity breaks down a monolithic system into smaller, manageable, and independent modules.\n\nFurthermore, concurrency ensures multiple tasks execute simultaneously without interfering with one another. Verification guarantees that the design meets the specified requirements and correctness standards before coding begins. Finally, aesthetics ensures the software design is elegant, readable, and easy to maintain. Together, these principles enable developers to build scalable, robust, and maintainable software systems.",
+    "explanationHi": "डिज़ाइन मॉडलिंग वह महत्वपूर्ण चरण है जहाँ सॉफ्टवेयर आवश्यकताओं को सॉफ्टवेयर को लागू करने के लिए एक खाका (blueprint) में बदला जाता है। बुनियादी डिज़ाइन कॉन्सेप्ट्स जटिलता को प्रबंधित करने के लिए आवश्यक दार्शनिक और तकनीकी आधार प्रदान करते हैं। एब्स्ट्रक्शन डेवलपर्स को अप्रासंगिक विवरणों को नजरअंदाज करते हुए किसी समस्या के मुख्य पहलुओं पर ध्यान केंद्रित करने की अनुमति देता है। इन्फॉर्मेशन हाइडिंग यह सुनिश्चित करता है कि आंतरिक मॉड्यूल विवरण छिपे रहें, जिससे अनपेक्षित दुष्प्रभाव से बचा जा सके। स्ट्रक्चर यह परिभाषित करता है कि सिस्टम के घटक कैसे व्यवस्थित हैं, जबकि मॉड्यूलरिटी एक बड़े सिस्टम को छोटे, प्रबंधनीय और स्वतंत्र मॉड्यूल में तोड़ती है।\n\nइसके अलावा, कॉनकुरेंसी यह सुनिश्चित करती है कि कई कार्य बिना किसी रुकावट के एक साथ निष्पादित हों। वेरिफिकेशन यह गारंटी देता है कि कोडिंग शुरू होने से पहले डिज़ाइन निर्दिष्ट आवश्यकताओं और शुद्धता मानकों को पूरा करता है। अंत में, एस्थेटिक्स यह सुनिश्चित करता है कि सॉफ्टवेयर डिज़ाइन सुंदर, पठनीय और बनाए रखने में आसान हो। एक साथ मिलकर, ये सिद्धांत डेवलपर्स को स्केलेबल, मजबूत और रखरखाव योग्य सॉफ्टवेयर सिस्टम बनाने में सक्षम बनाते हैं।",
+    "keyConcepts": [
+      {
+        "en": "Abstraction",
+        "hi": "अमूर्तनीकरण (Abstraction)"
+      },
+      {
+        "en": "Information Hiding",
+        "hi": "सूचना छिपाना (Information Hiding)"
+      },
+      {
+        "en": "Modularity",
+        "hi": "मॉड्यूलरिटी (Modularity)"
+      },
+      {
+        "en": "Concurrency",
+        "hi": "समवर्तीता (Concurrency)"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "E-Commerce Payment Gateway Abstraction",
+        "en": "An e-commerce checkout page uses abstraction to present a simple 'Pay Now' button to the user, hiding complex underlying banking APIs, encryption protocols, and database transactions.",
+        "hi": "एक ई-कॉमर्स चेकआउट पेज उपयोगकर्ता को एक साधारण 'पे नाउ' बटन दिखाने के लिए एब्स्ट्रक्शन का उपयोग करता है, जो अंतर्निहित बैंकिंग एपीआई, एन्क्रिप्शन प्रोटोकॉल और डेटाबेस लेनदेन को छुपाता है।"
+      },
+      {
+        "title": "Banking System Modularity",
+        "en": "A banking application is broken down into separate modules such as Account Management, Loan Processing, ATM Interface, and Fraud Detection, allowing teams to work independently.",
+        "hi": "एक बैंकिंग एप्लिकेशन को अकाउंट मैनेजमेंट, लोन प्रोसेसिंग, एटीएम इंटरफेस और फ्रॉड डिटेक्शन जैसे अलग-अलग मॉड्यूल में बांटा गया है, जिससे टीमें स्वतंत्र रूप से काम कर सकती हैं।"
+      }
+    ],
+    "diagramType": "Fundamental Design Concepts Hierarchy",
+    "diagramLayout": "flow",
+    "sourceReference": "Standard Software Engineering Convention",
+    "mermaidDiagram": "graph TD\n    DesignModeling[Design Modeling and Concepts] --> Abstraction[Abstraction]\n    DesignModeling --> InformationHiding[Information Hiding]\n    DesignModeling --> Modularity[Modularity]\n    DesignModeling --> Concurrency[Concurrency]\n    DesignModeling --> Verification[Verification]",
+    "diagramComponents": [
+      {
+        "id": "comp1",
+        "name": "Software Abstraction",
+        "nameHi": "सॉफ्टवेयर एब्स्ट्रक्शन",
+        "roleEn": "Hides irrelevant details and highlights essential features.",
+        "roleHi": "अप्रासंगिक विवरणों को छुपाता है और आवश्यक सुविधाओं को उजागर करता है।",
+        "exampleEn": "Using high-level function calls instead of raw machine code.",
+        "exampleHi": "रॉ मशीन कोड के बजाय उच्च-स्तरीय फ़ंक्शन कॉल का उपयोग करना।",
+        "connectsTo": [
+          "Information Hiding"
+        ]
+      },
+      {
+        "id": "comp2",
+        "name": "Information Hiding",
+        "nameHi": "इन्फॉर्मेशन हाइडिंग",
+        "roleEn": "Restricts access to internal data structures within a module.",
+        "roleHi": "मॉड्यूल के भीतर आंतरिक डेटा संरचनाओं तक पहुंच को प्रतिबंधित करता है।",
+        "exampleEn": "Making variables private and accessible only via getter/setter methods.",
+        "exampleHi": "चरों को निजी बनाना और केवल गेटर/सेटर विधियों के माध्यम से सुलभ करना।",
+        "connectsTo": [
+          "Modularity"
+        ]
+      },
+      {
+        "id": "comp3",
+        "name": "Modularity",
+        "nameHi": "मॉड्यूलरिटी",
+        "roleEn": "Divides software into distinct, named, and addressable components.",
+        "roleHi": "सॉफ्टवेयर को अलग, नामित और संबोधित करने योग्य घटकों में विभाजित करता है।",
+        "exampleEn": "Separating GUI logic from business logic.",
+        "exampleHi": "जीयूआई लॉजिक को बिजनेस लॉजिक से अलग करना।",
+        "connectsTo": [
+          "Concurrency"
+        ]
+      }
+    ],
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is Abstraction in software design?",
+        "answerEn": "Abstraction is the process of hiding lower-level implementation details and focusing only on the essential, high-level features of a system.",
+        "answerHi": "एब्स्ट्रक्शन निचले स्तर के कार्यान्वयन विवरण को छुपाने और केवल सिस्टम की आवश्यक, उच्च-स्तरीय सुविधाओं पर ध्यान केंद्रित करने की प्रक्रिया है।"
+      },
+      {
+        "question": "Define Information Hiding.",
+        "answerEn": "Information hiding is a design principle where internal details of a module are concealed to prevent unintended modifications and coupling.",
+        "answerHi": "इन्फॉर्मेशन हाइडिंग एक डिज़ाइन सिद्धांत है जहाँ अनपेक्षित संशोधनों और युग्मन को रोकने के लिए किसी मॉड्यूल के आंतरिक विवरण छिपाए जाते हैं।"
+      },
+      {
+        "question": "Why is Modularity important?",
+        "answerEn": "Modularity breaks complex systems into smaller, independent modules, making development, testing, and maintenance much easier.",
+        "answerHi": "मॉड्यूलरिटी जटिल प्रणालियों को छोटे, स्वतंत्र मॉड्यूल में विभाजित करती है, जिससे विकास, परीक्षण और रखरखाव बहुत आसान हो जाता है।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the fundamental design concepts in software engineering with suitable examples.",
+        "answerEn": "Software design concepts provide a framework for creating quality software. Key concepts include Abstraction (focusing on what a system does rather than how), Information Hiding (encapsulating data), Modularity (dividing software into manageable chunks), Concurrency (handling parallel execution), Structure (organizing components hierarchically), Verification (checking correctness), and Aesthetics (ensuring code readability and clean architecture). Together, these ensure robust and maintainable software.",
+        "answerHi": "सॉफ्टवेयर डिज़ाइन कॉन्सेप्ट्स गुणवत्तापूर्ण सॉफ्टवेयर बनाने के लिए एक ढांचा प्रदान करते हैं। मुख्य अवधारणाओं में एब्स्ट्रक्शन (यह किस पर ध्यान केंद्रित करता है कि सिस्टम क्या करता है, कैसे नहीं), इन्फॉर्मेशन हाइडिंग (डेटा को एनकैप्सुएट करना), मॉड्यूलरिटी (सॉफ्टवेयर को प्रबंधनीय टुकड़ों में विभाजित करना), कॉनकुरेंसी (समानांतर निष्पादन को संभालना), स्ट्रक्चर (घटकों को पदानुक्रमित रूप से व्यवस्थित करना), वेरिफिकेशन (शुद्धता की जाँच करना), और एस्थेटिक्स (कोड पठनीयता और स्वच्छ वास्तुकला सुनिश्चित करना) शामिल हैं। ये सभी मिलकर मजबूत और रखरखाव योग्य सॉफ्टवेयर सुनिश्चित करते हैं।"
+      },
+      {
+        "question": "Discuss the relationship between Information Hiding and Modularity in software design.",
+        "answerEn": "Information hiding and modularity are closely intertwined. Modularity provides the structural division of software into separate modules, while information hiding dictates that each module should conceal its internal workings from other modules. When modules hide their data and expose only a well-defined interface, coupling is minimized and independence is maximized, leading to maintainable systems.",
+        "answerHi": "इन्फॉर्मेशन हाइडिंग और मॉड्यूलरिटी आपस में घनिष्ठ रूप से जुड़े हुए हैं। मॉड्यूलरिटी सॉफ्टवेयर का अलग-अलग मॉड्यूल में संरचनात्मक विभाजन प्रदान करती है, जबकि इन्फॉर्मेशन हाइडिंग यह तय करती है कि प्रत्येक मॉड्यूल को अन्य मॉड्यूल से अपने आंतरिक कामकाज को छिपाना चाहिए। जब मॉड्यूल अपने डेटा को छिपाते हैं और केवल एक अच्छी तरह से परिभाषित इंटरफ़ेस को उजागर करते हैं, तो युग्मन (coupling) कम हो जाता है और स्वतंत्रता अधिकतम हो जाती है, जिससे रखरखाव योग्य सिस्टम बनते हैं।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which design concept refers to hiding internal details of a module?",
+        "options": [
+          "Abstraction",
+          "Information Hiding",
+          "Modularity",
+          "Concurrency"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Information hiding specifically restricts access to internal module details.",
+        "explanationHi": "इन्फॉर्मेशन हाइडिंग विशेष रूप से आंतरिक मॉड्यूल विवरण तक पहुंच को प्रतिबंधित करता है।"
+      },
+      {
+        "question": "Breaking down a large system into smaller, manageable parts is known as:",
+        "options": [
+          "Refactoring",
+          "Modularity",
+          "Coupling",
+          "Polymorphism"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Modularity is the practice of dividing a system into independent modules.",
+        "explanationHi": "मॉड्यूलरिटी किसी सिस्टम को स्वतंत्र मॉड्यूल में विभाजित करने की प्रथा है।"
+      },
+      {
+        "question": "What is the primary benefit of Abstraction in software engineering?",
+        "options": [
+          "Increases code length",
+          "Hides complexity",
+          "Slows execution",
+          "Increases coupling"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Abstraction helps manage complexity by hiding unnecessary implementation details.",
+        "explanationHi": "एब्स्ट्रक्शन अनावश्यक कार्यान्वयन विवरण को छुपाकर जटिलता को प्रबंधित करने में मदद करता है।"
+      },
+      {
+        "question": "Which concept deals with multiple independent computations happening at the same time?",
+        "options": [
+          "Verification",
+          "Concurrency",
+          "Aesthetics",
+          "Modularity"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Concurrency refers to the execution of multiple instruction sequences simultaneously.",
+        "explanationHi": "कॉनकुरेंसी एक साथ कई निर्देश अनुक्रमों के निष्पादन को संदर्भित करती है।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Explain the role of Abstraction and Information Hiding in modern software architecture.",
+        "reason": "These are foundational principles frequently asked in university examinations to test conceptual clarity."
+      },
+      {
+        "question": "How does Modularity improve software maintainability and reusability?",
+        "reason": "Modularity questions test the student's understanding of structural design benefits."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": ""
+}

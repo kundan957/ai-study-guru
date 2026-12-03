@@ -1,0 +1,146 @@
+{
+  "unitId": "unit-1",
+  "unitNumber": 1,
+  "topicId": "u1-t1",
+  "topicCode": "1.1",
+  "topicTitle": "Type of software, need for software engineering, software engineering as layered approach, its characteristics.",
+  "status": "published",
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T09:35:16.024767+00:00",
+  "updatedAt": "2026-12-03T16:57:20.408339+00:00",
+  "content": {
+    "definitionEn": "Software is a collection of programs, procedures, and documentation that performs specific tasks on a computer system. Software Engineering is an engineering branch that deals with the systematic, disciplined, and quantifiable approach to the development, operation, and maintenance of software.",
+    "definitionHi": "सॉफ्टवेयर निर्देशों, प्रोग्रामों और डेटा का एक समूह है जो कंप्यूटर सिस्टम पर विशेष कार्य करता है। सॉफ्टवेयर इंजीनियरिंग एक ऐसी इंजीनियरिंग शाखा है जो सॉफ्टवेयर के विकास, संचालन और रखरखाव के लिए एक व्यवस्थित और अनुशासित दृष्टिकोण प्रदान करती है।",
+    "explanationEn": "Software comes in various types depending on its application domain, such as System Software, Application Software, Embedded Software, and Web/Mobile Applications. As software grew larger and more complex, issues like budget overruns, delayed deliveries, and poor quality arose—commonly known as the software crisis. This created an absolute need for Software Engineering, which applies engineering principles to build reliable and efficient software.\n\nSoftware engineering is viewed as a layered approach starting with a 'Quality Focus' at the base. The foundation is 'Process', which holds everything together and enables rational management of software development. Above the process is the 'Methods', which provide technical how-tos for building software. At the top are 'Tools', which provide automated or semi-automated support for processes and methods. Key characteristics of good software include maintainability, dependability, efficiency, and usability.",
+    "explanationHi": "सॉफ्टवेयर अपने उपयोग के क्षेत्र के आधार पर विभिन्न प्रकार के होते हैं, जैसे सिस्टम सॉफ्टवेयर, एप्लीकेशन सॉफ्टवेयर, एम्बेडेड सॉफ्टवेयर और वेब/मोबाइल एप्लीकेशन। जैसे-जैसे सॉफ्टवेयर बड़े और जटिल होते गए, बजट अधिक होना, डिलीवरी में देरी और खराब गुणवत्ता जैसी समस्याएं आने लगीं, जिसे सॉफ्टवेयर संकट (Software Crisis) कहा गया। इसने सॉफ्टवेयर इंजीनियरिंग की आवश्यकता को पैदा किया, जो विश्वसनीय और कुशल सॉफ्टवेयर बनाने के लिए इंजीनियरिंग सिद्धांतों को लागू करती है।\n\nसॉफ्टवेयर इंजीनियरिंग को एक स्तरित दृष्टिकोण (Layered Approach) के रूप में देखा जाता है जिसकी नींव में 'गुणवत्ता फोकस (Quality Focus)' होता है। इसका आधार 'प्रक्रिया (Process)' है, जो सब कुछ एक साथ रखती है। प्रक्रिया के ऊपर 'विधियाँ (Methods)' हैं जो सॉफ्टवेयर बनाने के तकनीकी तरीके देती हैं। सबसे ऊपर 'टूल्स (Tools)' हैं जो प्रक्रियाओं और विधियों के लिए स्वचालित सहायता प्रदान करते हैं। अच्छे सॉफ्टवेयर की मुख्य विशेषताओं में रखरखाव की क्षमता, विश्वसनीयता, दक्षता और उपयोग में आसानी शामिल हैं।",
+    "keyConcepts": [
+      {
+        "en": "Types of Software",
+        "hi": "सॉफ्टवेयर के प्रकार"
+      },
+      {
+        "en": "Layered Approach (Process, Methods, Tools)",
+        "hi": "स्तरीय दृष्टिकोण (प्रक्रिया, विधियाँ, उपकरण)"
+      },
+      {
+        "en": "Software Crisis and Need for Engineering",
+        "hi": "सॉफ्टवेयर संकट और इंजीनियरिंग की आवश्यकता"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Application Software",
+        "en": "WhatsApp or MS Word used directly by end users on mobile phones or laptops.",
+        "hi": "व्हाट्सएप या एमएस वर्ड जिनका उपयोग अंतिम उपयोगकर्ताओं द्वारा मोबाइल या लैपटॉप पर सीधे किया जाता है।"
+      },
+      {
+        "title": "Embedded Software",
+        "en": "Software running inside a washing machine or car braking system to control hardware.",
+        "hi": "वॉशिंग मशीन या कार की ब्रेकिंग प्रणाली के अंदर हार्डवेयर को नियंत्रित करने वाला सॉफ्टवेयर।"
+      }
+    ],
+    "mermaidDiagram": "flowchart TD\n  A[Quality Focus] --> B[Process Layer]\n  B --> C[Methods Layer]\n  C --> D[Tools Layer]",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is software?",
+        "answerEn": "Software is a set of instructions, data, or programs used to operate computers and execute specific tasks.",
+        "answerHi": "सॉफ्टवेयर निर्देशों, डेटा या प्रोग्रामों का एक सेट है जिसका उपयोग कंप्यूटर को चलाने और विशिष्ट कार्य करने के लिए किया जाता है।"
+      },
+      {
+        "question": "Why is software engineering needed?",
+        "answerEn": "It is needed to manage large and complex software projects efficiently, ensuring they are delivered on time, within budget, and with high quality.",
+        "answerHi": "बड़े और जटिल सॉफ्टवेयर प्रोजेक्ट्स को कुशलतापूर्वक प्रबंधित करने के लिए इसकी आवश्यकता होती है, ताकि वे समय पर, बजट के भीतर और उच्च गुणवत्ता के साथ डिलीवर हो सकें।"
+      },
+      {
+        "question": "What are the core layers of software engineering?",
+        "answerEn": "The core layers are Quality Focus, Process, Methods, and Tools.",
+        "answerHi": "इसके मुख्य स्तर क्वालिटी फोकस, प्रोसेस, मेथड्स और टूल्स हैं।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the layered approach of software engineering with a neat description of each layer.",
+        "answerEn": "Software engineering is built on a hierarchical layered approach. 1. Quality Focus: The bedrock that supports software engineering, emphasizing continuous improvement and high standards. 2. Process: The foundation layer that defines a framework for a set of key process areas (KPAs). It holds the technology layers together. 3. Methods: Provide the technical 'how-to' for building software, covering communication, analysis, design, and testing. 4. Tools: Automated or semi-automated support for the process and methods, integrating information across systems.",
+        "answerHi": "सॉफ्टवेयर इंजीनियरिंग एक पदानुक्रमित स्तरित दृष्टिकोण पर आधारित है। 1. क्वालिटी फोकस (Quality Focus): यह आधार है जो निरंतर सुधार और उच्च मानकों पर जोर देता है। 2. प्रोसेस (Process): यह नींव की परत है जो प्रमुख प्रक्रिया क्षेत्रों के लिए एक ढांचा परिभाषित करती है। 3. मेथड्स (Methods): यह सॉफ्टवेयर बनाने के लिए तकनीकी तरीके प्रदान करते हैं, जिसमें संचार, विश्लेषण, डिजाइन और परीक्षण शामिल हैं। 4. टूल्स (Tools): यह प्रक्रिया और विधियों के लिए स्वचालित सहायता प्रदान करते हैं।"
+      },
+      {
+        "question": "What are the different types of software? Explain each with suitable examples.",
+        "answerEn": "Software is categorized into various types: 1. System Software: Manages computer hardware (e.g., Operating Systems like Windows/Linux). 2. Application Software: Solves specific user problems (e.g., MS Office, Web Browsers). 3. Embedded Software: Resides in read-only memory to control products/systems (e.g., Microwave oven controller, ABS in cars). 4. Web/Mobile Apps: Dynamic applications accessed via internet or mobile devices (e.g., Amazon, Instagram).",
+        "answerHi": "सॉफ्टवेयर को विभिन्न प्रकारों में वर्गीकृत किया गया है: 1. सिस्टम सॉफ्टवेयर: कंप्यूटर हार्डवेयर का प्रबंधन करता है (जैसे ऑपरेटिंग सिस्टम)। 2. एप्लीकेशन सॉफ्टवेयर: विशिष्ट उपयोगकर्ता समस्याओं को हल करता है (जैसे एमएस ऑफिस)। 3. एम्बेडेड सॉफ्टवेयर: उत्पादों या प्रणालियों को नियंत्रित करने के लिए मेमोरी में रहता है (जैसे माइक्रोवेव कंट्रोलर)। 4. वेब/मोबाइल ऐप्स: इंटरनेट या मोबाइल के माध्यम से उपयोग किए जाने वाले डायनेमिक एप्लीकेशन।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "What is the foundational layer of the software engineering approach?",
+        "options": [
+          "Tools",
+          "Methods",
+          "Process",
+          "Coding"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The Process layer forms the foundation that holds the technology layers together.",
+        "explanationHi": "प्रोसेस लेयर वह आधार बनाती है जो प्रौद्योगिकी परतों को एक साथ रखती है।"
+      },
+      {
+        "question": "Which of the following is an example of system software?",
+        "options": [
+          "MS Excel",
+          "Linux Operating System",
+          "WhatsApp",
+          "Video Player"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Linux is an Operating System, which falls under system software.",
+        "explanationHi": "लिनक्स एक ऑपरेटिंग सिस्टम है, जो सिस्टम सॉफ्टवेयर के अंतर्गत आता है।"
+      },
+      {
+        "question": "What was the primary reason for the emergence of software engineering?",
+        "options": [
+          "Faster hardware",
+          "Software crisis (delays, high cost, low quality)",
+          "Less internet usage",
+          "Introduction of keyboards"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Software crisis due to delayed projects and budget overruns led to the need for software engineering.",
+        "explanationHi": "विलंबित प्रोजेक्ट्स और अधिक बजट के कारण हुए सॉफ्टवेयर संकट ने सॉफ्टवेयर इंजीनियरिंग की आवश्यकता को जन्म दिया।"
+      },
+      {
+        "question": "Which layer provides automated support for software development?",
+        "options": [
+          "Process",
+          "Methods",
+          "Tools",
+          "Quality Focus"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Tools provide automated or semi-automated support for software engineering processes and methods.",
+        "explanationHi": "टूल्स सॉफ्टवेयर इंजीनियरिंग प्रक्रियाओं और विधियों के लिए स्वचालित सहायता प्रदान करते हैं।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Explain the layered nature of software engineering with a neat diagram.",
+        "reason": "Frequently asked conceptual question to test the basic structural understanding of SE."
+      },
+      {
+        "question": "Differentiate between System Software and Application Software with examples.",
+        "reason": "Very common fundamental question for first-year engineering exams."
+      },
+      {
+        "question": "What do you mean by software crisis? How does software engineering solve it?",
+        "reason": "Tests student's understanding of why software engineering is essential as a discipline."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": "",
+  "verificationStatus": "Published"
+}

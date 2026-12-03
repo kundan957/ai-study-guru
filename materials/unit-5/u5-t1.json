@@ -1,0 +1,202 @@
+{
+  "unitId": "unit-5",
+  "unitNumber": 5,
+  "topicId": "u5-t1",
+  "topicCode": "5.1",
+  "topicTitle": "Testing-Meaning and purpose, testing methods- Black- box and White box, level of testing-Unit testing.",
+  "status": "published",
+  "verificationStatus": "Published",
+  "verificationIssues": [],
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T15:21:30.866492+00:00",
+  "updatedAt": "2026-12-03T17:03:11.365437+00:00",
+  "content": {
+    "definitionEn": "Software Testing is the process of executing a program or application with the intent of finding software bugs, errors, or defects, ensuring that the system meets specified business requirements and functions correctly in the real world.",
+    "definitionHi": "सॉफ्टवेयर टेस्टिंग (Software Testing) एक ऐसा प्रोसेस है जिसमें सॉफ्टवेयर में बग्स, एरर्स या कमियों को ढूंढने के लिए प्रोग्राम को चलाया जाता है, ताकि यह सुनिश्चित हो सके कि सिस्टम सभी जरूरतों को पूरा करता है और सही ढंग से काम करता है।",
+    "explanationEn": "Software testing is a critical phase in Software Engineering that determines the quality and reliability of a product. Its main purpose is not just to find faults, but to verify that the software delivers what it promised to the end user. Testing helps in reducing maintenance costs, improving performance, and building user trust. In this section, we study two primary testing methods: Black-box testing (functional testing without looking at internal code) and White-box testing (structural testing based on internal logic). Additionally, we look at the levels of testing, starting from Unit testing, which focuses on testing individual components or functions in isolation.",
+    "explanationHi": "सॉफ्टवेयर इंजीनियरिंग में सॉफ्टवेयर टेस्टिंग एक बेहद महत्वपूर्ण चरण है जो किसी उत्पाद की गुणवत्ता और विश्वसनीयता को तय करता है। इसका मुख्य उद्देश्य केवल गलतियों को ढूंढना नहीं है, बल्कि यह जांचना है कि सॉफ्टवेयर यूजर को वही परिणाम दे रहा है जिसका वादा किया गया था। टेस्टिंग से मेंटेनेंस का खर्चा कम होता है, परफॉर्मेंस सुधरती है और यूजर का विश्वास बढ़ता है। इस खंड में हम दो मुख्य तरीकों का अध्ययन करते हैं: ब्लैक-बॉक्स टेस्टिंग (बिना कोड देखे केवल इनपुट-आउटपुट की जांच करना) और व्हाइट-बॉक्स टेस्टिंग (आंतरिक लॉजिक और कोड की संरचना को जांचना)। इसके अलावा, हम टेस्टिंग के स्तरों को देखते हैं, जिसकी शुरुआत यूनिट टेस्टिंग से होती है, जिसमें किसी सॉफ्टवेयर के सबसे छोटे हिस्से या फंक्शन की अलग से जांच की जाती है।",
+    "keyConcepts": [
+      {
+        "en": "Black-Box Testing",
+        "hi": "ब्लैक-बॉक्स टेस्टिंग"
+      },
+      {
+        "en": "White-Box Testing",
+        "hi": "व्हाइट-बॉक्स टेस्टिंग"
+      },
+      {
+        "en": "Unit Testing",
+        "hi": "यूनिट टेस्टिंग"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "ATM Login Screen Testing",
+        "en": "When testing an ATM login page, a tester inputs correct and incorrect PINs without knowing the internal database code. This is Black-box testing.",
+        "hi": "जब हम एटीएम लॉगिन पेज की टेस्टिंग करते हैं, तो टेस्टर बिना अंदर के डेटाबेस कोड को देखे सही और गलत पिन दर्ज करके परिणाम देखता है। यह ब्लैक-बॉक्स टेस्टिंग है।"
+      },
+      {
+        "title": "Calculator Function Testing",
+        "en": "A developer writes a small function to add two numbers and writes a test script to check if the function handles negative numbers correctly. This is Unit Testing.",
+        "hi": "एक डेवलपर दो संख्याओं को जोड़ने के लिए एक छोटा फंक्शन लिखता है और एक टेस्ट स्क्रिप्ट बनाता है ताकि यह जांच सके कि फंक्शन नकारात्मक संख्याओं को सही से संभालता है या नहीं। यह यूनिट टेस्टिंग है।"
+      }
+    ],
+    "diagramType": "Testing Methodology and Levels Hierarchy",
+    "diagramLayout": "flow",
+    "sourceReference": "IEEE Standard Glossary of Software Engineering Terminology",
+    "mermaidDiagram": "graph TD;\n  SoftwareTesting[Software Testing] --> BlackBox[Black-Box Testing]\n  SoftwareTesting --> WhiteBox[White-Box Testing]\n  SoftwareTesting --> Levels[Levels of Testing]\n  Levels --> UnitTesting[Unit Testing]\n  Levels --> IntegrationTesting[Integration Testing]\n  Levels --> SystemTesting[System Testing]",
+    "diagramComponents": [
+      {
+        "id": "comp1",
+        "name": "Software Testing",
+        "nameHi": "सॉफ्टवेयर टेस्टिंग",
+        "roleEn": "Overall process of verifying and validating software application quality.",
+        "roleHi": "सॉफ्टवेयर एप्लीकेशन की गुणवत्ता की जांच और सत्यापन करने की पूरी प्रक्रिया।",
+        "exampleEn": "Running test cases on an e-commerce website.",
+        "exampleHi": "ई-कॉमर्स वेबसाइट पर टेस्ट केस चलाना।",
+        "connectsTo": [
+          "Black-Box Testing",
+          "White-Box Testing",
+          "Unit Testing"
+        ]
+      },
+      {
+        "id": "comp2",
+        "name": "Black-Box Testing",
+        "nameHi": "ब्लैक-बॉक्स टेस्टिंग",
+        "roleEn": "Tests functionality based on requirements without knowing internal code structure.",
+        "roleHi": "आंतरिक कोड संरचना को जाने बिना आवश्यकताओं के आधार पर कार्यक्षमता की जांच करना।",
+        "exampleEn": "Testing a web form submission button.",
+        "exampleHi": "वेब फॉर्म सबमिशन बटन का परीक्षण करना।",
+        "connectsTo": [
+          "Levels of Testing"
+        ]
+      },
+      {
+        "id": "comp3",
+        "name": "White-Box Testing",
+        "nameHi": "व्हाइट-बॉक्स टेस्टिंग",
+        "roleEn": "Tests internal logic, code paths, and structure of the application.",
+        "roleHi": "एप्लीकेशन के आंतरिक लॉजिक, कोड पाथ और संरचना का परीक्षण करना।",
+        "exampleEn": "Checking loops and conditional statements in a function.",
+        "exampleHi": "फंक्शन में लूप्स और कंडीशनल स्टेटमेंट की जांच करना।",
+        "connectsTo": [
+          "Levels of Testing"
+        ]
+      },
+      {
+        "id": "comp4",
+        "name": "Unit Testing",
+        "nameHi": "यूनिट टेस्टिंग",
+        "roleEn": "Tests the smallest testable parts of an application (units/modules) in isolation.",
+        "roleHi": "एप्लीकेशन के सबसे छोटे परीक्षण योग्य भागों (यूनिट्स/मॉड्यूल्स) का अलग से परीक्षण करना।",
+        "exampleEn": "Testing a calculateTax() function independently.",
+        "exampleHi": "calculateTax() फंक्शन का स्वतंत्र रूप से परीक्षण करना।",
+        "connectsTo": [
+          "Integration Testing"
+        ]
+      }
+    ],
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is the primary purpose of Software Testing?",
+        "answerEn": "The primary purpose is to identify bugs, defects, and errors in the software to ensure it meets user requirements and is reliable.",
+        "answerHi": "मुख्य उद्देश्य सॉफ्टवेयर में बग्स, कमियों और त्रुटियों की पहचान करना है ताकि यह सुनिश्चित हो सके कि यह उपयोगकर्ता की आवश्यकताओं को पूरा करता है और विश्वसनीय है।"
+      },
+      {
+        "question": "Define Black-box testing.",
+        "answerEn": "Black-box testing is a method where the functionality of an application is tested without having any knowledge of the internal code or internal path structure.",
+        "answerHi": "ब्लैक-बॉक्स टेस्टिंग एक ऐसी विधि है जिसमें आंतरिक कोड या आंतरिक संरचना की जानकारी के बिना एप्लीकेशन की कार्यक्षमता का परीक्षण किया जाता है।"
+      },
+      {
+        "question": "What is Unit Testing?",
+        "answerEn": "Unit testing is the first level of testing where individual components, functions, or modules of software are tested in isolation by developers.",
+        "answerHi": "यूनिट टेस्टिंग परीक्षण का पहला स्तर है जहाँ डेवलपर्स द्वारा सॉफ्टवेयर के व्यक्तिगत घटकों, कार्यों या मॉड्यूल का अलग से परीक्षण किया जाता है।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the difference between Black-box testing and White-box testing with suitable examples.",
+        "answerEn": "Black-box testing focuses on inputs and outputs without looking at internal code, usually performed by testers. Example: Testing calculator buttons. White-box testing focuses on internal logic, code structure, paths, and loops, usually performed by developers. Example: Checking loop conditions inside a function.",
+        "answerHi": "ब्लैक-बॉक्स टेस्टिंग आंतरिक कोड को देखे बिना इनपुट और आउटपुट पर केंद्रित होती है, जिसे आमतौर पर टेस्टर करते हैं। उदाहरण: कैलकुलेटर बटन का परीक्षण। व्हाइट-बॉक्स टेस्टिंग आंतरिक लॉजिक, कोड संरचना, रास्तों और लूप्स पर केंद्रित होती है, जिसे आमतौर पर डेवलपर करते हैं। उदाहरण: एक फंक्शन के अंदर लूप की स्थिति की जांच करना।"
+      },
+      {
+        "question": "What is Unit Testing? Why is it important in software development?",
+        "answerEn": "Unit testing involves testing the smallest units of source code, such as functions or methods. It is important because it catches bugs early in the development cycle, simplifies debugging, ensures code quality, and provides documentation for how the code is expected to behave.",
+        "answerHi": "यूनिट टेस्टिंग में सोर्स कोड की सबसे छोटी इकाइयों, जैसे फंक्शन या मेथड का परीक्षण करना शामिल है। यह महत्वपूर्ण है क्योंकि यह विकास चक्र में शुरुआती दौर में बग पकड़ता है, डिबगिंग को सरल बनाता है, कोड की गुणवत्ता सुनिश्चित करता है, और कोड के अपेक्षित व्यवहार के लिए दस्तावेज़ प्रदान करता है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which testing method is also known as Glass-box testing?",
+        "options": [
+          "Black-box testing",
+          "White-box testing",
+          "Unit testing",
+          "Acceptance testing"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "White-box testing is also called glass-box or clear-box testing because the internal structure and code are visible to the tester.",
+        "explanationHi": "व्हाइट-बॉक्स टेस्टिंग को ग्लास-बॉक्स या क्लियर-बॉक्स टेस्टिंग भी कहा जाता है क्योंकि आंतरिक संरचना और कोड टेस्टर को दिखाई देते हैं।"
+      },
+      {
+        "question": "Who typically performs Unit Testing?",
+        "options": [
+          "End Users",
+          "System Analysts",
+          "Developers",
+          "Project Managers"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Unit testing is typically performed by software developers who write the code, as they understand the internal logic best.",
+        "explanationHi": "यूनिट टेस्टिंग आमतौर पर उन सॉफ्टवेयर डेवलपर्स द्वारा की जाती है जो कोड लिखते हैं, क्योंकि वे आंतरिक लॉजिक को सबसे अच्छी तरह समझते हैं।"
+      },
+      {
+        "question": "Which of the following is an example of Black-box testing technique?",
+        "options": [
+          "Statement coverage",
+          "Branch coverage",
+          "Boundary value analysis",
+          "Path testing"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Boundary value analysis is a black-box testing technique focused on testing boundary values of input domains.",
+        "explanationHi": "बाउंड्री वैल्यू एनालिसिस एक ब्लैक-बॉक्स टेस्टिंग तकनीक है जो इनपुट डोमेन के सीमा मानों का परीक्षण करने पर केंद्रित है।"
+      },
+      {
+        "question": "What is the first level of testing in software engineering?",
+        "options": [
+          "System testing",
+          "Integration testing",
+          "Unit testing",
+          "Acceptance testing"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Unit testing is the first level of software testing where individual units or modules are tested.",
+        "explanationHi": "यूनिट टेस्टिंग सॉफ्टवेयर टेस्टिंग का पहला स्तर है जहां व्यक्तिगत इकाइयों या मॉड्यूल का परीक्षण किया जाता है।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Compare Black-box and White-box testing in detail.",
+        "reason": "This is a standard theoretical question frequently asked in university examinations to check fundamental understanding."
+      },
+      {
+        "question": "Why is Unit testing considered the foundation of testing levels?",
+        "reason": "Examiners often ask this to test students' knowledge of software development lifecycles and early defect detection."
+      },
+      {
+        "question": "Explain the role of a tester in functional testing.",
+        "reason": "Helps evaluate the student's practical grasp of Black-box testing methodologies."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": ""
+}

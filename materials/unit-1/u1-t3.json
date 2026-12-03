@@ -1,0 +1,146 @@
+{
+  "unitId": "unit-1",
+  "unitNumber": 1,
+  "topicId": "u1-t3",
+  "topicCode": "1.3",
+  "topicTitle": "Software process framework, process models: perspective process models, specialized process models.",
+  "status": "published",
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T11:05:12.606811+00:00",
+  "updatedAt": "2026-12-03T16:58:02.041918+00:00",
+  "content": {
+    "definitionEn": "A software process framework establishes the foundation for a complete software engineering process by identifying a small number of framework activities that apply to all software projects, regardless of their size or complexity. Process models (Perspective and Specialized) organize these activities into distinct workflows and milestones.",
+    "definitionHi": "सॉफ्टवेयर प्रोसेस फ्रेमवर्क किसी भी सॉफ्टवेयर प्रोजेक्ट के लिए बुनियादी गतिविधियों को तय करता है, चाहे प्रोजेक्ट का आकार या जटिलता कुछ भी हो। प्रोसेस मॉडल (प्रेपेक्टिव और स्पेशलाइज्ड) इन गतिविधियों को अलग-अलग चरणों और मील के पत्थरों में व्यवस्थित करते हैं।",
+    "explanationEn": "In software engineering, a process framework acts as the structural backbone. It consists of core framework activities such as communication, planning, modeling, construction, and deployment. These activities are complemented by umbrella activities like project tracking, risk management, and quality assurance that span throughout the software lifecycle.\n\nPerspective process models (also known as prescriptive models) advocate a structured, orderly approach to software engineering. They provide a distinct set of steps and deliverables, making them predictable. Examples include the Waterfall Model, V-Model, and Incremental Process Models. On the other hand, specialized process models are designed for specific engineering domains or modern software paradigms where traditional linear approaches fall short. Examples include Component-Based Development, Formal Methods, and Aspect-Oriented Software Engineering.",
+    "explanationHi": "सॉफ्टवेयर इंजीनियरिंग में, प्रोसेस फ्रेमवर्क रीढ़ की हड्डी की तरह काम करता है। इसमें संचार (communication), योजना (planning), मॉडलिंग, निर्माण (construction) और तैनाती (deployment) जैसी मुख्य गतिविधियां शामिल होती हैं। इसके साथ ही प्रोजेक्ट ट्रैकिंग और रिस्क मैनेजमेंट जैसी अंब्रेला गतिविधियां पूरे सॉफ्टवेयर जीवनचक्र में चलती हैं।\n\nप्रेपेक्टिव प्रोसेस मॉडल (जिन्हें प्रिस्क्रिप्टिव मॉडल भी कहा जाता है) सॉफ्टवेयर इंजीनियरिंग के लिए एक संरचित दृष्टिकोण प्रदान करते हैं। इनमें चरणों और डिलीवरी का एक निश्चित क्रम होता है, जैसे कि वॉटरफॉल मॉडल, वी-मॉडल और इंक्रीमेंटल मॉडल। दूसरी ओर, स्पेशलाइज्ड प्रोसेस मॉडल विशिष्ट क्षेत्रों या आधुनिक सॉफ्टवेयर आवश्यकताओं के लिए बनाए जाते हैं जहाँ पारंपरिक तरीके काम नहीं आते, जैसे कि कंपोनेंट-आधारित विकास और फॉर्मल मेथड्स।",
+    "keyConcepts": [
+      {
+        "en": "Framework Activities",
+        "hi": "फ्रेमवर्क गतिविधियाँ (संचार, योजना, मॉडलिंग, निर्माण, तैनाती)"
+      },
+      {
+        "en": "Perspective Process Models",
+        "hi": "प्रेपेक्टिव प्रोसेस मॉडल (संरचित और अनुक्रमिक दृष्टिकोण)"
+      },
+      {
+        "en": "Specialized Process Models",
+        "hi": "स्पेशलाइज्ड प्रोसेस मॉडल (विशेष डोमेन या आधुनिक आवश्यकताओं के लिए)"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Banking System using Perspective Model",
+        "en": "Developing a core banking software where requirements are completely understood beforehand using a structured Waterfall or V-Model.",
+        "hi": "एक कोर बैंकिंग सॉफ्टवेयर विकसित करना जहाँ वॉटरफॉल या वी-मॉडल का उपयोग करके आवश्यकताओं को पहले से पूरी तरह समझ लिया जाता है।"
+      },
+      {
+        "title": "Reusable Component E-Commerce",
+        "en": "Building an e-commerce platform by integrating pre-existing payment gateway modules and shopping cart components using Component-Based Software Engineering.",
+        "hi": "कंपोनेंट-बेस्ड सॉफ्टवेयर इंजीनियरिंग का उपयोग करके पहले से बने पेमेंट गेटवे और शॉपिंग कार्ट मॉड्यूल को जोड़कर ई-कॉमर्स प्लेटफॉर्म बनाना।"
+      }
+    ],
+    "mermaidDiagram": "flowchart TD\n  A[Software Process Framework] --> B[Communication]\n  A --> C[Planning]\n  A --> D[Modeling]\n  A --> E[Construction]\n  A --> F[Deployment]\n  G[Process Models] --> H[Perspective Models]\n  G --> I[Specialized Models]",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is a software process framework?",
+        "answerEn": "It is the foundation of a complete software engineering process consisting of a set of umbrella and framework activities applicable to all projects.",
+        "answerHi": "यह एक संपूर्ण सॉफ्टवेयर इंजीनियरिंग प्रक्रिया की नींव है जिसमें सभी प्रोजेक्ट्स पर लागू होने वाली गतिविधियां शामिल होती हैं।"
+      },
+      {
+        "question": "Define perspective process models.",
+        "answerEn": "Perspective or prescriptive process models strive for structure and order in software development, defining a distinct set of phases from requirements to maintenance.",
+        "answerHi": "प्रेपेक्टिव प्रोसेस मॉडल सॉफ्टवेयर विकास में संरचना और क्रम लाते हैं, जिसमें आवश्यकताओं से लेकर रखरखाव तक के चरण तय होते हैं।"
+      },
+      {
+        "question": "Give two examples of specialized process models.",
+        "answerEn": "Component-Based Development and Formal Methods Model.",
+        "answerHi": "कंपोनेंट-बेस्ड डेवलपमेंट और फॉर्मल मेथड्स मॉडल।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the concept of software process framework and describe the core framework activities in detail.",
+        "answerEn": "A software process framework establishes the overall approach to software development. The core activities include Communication (understanding stakeholder needs), Planning (estimating tasks and schedule), Modeling (creating analysis and design blueprints), Construction (coding and testing), and Deployment (delivering the software to the customer).",
+        "answerHi": "सॉफ्टवेयर प्रोसेस फ्रेमवर्क सॉफ्टवेयर विकास के समग्र दृष्टिकोण को स्थापित करता है। मुख्य गतिविधियों में संचार (हितधारकों की जरूरतों को समझना), योजना (कार्यों और समय सारणी का अनुमान लगाना), मॉडलिंग (विश्लेषण और डिजाइन ब्लूप्रिंट बनाना), निर्माण (कोडिंग और परीक्षण), और तैनाती (ग्राहक को सॉफ्टवेयर वितरित करना) शामिल हैं।"
+      },
+      {
+        "question": "Differentiate between perspective process models and specialized process models with suitable examples.",
+        "answerEn": "Perspective models follow a linear or sequential flow (e.g., Waterfall, V-Model) best suited for stable requirements. Specialized models apply to specific engineering domains or complex paradigms (e.g., Component-Based Development, Aspect-Oriented Software Engineering) where unique challenges require non-traditional workflows.",
+        "answerHi": "प्रेपेक्टिव मॉडल एक रेखीय या क्रमिक प्रवाह का पालन करते हैं (जैसे वॉटरफॉल, वी-मॉडल) जो स्थिर आवश्यकताओं के लिए सबसे उपयुक्त हैं। स्पेशलाइज्ड मॉडल विशिष्ट डोमेन पर लागू होते हैं (जैसे कंपोनेंट-बेस्ड डेवलपमेंट) जहाँ पारंपरिक कार्यप्रवाह काम नहीं आते।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which of the following is NOT a core framework activity?",
+        "options": [
+          "Communication",
+          "Coding",
+          "Deployment",
+          "Modeling"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Coding falls under the construction activity, while communication, deployment, and modeling are core framework activities.",
+        "explanationHi": "कोडिंग निर्माण (construction) गतिविधि के अंतर्गत आती है, जबकि संचार, तैनाती और मॉडलिंग मुख्य फ्रेमवर्क गतिविधियाँ हैं।"
+      },
+      {
+        "question": "Perspective process models are also known as:",
+        "options": [
+          "Agile models",
+          "Prescriptive models",
+          "Chaotic models",
+          "Informal models"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Perspective models are often called prescriptive models because they prescribe a distinct set of steps.",
+        "explanationHi": "प्रेपेक्टिव मॉडल को प्रिस्क्रिप्टिव मॉडल भी कहा जाता है क्योंकि वे चरणों का एक निश्चित सेट निर्धारित करते हैं।"
+      },
+      {
+        "question": "Which model is considered a specialized process model?",
+        "options": [
+          "Waterfall Model",
+          "Component-Based Development",
+          "Incremental Model",
+          "Prototyping Model"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Component-Based Development is a specialized model focusing on building applications from pre-existing packages.",
+        "explanationHi": "कंपोनेंट-बेस्ड डेवलपमेंट एक विशेष मॉडल है जो पहले से मौजूद पैकेजों से एप्लिकेशन बनाने पर ध्यान केंद्रित करता है।"
+      },
+      {
+        "question": "Umbrella activities in a software process framework include:",
+        "options": [
+          "Risk management",
+          "Coding",
+          "System deployment",
+          "Requirement gathering"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Risk management is an umbrella activity that spans the entire software process.",
+        "explanationHi": "रिस्क मैनेजमेंट एक अंब्रेला गतिविधि है जो संपूर्ण सॉफ्टवेयर प्रक्रिया में फैली हुई है।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Explain the role of umbrella activities within a software process framework.",
+        "reason": "Frequently asked to test understanding of cross-cutting concerns like quality assurance and tracking."
+      },
+      {
+        "question": "When should an organization choose a specialized process model over a perspective model?",
+        "reason": "Tests critical thinking regarding domain-specific software engineering challenges."
+      },
+      {
+        "question": "List and explain the five core framework activities.",
+        "reason": "Direct foundational question expected in university theory examinations."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": "",
+  "verificationStatus": "Published"
+}

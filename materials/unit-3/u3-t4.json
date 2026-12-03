@@ -1,0 +1,188 @@
+{
+  "unitId": "unit-3",
+  "unitNumber": 3,
+  "topicId": "u3-t4",
+  "topicCode": "3.4",
+  "topicTitle": "Design notations: Data Flow Diagram (DFD), Structure Flowcharts, Decision Tables.",
+  "status": "published",
+  "verificationStatus": "Published",
+  "verificationIssues": [],
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T15:10:51.465284+00:00",
+  "updatedAt": "2026-12-03T17:01:13.544413+00:00",
+  "content": {
+    "definitionEn": "Design notations are standardized graphical or tabular languages used by software engineers to represent the components, architecture, data flow, and control logic of a software system before actual coding begins.",
+    "definitionHi": "डिज़ाइन नोटेशन मानकीकृत चित्रमय या सारणीबद्ध भाषाएँ हैं जिनका उपयोग सॉफ्टवेयर इंजीनियर कोडिंग शुरू करने से पहले सॉफ्टवेयर सिस्टम के घटकों, वास्तुकला, डेटा प्रवाह और नियंत्रण तर्क को दर्शाने के लिए करते हैं।",
+    "explanationEn": "In software engineering, design notations bridge the gap between requirements analysis and coding. They provide visual and logical blueprints that help developers, stakeholders, and testers understand the system structure and behavior. Data Flow Diagrams (DFDs) model how data moves through a system, Structure Flowcharts represent control flow and procedural logic, and Decision Tables capture complex business logic with multiple conditions and actions.\n\nThese notations prevent ambiguities and reduce errors during early design phases. By visually breaking down a complex system into manageable modules, engineers can evaluate performance, testability, and maintainability. Standard notations ensure seamless team communication and act as a reliable reference document throughout the software development life cycle (SDLC).",
+    "explanationHi": "सॉफ्टवेयर इंजीनियरिंग में, डिज़ाइन नोटेशन आवश्यकता विश्लेषण और कोडिंग के बीच की खाई को पाटते हैं। वे दृश्य और तार्किक खाका प्रदान करते हैं जो डेवलपर्स, हितधारकों और परीक्षकों को सिस्टम की संरचना और व्यवहार को समझने में मदद करते हैं। डेटा फ्लो डायग्राम (DFD) यह मॉडल करते हैं कि डेटा सिस्टम के माध्यम से कैसे आगे बढ़ता है, स्ट्रक्चर फ्लोचार्ट नियंत्रण प्रवाह और प्रक्रियात्मक तर्क को दर्शाते हैं, और डिसीजन टेबल कई शर्तों और कार्यों के साथ जटिल व्यावसायिक तर्क को पकड़ते हैं।\n\nये नोटेशन शुरुआती डिज़ाइन चरणों के दौरान अस्पष्टताओं को रोकते हैं और त्रुटियों को कम करते हैं। एक जटिल प्रणाली को प्रबंधित मॉड्यूल में दृष्टिगत रूप से विभाजित करके, इंजीनियर प्रदर्शन, परीक्षण योग्यता और रखरखाव का मूल्यांकन कर सकते हैं। मानक नोटेशन सुचारू टीम संचार सुनिश्चित करते हैं और सॉफ्टवेयर विकास जीवन चक्र (SDLC) के दौरान एक विश्वसनीय संदर्भ दस्तावेज़ के रूप में कार्य करते हैं।",
+    "keyConcepts": [
+      {
+        "en": "Data Flow Diagram (DFD)",
+        "hi": "डेटा फ्लो डायग्राम (DFD)"
+      },
+      {
+        "en": "Structure Flowcharts",
+        "hi": "संरचना फ्लोचार्ट"
+      },
+      {
+        "en": "Decision Tables",
+        "hi": "निर्णय तालिका (Decision Tables)"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Online Shopping System DFD",
+        "en": "An e-commerce DFD tracks how a customer's order data moves from the shopping cart to the inventory database and payment gateway.",
+        "hi": "एक ई-कॉमर्स DFD ट्रैक करता है कि ग्राहक का ऑर्डर डेटा शॉपिंग कार्ट से इन्वेंट्री डेटाबेस और भुगतान गेटवे तक कैसे जाता है।"
+      },
+      {
+        "title": "Loan Approval Decision Table",
+        "en": "A bank uses a decision table to determine loan eligibility based on credit score, income level, and existing debts.",
+        "hi": "एक बैंक क्रेडिट स्कोर, आय स्तर और मौजूदा ऋण के आधार पर ऋण पात्रता निर्धारित करने के लिए निर्णय तालिका का उपयोग करता है।"
+      }
+    ],
+    "diagramType": "Data Flow Diagram (DFD)",
+    "diagramLayout": "flow",
+    "sourceReference": "Standard Software Engineering Convention",
+    "mermaidDiagram": "graph TD\n    ExternalEntity[Customer] -->|Order Request| Process1[Process Order]\n    Process1 -->|Read/Write| DataStore[(Inventory Database)]\n    Process1 -->|Generate Invoice| ExternalEntity",
+    "diagramComponents": [
+      {
+        "id": "comp1",
+        "name": "External Entity",
+        "nameHi": "बाहरी इकाई (External Entity)",
+        "roleEn": "Represents sources or sinks of data outside the system boundary, such as users or external systems.",
+        "roleHi": "सिस्टम सीमा के बाहर डेटा के स्रोतों या गंतव्य को दर्शाता है, जैसे उपयोगकर्ता या बाहरी सिस्टम।",
+        "exampleEn": "Customer placing an order",
+        "exampleHi": "ऑर्डर देने वाला ग्राहक",
+        "connectsTo": [
+          "Process Order"
+        ]
+      },
+      {
+        "id": "comp2",
+        "name": "Process Order",
+        "nameHi": "प्रक्रिया आदेश (Process Order)",
+        "roleEn": "Transforms incoming data streams into outgoing data streams.",
+        "roleHi": "आने वाले डेटा स्ट्रीम को बाहर जाने वाले डेटा स्ट्रीम में बदलता है।",
+        "exampleEn": "Validating payment and calculating total cost",
+        "exampleHi": "भुगतान को सत्यापित करना और कुल लागत की गणना करना",
+        "connectsTo": [
+          "Inventory Database"
+        ]
+      },
+      {
+        "id": "comp3",
+        "name": "Inventory Database",
+        "nameHi": "इन्वेंट्री डेटाबेस (Inventory Database)",
+        "roleEn": "Stores data persistently for future access within the system.",
+        "roleHi": "सिस्टम के भीतर भविष्य में पहुंच के लिए डेटा को स्थायी रूप से संग्रहीत करता है।",
+        "exampleEn": "Stock level tables",
+        "exampleHi": "स्टॉक स्तर तालिकाएं",
+        "connectsTo": [
+          "Customer"
+        ]
+      }
+    ],
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is a Data Flow Diagram (DFD)?",
+        "answerEn": "A DFD is a graphical representation of the flow of data through an information system, showing processes, data stores, data flows, and external entities.",
+        "answerHi": "DFD एक सूचना प्रणाली के माध्यम से डेटा के प्रवाह का एक चित्रमय प्रतिनिधित्व है, जो प्रक्रियाओं, डेटा स्टोर, डेटा प्रवाह और बाहरी संस्थाओं को दर्शाता है।"
+      },
+      {
+        "question": "What are the main components of a Decision Table?",
+        "answerEn": "A Decision Table consists of condition stubs, condition entries, action stubs, and action entries.",
+        "answerHi": "एक निर्णय तालिका में स्थिति स्टब, स्थिति प्रविष्टियां, क्रिया स्टब और क्रिया प्रविष्टियां शामिल होती हैं।"
+      },
+      {
+        "question": "Why are design notations important in Software Engineering?",
+        "answerEn": "They help developers visualize system architecture, communicate ideas clearly, and eliminate ambiguities before coding starts.",
+        "answerHi": "वे डेवलपर्स को सिस्टम आर्किटेक्चर की कल्पना करने, विचारों को स्पष्ट रूप से संवाद करने और कोडिंग शुरू होने से पहले अस्पष्टता को दूर करने में मदद करते हैं।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the symbols used in Data Flow Diagrams (DFDs) with a suitable example.",
+        "answerEn": "A DFD uses four basic symbols: Process (represented by a rounded rectangle or circle), Data Flow (represented by an arrow), Data Store (represented by parallel lines or an open-ended rectangle), and External Entity (represented by a rectangle). For example, in a library management system, a student is an external entity, 'Issue Book' is a process, 'Book Database' is a data store, and 'Book Details' is a data flow.",
+        "answerHi": "एक DFD चार बुनियादी प्रतीकों का उपयोग करता है: प्रक्रिया (गोलाकार आयत या वृत्त द्वारा दर्शाया गया), डेटा फ्लो (तीर द्वारा दर्शाया गया), डेटा स्टोर (समानांतर रेखाओं या खुले छोर वाले आयत द्वारा दर्शाया गया), और बाहरी इकाई (आयत द्वारा दर्शाया गया)। उदाहरण के लिए, पुस्तकालय प्रबंधन प्रणाली में, एक छात्र एक बाहरी इकाई है, 'इश्यू बुक' एक प्रक्रिया है, 'बुक डेटाबेस' एक डेटा स्टोर है, और 'बुक विवरण' एक डेटा फ्लो है।"
+      },
+      {
+        "question": "Compare and contrast Structure Flowcharts and Decision Tables.",
+        "answerEn": "Structure Flowcharts represent procedural logic and control flow sequentially using standard geometric boxes and directional arrows. They are best for showing the step-by-step execution path of an algorithm. Decision Tables use a matrix format to represent complex logical relationships involving multiple conditions and corresponding actions. While flowcharts emphasize the sequence of operations, decision tables excel at handling combinatorial logic and ensuring all possible scenarios are covered.",
+        "answerHi": "संरचना फ्लोचार्ट मानक ज्यामितीय बक्से और दिशात्मक तीरों का उपयोग करके प्रक्रियात्मक तर्क और नियंत्रण प्रवाह को क्रमिक रूप से दर्शाते हैं। वे एल्गोरिथ्म के चरण-दर-चरण निष्पादन पथ को दिखाने के लिए सबसे अच्छे हैं। डिसीजन टेबल कई शर्तों और संबंधित कार्यों से जुड़े जटिल तार्किक संबंधों का प्रतिनिधित्व करने के लिए मैट्रिक्स प्रारूप का उपयोग करते हैं। जबकि फ्लोचार्ट संचालन के क्रम पर जोर देते हैं, डिसीजन टेबल संयोजक तर्क को संभालने और यह सुनिश्चित करने में उत्कृष्ट हैं कि सभी संभावित परिदृश्य कवर किए गए हैं।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which symbol represents a Data Store in a DFD?",
+        "options": [
+          "Circle",
+          "Rectangle",
+          "Parallel lines / Open-ended rectangle",
+          "Diamond"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "In standard DFD notations, parallel lines or an open-ended rectangle denote a data store where data is persistently held.",
+        "explanationHi": "मानक DFD नोटेशन में, समानांतर रेखाएं या खुला हुआ आयत एक डेटा स्टोर को दर्शाता है जहाँ डेटा लगातार रखा जाता है।"
+      },
+      {
+        "question": "What is the primary purpose of a Decision Table?",
+        "options": [
+          "To show hardware architecture",
+          "To represent complex conditional logic and actions",
+          "To trace financial budgets",
+          "To schedule project tasks"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Decision tables are specifically designed to map out complex combinations of conditions and their corresponding actions.",
+        "explanationHi": "डिसीजन टेबल विशेष रूप से शर्तों और उनके संबंधित कार्यों के जटिल संयोजनों को मैप करने के लिए डिज़ाइन किए गए हैं।"
+      },
+      {
+        "question": "Which diagram illustrates the sequential flow of control in a program module?",
+        "options": [
+          "Data Flow Diagram",
+          "Structure Flowchart",
+          "Entity Relationship Diagram",
+          "Use Case Diagram"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Structure flowcharts use directional arrows and boxes to display the step-by-step control logic of a procedure.",
+        "explanationHi": "संरचना फ्लोचार्ट किसी प्रक्रिया के चरण-दर-चरण नियंत्रण तर्क को प्रदर्शित करने के लिए दिशात्मक तीरों और बक्से का उपयोग करते हैं।"
+      },
+      {
+        "question": "In a DFD, an external entity is typically represented by:",
+        "options": [
+          "A circle",
+          "A rectangle",
+          "Parallel lines",
+          "A curved line"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "External entities (sources or sinks) are depicted as rectangles in standard DFD methodology.",
+        "explanationHi": "बाहरी इकाइयों (स्रोतों या गंतव्य) को मानक DFD पद्धति में आयतों के रूप में दर्शाया जाता है।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Draw a Level-0 DFD for an ATM banking system.",
+        "reason": "Tests the student's ability to identify external entities, processes, and data stores in a practical banking scenario."
+      },
+      {
+        "question": "Construct a decision table for a discount policy based on membership type and purchase amount.",
+        "reason": "Frequently asked to assess proficiency in simplifying complex multi-condition business rules."
+      },
+      {
+        "question": "Explain the rules for balancing a DFD across multiple levels.",
+        "reason": "Crucial for evaluating understanding of hierarchical data flow decomposition and consistency."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": ""
+}

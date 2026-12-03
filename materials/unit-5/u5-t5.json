@@ -1,0 +1,210 @@
+{
+  "unitId": "unit-5",
+  "unitNumber": 5,
+  "topicId": "u5-t5",
+  "topicCode": "5.5",
+  "topicTitle": "Quality Evaluation standards: Six sigma, ISO for software, CMMI: Levels, process areas.",
+  "status": "published",
+  "verificationStatus": "Published",
+  "verificationIssues": [],
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T15:22:42.896936+00:00",
+  "updatedAt": "2026-12-03T17:04:27.879481+00:00",
+  "content": {
+    "definitionEn": "Quality Evaluation Standards are formal frameworks and methodologies like Six Sigma, ISO standards, and CMMI (Capability Maturity Model Integration) used by organizations to measure, control, and continuously improve software product quality and development processes.",
+    "definitionHi": "क्वालिटी इवैल्यूएशन स्टैंडर्ड्स ऐसे औपचारिक फ्रेमवर्क और तरीके हैं (जैसे सिक्स सिग्मा, आईएसओ और सीएमएमआई) जिनका उपयोग संगठन सॉफ्टवेयर की गुणवत्ता और विकास प्रक्रियाओं को मापने और बेहतर बनाने के लिए करते हैं।",
+    "explanationEn": "In software engineering, ensuring high quality is critical for customer satisfaction and business success. Quality evaluation standards provide guidelines and best practices to achieve this. Six Sigma focuses on reducing defects and process variability using data-driven methods like DMAIC (Define, Measure, Analyze, Improve, Control). ISO standards (such as ISO/IEC 25010 for software product quality) establish international benchmarks for quality management systems.\n\nCMMI (Capability Maturity Model Integration) helps organizations improve their software processes by organizing them into five maturity levels: Initial, Managed, Defined, Quantitatively Managed, and Optimizing. Each level consists of specific process areas that guide a company from ad-hoc, chaotic development to a disciplined, continuously improving engineering environment.",
+    "explanationHi": "सॉफ्टवेयर इंजीनियरिंग में, उच्च गुणवत्ता सुनिश्चित करना ग्राहक की संतुष्टि और व्यवसाय की सफलता के लिए बहुत महत्वपूर्ण है। क्वालिटी इवैल्यूएशन स्टैंडर्ड्स इसे प्राप्त करने के लिए दिशा-निर्देश प्रदान करते हैं। सिक्स सिग्मा डेटा-आधारित तरीकों (जैसे DMAIC) का उपयोग करके कमियों और बदलावों को कम करने पर ध्यान केंद्रित करता है। आईएसओ मानक (जैसे ISO/IEC 25010) गुणवत्ता प्रबंधन प्रणालियों के लिए अंतरराष्ट्रीय मानक स्थापित करते हैं।\n\nसीएमएमआई (Capability Maturity Model Integration) संगठनों को उनकी सॉफ्टवेयर प्रक्रियाओं को पांच परिपक्वता स्तरों (Maturity Levels) में व्यवस्थित करके सुधारने में मदद करता है। प्रत्येक स्तर में विशिष्ट प्रक्रिया क्षेत्र (Process Areas) होते हैं जो एक कंपनी को अव्यवस्थित विकास से एक अनुशासित और निरंतर सुधारने वाले वातावरण की ओर ले जाते हैं।",
+    "keyConcepts": [
+      {
+        "en": "Six Sigma DMAIC Methodology",
+        "hi": "सिक्स सिग्मा डीएमएआईसी (DMAIC) पद्धति"
+      },
+      {
+        "en": "ISO Software Quality Standards",
+        "hi": "आईएसओ सॉफ्टवेयर गुणवत्ता मानक"
+      },
+      {
+        "en": "CMMI Maturity Levels and Process Areas",
+        "hi": "सीएमएमआई परिपक्वता स्तर और प्रक्रिया क्षेत्र"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Banking App Defect Reduction using Six Sigma",
+        "en": "A financial software company uses Six Sigma DMAIC methodology to reduce transaction failure defects in their mobile banking app from 5% to less than 0.0034% (3.4 defects per million opportunities).",
+        "hi": "एक वित्तीय सॉफ्टवेयर कंपनी अपने मोबाइल बैंकिंग ऐप में लेनदेन विफलता की त्रुटियों को 5% से घटाकर 0.0034% से कम करने के लिए सिक्स सिग्मा डीएमएआईसी पद्धति का उपयोग करती है।"
+      },
+      {
+        "title": "CMMI Level 3 Implementation in an IT Firm",
+        "en": "An IT services company adopts CMMI Level 3 (Defined) to standardize their software development lifecycle processes across all project teams, leading to better estimation and on-time delivery.",
+        "hi": "एक आईटी सेवा कंपनी अपनी सभी प्रोजेक्ट टीमों में सॉफ्टवेयर विकास जीवनचक्र प्रक्रियाओं को मानक बनाने के लिए सीएमएमआई लेवल 3 (Defined) को अपनाती है, जिससे बेहतर अनुमान और समय पर डिलीवरी मिलती है।"
+      }
+    ],
+    "diagramType": "CMMI Staircase",
+    "diagramLayout": "staircase",
+    "sourceReference": "SEI CMMI and ISO/IEC Quality Framework Standards",
+    "mermaidDiagram": "graph TD\n    Initial[Initial Level 1: Chaotic] --> Managed[Managed Level 2: Project-level Tracked]\n    Managed --> Defined[Defined Level 3: Organization-wide Standard]\n    Defined --> QuantitativelyManaged[Quantitatively Managed Level 4: Data-driven Control]\n    QuantitativelyManaged --> Optimizing[Optimizing Level 5: Continuous Improvement]",
+    "diagramComponents": [
+      {
+        "id": "comp1",
+        "name": "Initial Level 1",
+        "nameHi": "इनिशियल लेवल 1",
+        "roleEn": "Processes are ad-hoc and unpredictable; success depends on individual heroics.",
+        "roleHi": "प्रक्रियाएं अनियोजित होती हैं; सफलता व्यक्तिगत प्रयासों पर निर्भर करती है।",
+        "exampleEn": "A startup coding without any standard documentation.",
+        "exampleHi": "बिना किसी मानक दस्तावेज़ीकरण के कोडिंग करने वाला स्टार्टअप।",
+        "connectsTo": [
+          "Managed Level 2"
+        ]
+      },
+      {
+        "id": "comp2",
+        "name": "Managed Level 2",
+        "nameHi": "मैनेज्ड लेवल 2",
+        "roleEn": "Basic project management controls are established for tracking cost, schedule, and functionality.",
+        "roleHi": "लागत, समय और कार्यक्षमता को ट्रैक करने के लिए बुनियादी परियोजना प्रबंधन नियंत्रण स्थापित किए जाते हैं।",
+        "exampleEn": "Using Jira for tracking sprints and basic project milestones.",
+        "exampleHi": "स्प्रिंट और बुनियादी प्रोजेक्ट मील का पत्थर ट्रैक करने के लिए जिरा का उपयोग करना।",
+        "connectsTo": [
+          "Defined Level 3"
+        ]
+      },
+      {
+        "id": "comp3",
+        "name": "Defined Level 3",
+        "nameHi": "डिफाइंड लेवल 3",
+        "roleEn": "Processes are standardized and integrated across the entire organization.",
+        "roleHi": "प्रक्रियाएं पूरे संगठन में मानकीकृत और एकीकृत होती हैं।",
+        "exampleEn": "A standardized software development life cycle followed by all teams.",
+        "exampleHi": "सभी टीमों द्वारा अपनाए जाने वाला एक मानक सॉफ्टवेयर विकास जीवनचक्र।",
+        "connectsTo": [
+          "Quantitatively Managed Level 4"
+        ]
+      },
+      {
+        "id": "comp4",
+        "name": "Quantitatively Managed Level 4",
+        "nameHi": "क्वांटिटेटिवली मैनेज्ड लेवल 4",
+        "roleEn": "Detailed metrics and statistical techniques are used to control processes.",
+        "roleHi": "प्रक्रियाओं को नियंत्रित करने के लिए विस्तृत मेट्रिक्स और सांख्यिकीय तकनीकों का उपयोग किया जाता है।",
+        "exampleEn": "Using statistical process control charts to monitor bug leakage rates.",
+        "exampleHi": "बग लीकेज दरों की निगरानी के लिए सांख्यिकीय प्रक्रिया नियंत्रण चार्ट का उपयोग करना।",
+        "connectsTo": [
+          "Optimizing Level 5"
+        ]
+      },
+      {
+        "id": "comp5",
+        "name": "Optimizing Level 5",
+        "nameHi": "ऑप्टिमाइजिंग लेवल 5",
+        "roleEn": "Continuous process improvement is enabled by quantitative feedback and innovative technologies.",
+        "roleHi": "मात्रात्मक प्रतिक्रिया और नवीन तकनीकों द्वारा निरंतर प्रक्रिया सुधार सक्षम किया जाता है।",
+        "exampleEn": "Proactively adopting AI-driven testing tools to eliminate defects before coding.",
+        "exampleHi": "कोडिंग से पहले त्रुटियों को खत्म करने के लिए एआई-संचालित परीक्षण उपकरणों को सक्रिय रूप से अपनाना।",
+        "connectsTo": []
+      }
+    ],
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is Six Sigma in software engineering?",
+        "answerEn": "Six Sigma is a data-driven quality management methodology aimed at eliminating defects and reducing variation in software processes.",
+        "answerHi": "सिक्स सिग्मा एक डेटा-आधारित गुणवत्ता प्रबंधन पद्धति है जिसका उद्देश्य सॉफ्टवेयर प्रक्रियाओं में त्रुटियों को समाप्त करना और बदलाव को कम करना है।"
+      },
+      {
+        "question": "Name the five maturity levels of CMMI.",
+        "answerEn": "The five CMMI maturity levels are Initial, Managed, Defined, Quantitatively Managed, and Optimizing.",
+        "answerHi": "सीएमएमआई के पांच परिपक्वता स्तर Initial, Managed, Defined, Quantitatively Managed, और Optimizing हैं।"
+      },
+      {
+        "question": "What is the primary purpose of ISO standards in software?",
+        "answerEn": "ISO standards provide international benchmarks for quality management, process improvement, and product evaluation.",
+        "answerHi": "आईएसओ मानक गुणवत्ता प्रबंधन, प्रक्रिया सुधार और उत्पाद मूल्यांकन के लिए अंतरराष्ट्रीय मानक प्रदान करते हैं।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain CMMI maturity levels and process areas in detail.",
+        "answerEn": "CMMI (Capability Maturity Model Integration) provides a structured approach for process improvement. It has 5 maturity levels: 1. Initial (ad-hoc), 2. Managed (project-level tracking), 3. Defined (organization-wide standards), 4. Quantitatively Managed (statistical process control), and 5. Optimizing (continuous innovation). Each level comprises specific Process Areas (PAs) like Requirements Management, Project Planning, and Quality Assurance that guide organizations to mature their software practices.",
+        "answerHi": "CMMI (Capability Maturity Model Integration) प्रक्रिया में सुधार के लिए एक संरचित दृष्टिकोण प्रदान करता है। इसके 5 परिपक्वता स्तर हैं: 1. Initial (तदर्थ), 2. Managed (प्रोजेक्ट-स्तरीय ट्रैकिंग), 3. Defined (संगठन-व्यापी मानक), 4. Quantitatively Managed (सांख्यिकीय प्रक्रिया नियंत्रण), और 5. Optimizing (निरंतर नवाचार)। प्रत्येक स्तर में विशिष्ट प्रक्रिया क्षेत्र (PAs) होते हैं जैसे आवश्यकता प्रबंधन, परियोजना योजना और गुणवत्ता आश्वासन।"
+      },
+      {
+        "question": "Compare Six Sigma and CMMI as quality evaluation standards.",
+        "answerEn": "Six Sigma focuses heavily on defect reduction, statistical analysis, and process variation control using the DMAIC framework. CMMI focuses on process maturity, capability growth, and organizational institutionalization across 5 levels. While Six Sigma is analytical and problem-centric, CMMI is structural and capability-centric. Both can be combined to achieve high-quality software engineering outcomes.",
+        "answerHi": "सिक्स सिग्मा डीएमएआईसी (DMAIC) फ्रेमवर्क का उपयोग करके त्रुटि में कमी, सांख्यिकीय विश्लेषण और प्रक्रिया भिन्नता नियंत्रण पर बहुत अधिक ध्यान केंद्रित करता है। सीएमएमआई 5 स्तरों पर प्रक्रिया परिपक्वता, क्षमता वृद्धि और संगठनात्मक संस्थागतकरण पर ध्यान केंद्रित करता है। जबकि सिक्स सिग्मा विश्लेषणात्मक और समस्या-केंद्रित है, सीएमएमआई संरचनात्मक और क्षमता-केंद्रित है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "What does CMMI Level 1 stand for?",
+        "options": [
+          "Managed",
+          "Initial",
+          "Defined",
+          "Optimizing"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Level 1 in CMMI is termed 'Initial', representing chaotic and ad-hoc processes.",
+        "explanationHi": "CMMI में लेवल 1 को 'Initial' कहा जाता है, जो अव्यवस्थित और तदर्थ प्रक्रियाओं का प्रतिनिधित्व करता है।"
+      },
+      {
+        "question": "Which Six Sigma methodology phase is used to identify root causes of defects?",
+        "options": [
+          "Define",
+          "Measure",
+          "Analyze",
+          "Control"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The Analyze phase in DMAIC investigates data to find the root causes of problems or defects.",
+        "explanationHi": "DMAIC में Analyze चरण समस्याओं या त्रुटियों के मूल कारणों का पता लगाने के लिए डेटा की जांच करता है।"
+      },
+      {
+        "question": "What is the main goal of ISO/IEC 25010?",
+        "options": [
+          "Hardware manufacturing",
+          "Software product quality evaluation",
+          "Network security protocols",
+          "Financial accounting"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "ISO/IEC 25010 is the international standard for software product quality evaluation and quality models.",
+        "explanationHi": "ISO/IEC 25010 सॉफ्टवेयर उत्पाद गुणवत्ता मूल्यांकन और गुणवत्ता मॉडल के लिए अंतरराष्ट्रीय मानक है।"
+      },
+      {
+        "question": "In which CMMI level are processes characterized as 'Quantitatively Managed'?",
+        "options": [
+          "Level 2",
+          "Level 3",
+          "Level 4",
+          "Level 5"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "CMMI Level 4 is officially named 'Quantitatively Managed'.",
+        "explanationHi": "CMMI लेवल 4 का आधिकारिक नाम 'Quantitatively Managed' है।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Differentiate between CMMI Maturity Levels 2 and 3 with examples.",
+        "reason": "Frequently asked in university exams to test understanding of organizational process maturity."
+      },
+      {
+        "question": "Explain the DMAIC cycle in Six Sigma with respect to software defect prevention.",
+        "reason": "Evaluates students' knowledge of practical quality improvement frameworks."
+      },
+      {
+        "question": "Why are quality evaluation standards essential in software engineering projects?",
+        "reason": "Tests conceptual understanding of software quality assurance standards."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": ""
+}

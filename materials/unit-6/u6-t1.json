@@ -1,0 +1,206 @@
+{
+  "unitId": "unit-6",
+  "unitNumber": 6,
+  "topicId": "u6-t1",
+  "topicCode": "6.1",
+  "topicTitle": "Overview of Project Management Activities, Tasks, Resources, Project Scheduling, WBS, Activity Network, CPM and PERT.",
+  "status": "published",
+  "verificationStatus": "Published",
+  "verificationIssues": [],
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T15:25:31.154317+00:00",
+  "updatedAt": "2026-12-03T17:05:02.670623+00:00",
+  "content": {
+    "definitionEn": "Software Project Management is the art and science of planning and leading software projects, ensuring they are delivered on time, within budget, and meeting quality standards through systematic activities, task allocation, resource management, scheduling, and network techniques like CPM and PERT.",
+    "definitionHi": "सॉफ्टवेयर प्रोजेक्ट मैनेजमेंट सॉफ्टवेयर प्रोजेक्ट्स की योजना बनाने और उनका नेतृत्व करने की एक कला और विज्ञान है, जो यह सुनिश्चित करता है कि वे व्यवस्थित गतिविधियों, कार्य आवंटन, संसाधन प्रबंधन, शेड्यूलिंग और CPM तथा PERT जैसी नेटवर्क तकनीकों के माध्यम से समय पर, बजट के भीतर और गुणवत्ता मानकों को पूरा करते हुए डिलीवर किए जाएं।",
+    "explanationEn": "Software Project Management (SPM) begins long before any code is written. It is a critical framework used to control the software development process. The project manager identifies all project activities and breaks them down into manageable pieces using a Work Breakdown Structure (WBS). Resources such as developers, testers, hardware, and budget are allocated efficiently.\n\nProject scheduling involves mapping out when tasks will occur and how long they will take. To handle complex dependencies, project managers use Activity Networks, the Critical Path Method (CPM), and Program Evaluation and Review Technique (PERT). CPM helps find the longest sequence of dependent activities to determine the minimum project duration, while PERT uses probabilistic time estimates (Optimistic, Pessimistic, and Most Likely) to manage uncertainty in software tasks.",
+    "explanationHi": "सॉफ्टवेयर प्रोजेक्ट मैनेजमेंट (SPM) किसी भी कोड को लिखने से बहुत पहले शुरू होता है। यह सॉफ्टवेयर विकास प्रक्रिया को नियंत्रित करने के लिए उपयोग किया जाने वाला एक महत्वपूर्ण ढांचा है। प्रोजेक्ट मैनेजर सभी प्रोजेक्ट गतिविधियों की पहचान करता है और वर्क ब्रेकडाउन स्ट्रक्चर (WBS) का उपयोग करके उन्हें छोटे, प्रबंधनीय टुकड़ों में तोड़ता है। डेवलपर्स, टेस्टर्स, हार्डवेयर और बजट जैसे संसाधनों को कुशलतापूर्वक आवंटित किया जाता है।\n\nप्रोजेक्ट शेड्यूलिंग में यह मैप करना शामिल है कि कार्य कब होंगे और उनमें कितना समय लगेगा। जटिल निर्भरताओं को संभालने के लिए, प्रोजेक्ट मैनेजर एक्टिविटी नेटवर्क, क्रिटिकल पाथ मेथड (CPM) और प्रोग्राम इवैल्यूएशन एंड रिव्यू तकनीक (PERT) का उपयोग करते हैं। CPM न्यूनतम प्रोजेक्ट अवधि निर्धारित करने के लिए निर्भर गतिविधियों के सबसे लंबे क्रम को खोजने में मदद करता है, जबकि PERT सॉफ्टवेयर कार्यों में अनिश्चितता को प्रबंधित करने के लिए संभावित समय अनुमानों (ऑप्टिमिस्टिक, पेसिमिस्टिक और मोस्ट लाइकली) का उपयोग करता है।",
+    "keyConcepts": [
+      {
+        "en": "Work Breakdown Structure (WBS)",
+        "hi": "वर्क ब्रेकडाउन स्ट्रक्चर (WBS)"
+      },
+      {
+        "en": "Critical Path Method (CPM)",
+        "hi": "क्रिटिकल पाथ मेथड (CPM)"
+      },
+      {
+        "en": "Program Evaluation and Review Technique (PERT)",
+        "hi": "प्रोग्राम इवैल्यूएशन एंड रिव्यू तकनीक (PERT)"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Developing an E-Commerce Website",
+        "en": "When building an e-commerce platform, the project manager creates a WBS dividing the project into database design, payment gateway integration, user interface design, and testing. Using CPM, they identify that payment gateway integration and database security testing form the critical path which dictates the final launch date.",
+        "hi": "एक ई-कॉमर्स प्लेटफॉर्म बनाते समय, प्रोजेक्ट मैनेजर एक WBS बनाता है जो प्रोजेक्ट को डेटाबेस डिज़ाइन, पेमेंट गेटवे इंटीग्रेशन, यूजर इंटरफेस डिज़ाइन और टेस्टिंग में विभाजित करता है। CPM का उपयोग करके, वे पहचानते हैं कि पेमेंट गेटवे इंटीग्रेशन और डेटाबेस सिक्योरिटी टेस्टिंग क्रिटिकल पाथ बनाते हैं जो अंतिम लॉन्च तिथि तय करते हैं।"
+      },
+      {
+        "title": "Mobile App Development with Uncertain R&D",
+        "en": "For an innovative AR-based mobile application where development time is highly uncertain, the project manager uses PERT. They calculate expected time using optimistic, pessimistic, and most likely estimates for complex AI feature integration to handle schedule risk.",
+        "hi": "एक अभिनव AR-आधारित मोबाइल एप्लिकेशन के लिए जहां विकास का समय अत्यधिक अनिश्चित है, प्रोजेक्ट मैनेजर PERT का उपयोग करता है। वे शेड्यूल जोखिम को संभालने के लिए जटिल AI फीचर इंटीग्रेशन के लिए आशावादी, निराशावादी और सबसे संभावित अनुमानों का उपयोग करके अपेक्षित समय की गणना करते हैं।"
+      }
+    ],
+    "diagramType": "CPM/PERT Activity Network",
+    "diagramLayout": "flow",
+    "sourceReference": "Standard Software Engineering Convention",
+    "mermaidDiagram": "graph LR\n  Start[Project Start] --> WBS[Work Breakdown Structure]\n  WBS --> CPM[Critical Path Method Analysis]\n  WBS --> PERT[PERT Probabilistic Estimation]\n  CPM --> Schedule[Project Schedule Finalization]\n  PERT --> Schedule",
+    "diagramComponents": [
+      {
+        "id": "comp1",
+        "name": "Work Breakdown Structure",
+        "nameHi": "वर्क ब्रेकडाउन स्ट्रक्चर",
+        "roleEn": "Decomposes total project scope into smaller, manageable deliverables and tasks.",
+        "roleHi": "कुल प्रोजेक्ट स्कोप को छोटे, प्रबंधनीय डिलिवरेबल्स और कार्यों में विघटित करता है।",
+        "exampleEn": "Breaking down a banking app into Login Module, Transaction Module, and Report Module.",
+        "exampleHi": "बैंकिंग ऐप को लॉगिन मॉड्यूल, ट्रांजैक्शन मॉड्यूल और रिपोर्ट मॉड्यूल में तोड़ना।",
+        "connectsTo": [
+          "Critical Path Method Analysis",
+          "PERT Probabilistic Estimation"
+        ]
+      },
+      {
+        "id": "comp2",
+        "name": "Critical Path Method Analysis",
+        "nameHi": "क्रिटिकल पाथ मेथड विश्लेषण",
+        "roleEn": "Determines the longest sequence of dependent tasks to find the minimum project completion time.",
+        "roleHi": "न्यूनतम प्रोजेक्ट पूर्णता समय खोजने के लिए निर्भर कार्यों के सबसे लंबे क्रम निर्धारित करता है।",
+        "exampleEn": "Identifying that database creation must finish before backend coding can start.",
+        "exampleHi": "यह पहचानना कि बैकएंड कोडिंग शुरू होने से पहले डेटाबेस निर्माण समाप्त होना चाहिए।",
+        "connectsTo": [
+          "Project Schedule Finalization"
+        ]
+      },
+      {
+        "id": "comp3",
+        "name": "PERT Probabilistic Estimation",
+        "nameHi": "PERT संभावित अनुमान",
+        "roleEn": "Calculates expected task durations using statistical weighted averages for uncertain tasks.",
+        "roleHi": "अनिश्चित कार्यों के लिए सांख्यिकीय भारित औसत का उपयोग करके अपेक्षित कार्य अवधियों की गणना करता है।",
+        "exampleEn": "Using optimistic and pessimistic estimates for a brand-new machine learning algorithm module.",
+        "exampleHi": "एक बिल्कुल नए मशीन लर्निंग एल्गोरिथ्म मॉड्यूल के लिए आशावादी और निराशावादी अनुमानों का उपयोग करना।",
+        "connectsTo": [
+          "Project Schedule Finalization"
+        ]
+      },
+      {
+        "id": "comp4",
+        "name": "Project Schedule Finalization",
+        "nameHi": "प्रोजेक्ट शेड्यूल अंतिम रूप देना",
+        "roleEn": "Combines network timelines and resource allocation into a final Gantt chart or calendar schedule.",
+        "roleHi": "नेटवर्क टाइमलाइन और संसाधन आवंटन को अंतिम गैंट चार्ट या कैलेंडर शेड्यूल में मिलाता है।",
+        "exampleEn": "Publishing the final milestone release dates for stakeholders.",
+        "exampleHi": "हितधारकों के लिए अंतिम मील का पत्थर रिलीज तिथियां प्रकाशित करना।",
+        "connectsTo": []
+      }
+    ],
+    "numericalExample": {
+      "applicable": true,
+      "problemEn": "Consider a software project with activities A, B, C, and D. Their optimistic (o), most likely (m), and pessimistic (p) time estimates in weeks are given as: A(2, 4, 6), B(1, 2, 3), C(2, 5, 8), D(3, 4, 11). Calculate the expected time (Te) and standard deviation for each activity, and find the expected duration of activity C.",
+      "problemHi": "सॉफ्टवेयर प्रोजेक्ट पर विचार करें जिसमें गतिविधियाँ A, B, C और D हैं। सप्ताह में उनके आशावादी (o), सबसे संभावित (m) और निराशावादी (p) समय के अनुमान इस प्रकार दिए गए हैं: A(2, 4, 6), B(1, 2, 3), C(2, 5, 8), D(3, 4, 11)। प्रत्येक गतिविधि के लिए अपेक्षित समय (Te) और मानक विचलन की गणना करें, और गतिविधि C की अपेक्षित अवधि ज्ञात करें।",
+      "solutionSteps": [
+        "Formula for Expected Time (Te) in PERT: Te = (o + 4m + p) / 6",
+        "Formula for Standard Deviation (SD): σ = (p - o) / 6",
+        "For Activity C: Optimistic (o) = 2, Most Likely (m) = 5, Pessimistic (p) = 8",
+        "Te for C = (2 + 4*(5) + 8) / 6 = (2 + 20 + 8) / 6 = 30 / 6 = 5 weeks",
+        "Standard Deviation for C = (8 - 2) / 6 = 6 / 6 = 1 week",
+        "Thus, the expected duration of activity C is 5 weeks."
+      ]
+    },
+    "shortQuestions": [
+      {
+        "question": "What is Software Project Management?",
+        "answerEn": "It is the process of planning, organizing, staffing, directing, and controlling software development projects to ensure successful delivery.",
+        "answerHi": "यह सफल डिलीवरी सुनिश्चित करने के लिए सॉफ्टवेयर विकास प्रोजेक्ट्स की योजना बनाने, व्यवस्थित करने, स्टाफ करने, निर्देश देने और नियंत्रित करने की प्रक्रिया है।"
+      },
+      {
+        "question": "Define Work Breakdown Structure (WBS).",
+        "answerEn": "WBS is a hierarchical decomposition of the total scope of work to be carried out by the project team to accomplish project objectives.",
+        "answerHi": "WBS प्रोजेक्ट उद्देश्यों को पूरा करने के लिए प्रोजेक्ट टीम द्वारा किए जाने वाले कार्य के कुल स्कोप का पदानुक्रमित अपघटन है।"
+      },
+      {
+        "question": "What is the difference between CPM and PERT?",
+        "answerEn": "CPM is deterministic, used when task durations are known with certainty. PERT is probabilistic, used when task durations are uncertain and require statistical estimations.",
+        "answerHi": "CPMdeterministic है, जिसका उपयोग तब किया जाता है जब कार्य की अवधि निश्चितता के साथ ज्ञात होती है। PERT संभावित है, जिसका उपयोग तब किया जाता है जब कार्य की अवधि अनिश्चित होती है और सांख्यिकीय अनुमानों की आवश्यकता होती है।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the major activities involved in Software Project Management with examples.",
+        "answerEn": "Software Project Management involves activities such as project planning, scope management, estimation, scheduling, risk management, resource allocation, and quality assurance. Planning sets the roadmap; estimation determines cost and effort; scheduling maps timelines using WBS and CPM; risk management identifies potential roadblocks (e.g., staff turnover). Each activity ensures the software product meets user needs within constraints.",
+        "answerHi": "सॉफ्टवेयर प्रोजेक्ट मैनेजमेंट में प्रोजेक्ट प्लानिंग, स्कोप मैनेजमेंट, एस्टीमेशन, शेड्यूलिंग, रिस्क मैनेजमेंट, रिसोर्स एलोकेशन और क्वालिटी एश्योरेंस जैसी गतिविधियाँ शामिल हैं। प्लानिंग रोडमैप तैयार करती है; एस्टीमेशन लागत और प्रयास निर्धारित करता है; शेड्यूलिंग WBS और CPM का उपयोग करके टाइमलाइन मैप करती है; रिस्क मैनेजमेंट संभावित बाधाओं की पहचान करता है (जैसे स्टाफ टर्नओवर)। प्रत्येक गतिविधि यह सुनिश्चित करती है कि सॉफ्टवेयर उत्पाद बाधाओं के भीतर उपयोगकर्ता की जरूरतों को पूरा करता है।"
+      },
+      {
+        "question": "Explain Critical Path Method (CPM) and Activity Networks with a detailed workflow.",
+        "answerEn": "An Activity Network is a graph showing the sequential relationships and dependencies among project tasks. CPM uses this network to calculate the longest path of planned activities down to the logical completion of the project, known as the critical path. Tasks on the critical path have zero float (slack). Any delay in critical path tasks directly delays the project completion date, making it crucial for project managers to monitor them closely.",
+        "answerHi": "एक एक्टिविटी नेटवर्क एक ग्राफ है जो प्रोजेक्ट कार्यों के बीच क्रमिक संबंधों और निर्भरताओं को दिखाता है। CPM प्रोजेक्ट के तार्किक समापन तक नियोजित गतिविधियों के सबसे लंबे रास्ते की गणना करने के लिए इस नेटवर्क का उपयोग करता है, जिसे क्रिटिकल पाथ कहा जाता है। क्रिटिकल पाथ पर कार्यों में शून्य फ्लोट (स्लैक) होता है। क्रिटिकल पाथ के कार्यों में कोई भी देरी सीधे प्रोजेक्ट पूरा होने की तारीख में देरी करती है, जिससे प्रोजेक्ट मैनेजरों के लिए उनकी बारीकी से निगरानी करना महत्वपूर्ण हो जाता है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "What does WBS stand for in Software Project Management?",
+        "options": [
+          "Web Binary System",
+          "Work Breakdown Structure",
+          "Workflow Basic Standard",
+          "Weighted Budget Schedule"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "WBS stands for Work Breakdown Structure, which divides project scope into smaller deliverables.",
+        "explanationHi": "WBS का मतलब वर्क ब्रेकडाउन स्ट्रक्चर है, जो प्रोजेक्ट स्कोप को छोटे डिलिवरेबल्स में विभाजित करता है।"
+      },
+      {
+        "question": "Which estimation technique uses three time estimates (Optimistic, Pessimistic, Most Likely)?",
+        "options": [
+          "CPM",
+          "PERT",
+          "COCOMO",
+          "Function Point Analysis"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "PERT uses probabilistic three-point estimates to handle uncertainty in project scheduling.",
+        "explanationHi": "PERT प्रोजेक्ट शेड्यूलिंग में अनिश्चितता को संभालने के लिए संभावित थ्री-पॉइंट अनुमानों का उपयोग करता है।"
+      },
+      {
+        "question": "What is the float (slack) time for tasks on the Critical Path?",
+        "options": [
+          "Maximum float",
+          "Zero float",
+          "Negative float",
+          "Equal to project duration"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Tasks on the critical path have zero float, meaning any delay in them delays the entire project.",
+        "explanationHi": "क्रिटिकल पाथ पर कार्यों में शून्य फ्लोट होता है, जिसका अर्थ है कि उनमें कोई भी देरी पूरे प्रोजेक्ट में देरी करती है।"
+      },
+      {
+        "question": "Which of the following is NOT a core software project management activity?",
+        "options": [
+          "Project Planning",
+          "Resource Allocation",
+          "Writing Compiler Code",
+          "Risk Management"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Writing compiler code is a software engineering implementation task, whereas project management focuses on planning, staffing, and controlling.",
+        "explanationHi": "कंपाइलर कोड लिखना एक सॉफ्टवेयर इंजीनियरिंग कार्यान्वयन कार्य है, जबकि प्रोजेक्ट मैनेजमेंट योजना बनाने, स्टाफिंग और नियंत्रण पर केंद्रित है।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Explain the formula for calculating Expected Time (Te) and Variance in PERT.",
+        "reason": "Numerical problems and theoretical derivations based on PERT three-point estimation frequently appear in university exams."
+      },
+      {
+        "question": "How does WBS help in effective Software Project Scheduling? Give an example.",
+        "reason": "WBS forms the foundational step for all scheduling and resource allocation questions."
+      },
+      {
+        "question": "Differentiate between deterministic (CPM) and probabilistic (PERT) project network techniques.",
+        "reason": "This is a standard comparative question frequently asked in SE theory examinations."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": ""
+}

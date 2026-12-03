@@ -1,0 +1,186 @@
+{
+  "unitId": "unit-2",
+  "unitNumber": 2,
+  "topicId": "u2-t4",
+  "topicCode": "2.4",
+  "topicTitle": "Software Requirements Specification (SRS): need of SRS, Format, and its characteristic",
+  "status": "published",
+  "verificationStatus": "Published",
+  "verificationIssues": [],
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T15:04:58.660547+00:00",
+  "updatedAt": "2026-12-03T16:59:31.620876+00:00",
+  "content": {
+    "definitionEn": "A Software Requirements Specification (SRS) is a comprehensive document that describes the behavior, features, and constraints of a software system to be developed, serving as a formal agreement between clients and developers.",
+    "definitionHi": "सॉफ्टवेयर रिक्वायरमेंट्स स्पेसिफिकेशन (SRS) एक ऐसा विस्तृत दस्तावेज़ है जो विकसित किए जाने वाले सॉफ्टवेयर सिस्टम के व्यवहार, फीचर्स और बाधाओं का वर्णन करता है, और यह क्लाइंट्स और डेवलपर्स के बीच एक औपचारिक समझौते के रूप में कार्य करता है।",
+    "explanationEn": "The Software Requirements Specification (SRS) acts as the foundation of software engineering projects. It translates the raw needs and expectations of stakeholders into structured, precise technical requirements. Without an SRS, development teams lack a single source of truth, leading to scope creep, misunderstandings, and failed projects. The SRS document covers both functional requirements (what the system should do, such as user login and payment processing) and non-functional requirements (how well the system performs, such as security, speed, and reliability).\n\nAn effective SRS follows standard formats like IEEE 830, which outlines the structural sections of the document including introduction, overall description, and specific requirements. It must possess key characteristics such as correctness, clarity, completeness, consistency, and modifiability. This ensures that every developer, tester, and project manager interprets the requirements uniformly, facilitating smooth design, coding, testing, and maintenance phases.",
+    "explanationHi": "सॉफ्टवेयर रिक्वायरमेंट्स स्पेसिफिकेशन (SRS) सॉफ्टवेयर इंजीनियरिंग प्रोजेक्ट्स की नींव के रूप में कार्य करता है। यह स्टेकहोल्डर्स की कच्ची जरूरतों और अपेक्षाओं को संरचित और सटीक तकनीकी आवश्यकताओं में बदलता है। SRS के बिना, विकास टीमों के पास एक केंद्रीय मार्गदर्शिका नहीं होती है, जिससे प्रोजेक्ट में अनावश्यक बदलाव, गलतफहमियां और प्रोजेक्ट असफल हो सकते हैं। SRS दस्तावेज़ कार्यात्मक आवश्यकताओं (सिस्टम को क्या करना चाहिए, जैसे यूजर लॉगिन और भुगतान प्रक्रिया) और गैर-कार्यात्मक आवश्यकताओं (सिस्टम कितना अच्छा प्रदर्शन करता है, जैसे सुरक्षा, गति और विश्वसनीयता) दोनों को कवर करता है।\n\nएक प्रभावी SRS IEEE 830 जैसे मानक प्रारूप का पालन करता है, जो दस्तावेज़ के अनुभागों को रेखांकित करता है जिसमें परिचय, समग्र विवरण और विशिष्ट आवश्यकताएं शामिल हैं। इसमें शुद्धता, स्पष्टता, पूर्णता, स्थिरता और संशोधन की क्षमता जैसी प्रमुख विशेषताएं होनी चाहिए। यह सुनिश्चित करता है कि हर डेवलपर, परीक्षक और प्रोजेक्ट मैनेजर आवश्यकताओं को एक समान रूप से समझे, जिससे डिजाइन, कोडिंग, परीक्षण और रखरखाव के चरण सुचारू रूप से चल सकें।",
+    "keyConcepts": [
+      {
+        "en": "Need of SRS",
+        "hi": "SRS की आवश्यकता"
+      },
+      {
+        "en": "IEEE 830 Format",
+        "hi": "IEEE 830 प्रारूप"
+      },
+      {
+        "en": "Characteristics of Good SRS",
+        "hi": "अच्छे SRS की विशेषताएं"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "E-Commerce Website SRS",
+        "en": "Writing an SRS document for Amazon or Flipkart, specifying user cart limits, secure payment gateway integration, and 99.9% uptime requirements.",
+        "hi": "अमेज़ॅन या फ्लिपकार्ट के लिए एक SRS दस्तावेज़ लिखना, जिसमें यूजर कार्ट सीमा, सुरक्षित भुगतान गेटवे एकीकरण और 99.9% अपटाइम आवश्यकताओं को निर्दिष्ट किया गया हो।"
+      },
+      {
+        "title": "Hospital Management System SRS",
+        "en": "Defining doctor appointment booking modules, patient records security compliance (HIPAA), and role-based access control for nurses and admins.",
+        "hi": "डॉक्टर अपॉइंटमेंट बुकिंग मॉड्यूल, रोगी रिकॉर्ड सुरक्षा अनुपालन (HIPAA), और नर्सों तथा एडमिन के लिए भूमिका-आधारित एक्सेस कंट्रोल को परिभाषित करना।"
+      }
+    ],
+    "diagramType": "IEEE 830 SRS Document Structure Hierarchy",
+    "diagramLayout": "flow",
+    "sourceReference": "IEEE Std 830-1998 / Standard Software Engineering Convention",
+    "mermaidDiagram": "graph TD\n    SRS[Software Requirements Specification Document] --> Intro[1. Introduction Section]\n    SRS --> Overall[2. Overall Description Section]\n    SRS --> Specific[3. Specific Requirements Section]\n    Intro --> Scope[System Scope and Objectives]\n    Overall --> ProductPerspective[Product Perspective & Functions]\n    Specific --> FunctionalReq[Functional & Non-Functional Requirements]",
+    "diagramComponents": [
+      {
+        "id": "comp1",
+        "name": "Introduction Section",
+        "nameHi": "परिचय अनुभाग (Introduction Section)",
+        "roleEn": "Provides an overview of the system, document conventions, and intended audience.",
+        "roleHi": "सिस्टम का अवलोकन, दस्तावेज़ सम्मेलनों और लक्षित दर्शकों का विवरण प्रदान करता है।",
+        "exampleEn": "Stating that the document is for the Online Banking System version 1.0.",
+        "exampleHi": "यह बताना कि दस्तावेज़ ऑनलाइन बैंकिंग सिस्टम संस्करण 1.0 के लिए है।",
+        "connectsTo": [
+          "Overall Description Section"
+        ]
+      },
+      {
+        "id": "comp2",
+        "name": "Overall Description Section",
+        "nameHi": "समग्र विवरण अनुभाग (Overall Description)",
+        "roleEn": "Describes product perspective, user characteristics, operating environment, and constraints.",
+        "roleHi": "उत्पाद के नजरिए, उपयोगकर्ता विशेषताओं, ऑपरेटिंग वातावरण और बाधाओं का वर्णन करता है।",
+        "exampleEn": "Describing that users include regular customers and bank administrators.",
+        "exampleHi": "यह वर्णन करना कि उपयोगकर्ताओं में आम ग्राहक और बैंक प्रशासक शामिल हैं।",
+        "connectsTo": [
+          "Specific Requirements Section"
+        ]
+      },
+      {
+        "id": "comp3",
+        "name": "Specific Requirements Section",
+        "nameHi": "विशिष्ट आवश्यकताएं अनुभाग (Specific Requirements)",
+        "roleEn": "Contains detailed functional, performance, and database requirements for developers.",
+        "roleHi": "डेवलपर्स के लिए विस्तृत कार्यात्मक, प्रदर्शन और डेटाबेस आवश्यकताएं शामिल हैं।",
+        "exampleEn": "Listing exact formulas for interest calculation and password validation rules.",
+        "exampleHi": "ब्याज गणना और पासवर्ड सत्यापन नियमों के लिए सटीक सूत्रों की सूची बनाना।",
+        "connectsTo": []
+      }
+    ],
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is an SRS?",
+        "answerEn": "SRS stands for Software Requirements Specification. It is a document that completely describes all behaviors, functions, and constraints of a software system.",
+        "answerHi": "SRS का पूर्ण रूप Software Requirements Specification है। यह एक ऐसा दस्तावेज़ है जो किसी सॉफ्टवेयर सिस्टम के सभी व्यवहारों, कार्यों और बाधाओं का पूरा वर्णन करता है।"
+      },
+      {
+        "question": "Why is SRS needed in software engineering?",
+        "answerEn": "SRS is needed to establish a clear agreement between clients and developers, reduce ambiguity, estimate cost and time, and serve as a baseline for testing.",
+        "answerHi": "क्लाइंट और डेवलपर्स के बीच स्पष्ट समझौता स्थापित करने, अस्पष्टता को कम करने, लागत और समय का अनुमान लगाने और परीक्षण के लिए एक आधार के रूप में कार्य करने के लिए SRS की आवश्यकता होती है।"
+      },
+      {
+        "question": "Differentiate between functional and non-functional requirements.",
+        "answerEn": "Functional requirements specify what the system should do (e.g., login feature), while non-functional requirements specify how well it performs (e.g., speed, security).",
+        "answerHi": "कार्यात्मक आवश्यकताएं बताती हैं कि सिस्टम को क्या करना चाहिए (जैसे लॉगिन फीचर), जबकि गैर-कार्यात्मक आवश्यकताएं बताती हैं कि यह कितना अच्छा प्रदर्शन करता है (जैसे गति, सुरक्षा)।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the major characteristics of a good SRS document.",
+        "answerEn": "A good SRS document must possess characteristics such as Correctness (matches true user needs), Unambiguity (every requirement has only one interpretation), Completeness (all features and responses are included), Consistency (no conflicting statements), Verifiable (testable requirements), and Modifiability (easy to change without hurting structure).",
+        "answerHi": "एक अच्छे SRS दस्तावेज़ में शुद्धता (उपयोगकर्ता की वास्तविक आवश्यकताओं से मेल खाना), स्पष्टता (प्रत्येक आवश्यकता की केवल एक व्याख्या हो), पूर्णता (सभी फीचर्स शामिल हों), स्थिरता (कोई परस्पर विरोधी कथन न हो), सत्यापन योग्य (परीक्षण योग्य आवश्यकताएं), और संशोधन की क्षमता (संरचना को नुकसान पहुँचाए बिना बदलना आसान) जैसी विशेषताएं होनी चाहिए।"
+      },
+      {
+        "question": "Discuss the standard structure (Format) of an SRS document according to IEEE 830.",
+        "answerEn": "The IEEE 830 standard for SRS includes: 1. Introduction (Purpose, Scope, Definitions, References, Overview), 2. Overall Description (Product Perspective, Product Functions, User Characteristics, Constraints, Assumptions), and 3. Specific Requirements (External Interfaces, Functions, Performance Requirements, Logical Database Requirements, and Software System Attributes like reliability and security).",
+        "answerHi": "SRS के लिए IEEE 830 मानक में शामिल हैं: 1. परिचय (उद्देश्य, दायरा, परिभाषाएं, संदर्भ, अवलोकन), 2. समग्र विवरण (उत्पाद का परिप्रेक्ष्य, उत्पाद कार्य, उपयोगकर्ता विशेषताएं, बाधाएं, मान्यताएं), और 3. विशिष्ट आवश्यकताएं (बाहरी इंटरफेस, कार्य, प्रदर्शन आवश्यकताएं, तार्किक डेटाबेस आवश्यकताएं, और विश्वसनीयता तथा सुरक्षा जैसे सॉफ्टवेयर सिस्टम गुण)।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "What does SRS stand for in Software Engineering?",
+        "options": [
+          "System Resource Standard",
+          "Software Requirements Specification",
+          "Source Routine System",
+          "Software Review Structure"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "SRS stands for Software Requirements Specification, which outlines the functional and non-functional requirements of a system.",
+        "explanationHi": "SRS का पूर्ण रूप Software Requirements Specification है, जो किसी सिस्टम की कार्यात्मक और गैर-कार्यात्मक आवश्यकताओं को रेखांकित करता है।"
+      },
+      {
+        "question": "Which of the following is a non-functional requirement?",
+        "options": [
+          "User registration feature",
+          "Password encryption security",
+          "Generate monthly sales report",
+          "Add item to shopping cart"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Security (password encryption) is a non-functional requirement as it dictates how well the system protects data, not what specific task it executes.",
+        "explanationHi": "सुरक्षा (पासवर्ड एन्क्रिप्शन) एक गैर-कार्यात्मक आवश्यकता है क्योंकि यह बताती है कि सिस्टम डेटा की रक्षा कैसे करता है, न कि यह कौन सा विशिष्ट कार्य निष्पादित करता है।"
+      },
+      {
+        "question": "According to IEEE 830, which section contains the user characteristics and constraints?",
+        "options": [
+          "Introduction",
+          "Overall Description",
+          "Specific Requirements",
+          "Appendices"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Overall Description section of the IEEE 830 standard covers product perspective, user characteristics, and system constraints.",
+        "explanationHi": "IEEE 830 मानक का समग्र विवरण अनुभाग उत्पाद परिप्रेक्ष्य, उपयोगकर्ता विशेषताओं और सिस्टम बाधाओं को कवर करता है।"
+      },
+      {
+        "question": "Which characteristic of an SRS ensures that requirements can be tested?",
+        "options": [
+          "Verifiability",
+          "Traceability",
+          "Redundancy",
+          "Concealment"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Verifiability means that there is a cost-effective way to prove whether the specified requirements have been met by the software.",
+        "explanationHi": "सत्यापन क्षमता का अर्थ है कि यह साबित करने का एक लागत प्रभावी तरीका है कि निर्दिष्ट आवश्यकताएं सॉफ्टवेयर द्वारा पूरी की गई हैं या नहीं।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Why is SRS called a legal contract between developer and customer?",
+        "reason": "Frequently asked conceptual question regarding the agreement and responsibility aspects of requirements engineering."
+      },
+      {
+        "question": "List and explain at least five desirable characteristics of an SRS.",
+        "reason": "Direct exam favorite question testing students' understanding of SRS quality attributes (Correctness, Clarity, Completeness, etc.)."
+      },
+      {
+        "question": "Explain IEEE 830 format with major subsections.",
+        "reason": "Standard structural question commonly appearing in university mid-term and end-term examinations."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": ""
+}
