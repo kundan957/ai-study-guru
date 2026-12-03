@@ -1,0 +1,200 @@
+{
+  "unitId": "unit-3",
+  "unitNumber": 3,
+  "topicId": "u3-t1",
+  "topicCode": "3.1",
+  "topicTitle": "Translating requirement model into design model: data Modelling.",
+  "status": "published",
+  "verificationStatus": "Published",
+  "verificationIssues": [],
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T15:08:13.667184+00:00",
+  "updatedAt": "2026-12-03T17:00:04.713678+00:00",
+  "content": {
+    "definitionEn": "Translating the requirement model into the design model through data modeling is the process of converting abstract user requirements and data objects identified during analysis into a detailed structural blueprint (data architecture) that can be implemented in a database management system.",
+    "definitionHi": "आवश्यकता मॉडल को डेटा मॉडलिंग के माध्यम से डिज़ाइन मॉडल में अनुवादित करना, विश्लेषण के दौरान पहचानी गई अमूर्त उपयोगकर्ता आवश्यकताओं और डेटा ऑब्जेक्ट्स को एक विस्तृत संरचनात्मक खाका (डेटा आर्किटेक्चर) में बदलने की प्रक्रिया है जिसे डेटाबेस प्रबंधन प्रणाली में कार्यान्वित किया जा सके।",
+    "explanationEn": "During software engineering, the requirement model (like DFDs, Use Cases, and ERDs) focuses on 'what' data the system needs. Data modeling translates this analysis model into a design model by defining precise data structures, attributes, relationships, and constraints. This ensures that the software can efficiently store, retrieve, manipulate, and secure data. The process typically moves from conceptual data modeling (high-level business entities) to logical data modeling (tables, columns, keys), and finally to physical data modeling (database specific implementation like indexes and storage).",
+    "explanationHi": "सॉफ्टवेयर इंजीनियरिंग के दौरान, आवश्यकता मॉडल (जैसे DFDs, Use Cases, और ERDs) इस बात पर ध्यान केंद्रित करता है कि सिस्टम को किस 'डेटा' की आवश्यकता है। डेटा मॉडलिंग सटीक डेटा संरचनाओं, विशेषताओं, संबंधों और बाधाओं को परिभाषित करके इस विश्लेषण मॉडल को डिज़ाइन मॉडल में अनुवादित करती है। यह सुनिश्चित करता है कि सॉफ्टवेयर डेटा को कुशलतापूर्वक संग्रहीत, पुनर्प्राप्त, हेरफेर और सुरक्षित कर सके। यह प्रक्रिया आमतौर पर वैचारिक डेटा मॉडलिंग (उच्च-स्तरीय व्यावसायिक इकाइयाँ) से तार्किक डेटा मॉडलिंग (तालिकाएं, कॉलम, कुंजियाँ) और अंततः भौतिक डेटा मॉडलिंग (डेटाबेस विशिष्ट कार्यान्वयन जैसे इंडेक्स और स्टोरेज) की ओर बढ़ती है।",
+    "keyConcepts": [
+      {
+        "en": "Conceptual Data Model",
+        "hi": "वैचारिक डेटा मॉडल"
+      },
+      {
+        "en": "Logical Data Model",
+        "hi": "तार्किक डेटा मॉडल"
+      },
+      {
+        "en": "Physical Data Model",
+        "hi": "भौतिक डेटा मॉडल"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "E-Commerce Database Design",
+        "en": "Translating user requirements like 'customers can place orders for products' into relational entities such Customer, Product, and Order with proper primary and foreign keys.",
+        "hi": "'ग्राहक उत्पादों के लिए ऑर्डर दे सकते हैं' जैसी उपयोगकर्ता आवश्यकताओं को ग्राहक, उत्पाद और ऑर्डर जैसी रिलेशनल संस्थाओं में उचित प्राथमिक और विदेशी कुंजियों के साथ अनुवादित करना।"
+      },
+      {
+        "title": "Hospital Management System",
+        "en": "Converting patient registration and doctor appointment requirements into structured database tables ensuring no data redundancy.",
+        "hi": "रोगी पंजीकरण और डॉक्टर की नियुक्ति की आवश्यकताओं को संरचित डेटाबेस तालिकाओं में बदलना ताकि डेटा की पुनरावृत्ति न हो।"
+      }
+    ],
+    "diagramType": "Data Modeling Architecture Flow",
+    "diagramLayout": "flow",
+    "sourceReference": "Pressman Software Engineering Standard Convention",
+    "mermaidDiagram": "flowchart TD\n    RequirementModel[Requirement Model Analysis] --> ConceptualDesign[Conceptual Data Model]\n    ConceptualDesign --> LogicalDesign[Logical Data Model]\n    LogicalDesign --> PhysicalDesign[Physical Data Model]\n    PhysicalDesign --> DatabaseImplementation[Database Implementation]",
+    "diagramComponents": [
+      {
+        "id": "comp1",
+        "name": "Requirement Model Analysis",
+        "nameHi": "आवश्यकता मॉडल विश्लेषण",
+        "roleEn": "Identifies data objects, attributes, and relationships from user needs.",
+        "roleHi": "उपयोगकर्ता की जरूरतों से डेटा ऑब्जेक्ट, विशेषताओं और संबंधों की पहचान करता है।",
+        "exampleEn": "SRS document stating users and products.",
+        "exampleHi": "SRS दस्तावेज़ जिसमें उपयोगकर्ताओं और उत्पादों का उल्लेख है।",
+        "connectsTo": [
+          "Conceptual Data Model"
+        ]
+      },
+      {
+        "id": "comp2",
+        "name": "Conceptual Data Model",
+        "nameHi": "वैचारिक डेटा मॉडल",
+        "roleEn": "High-level view of data entities without implementation details.",
+        "roleHi": "कार्यान्वयन विवरण के बिना डेटा संस्थाओं का उच्च-स्तरीय दृश्य।",
+        "exampleEn": "Entity-Relationship diagram with entities like Student and Course.",
+        "exampleHi": "छात्र और पाठ्यक्रम जैसी संस्थाओं के साथ इकाई-संबंध आरेख।",
+        "connectsTo": [
+          "Logical Data Model"
+        ]
+      },
+      {
+        "id": "comp3",
+        "name": "Logical Data Model",
+        "nameHi": "तार्किक डेटा मॉडल",
+        "roleEn": "Defines tables, columns, and relationships independent of DBMS.",
+        "roleHi": "DBMS से स्वतंत्र तालिकाएं, कॉलम और संबंध परिभाषित करता है।",
+        "exampleEn": "Relational schema showing foreign keys.",
+        "exampleHi": "विदेशी कुंजियों को दर्शाने वाली रिलेशनल स्कीमा।",
+        "connectsTo": [
+          "Physical Data Model"
+        ]
+      },
+      {
+        "id": "comp4",
+        "name": "Physical Data Model",
+        "nameHi": "भौतिक डेटा मॉडल",
+        "roleEn": "Implements data models specific to a chosen database management system.",
+        "roleHi": "चुने गए डेटाबेस प्रबंधन प्रणाली के लिए विशिष्ट डेटा मॉडल लागू करता है।",
+        "exampleEn": "SQL DDL scripts for MySQL or Oracle.",
+        "exampleHi": "MySQL या Oracle के लिए SQL DDL स्क्रिप्ट।",
+        "connectsTo": [
+          "Database Implementation"
+        ]
+      }
+    ],
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is data modeling in software design?",
+        "answerEn": "Data modeling is the process of creating a visual representation or blueprint of an entire information system or parts of it to communicate connections between data points and structures.",
+        "answerHi": "डेटा मॉडलिंग डेटा बिंदुओं और संरचनाओं के बीच संबंधों को संप्रेषित करने के लिए संपूर्ण सूचना प्रणाली या उसके कुछ हिस्सों का दृश्य प्रतिनिधित्व या खाका बनाने की प्रक्रिया है।"
+      },
+      {
+        "question": "Name the three phases of data modeling.",
+        "answerEn": "The three phases are Conceptual, Logical, and Physical data modeling.",
+        "answerHi": "तीन चरण वैचारिक, तार्किक और भौतिक डेटा मॉडलिंग हैं।"
+      },
+      {
+        "question": "Why is requirement model translated into design model?",
+        "answerEn": "It is translated to bridge the gap between abstract user needs and technical implementation details required for software construction.",
+        "answerHi": "इसे सॉफ्टवेयर निर्माण के लिए आवश्यक अमूर्त उपयोगकर्ता आवश्यकताओं और तकनीकी कार्यान्वयन विवरण के बीच की खाई को पाटने के लिए अनुवादित किया जाता है।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the step-by-step process of translating a requirement model into a data design model.",
+        "answerEn": "Translation begins by examining the requirement model to extract data objects, attributes, and relationships. First, create a conceptual model representing high-level business entities. Next, refine this into a logical model by defining specific attributes, primary keys, and foreign keys. Finally, transform the logical model into a physical model optimized for a specific database management system, addressing storage, performance, and indexing.",
+        "answerHi": "अनुवाद डेटा ऑब्जेक्ट, विशेषताओं और संबंधों को निकालने के लिए आवश्यकता मॉडल की जांच करके शुरू होता है। सबसे पहले, उच्च-स्तरीय व्यावसायिक संस्थाओं का प्रतिनिधित्व करने वाला एक वैचारिक मॉडल बनाएं। अगला, विशिष्ट विशेषताओं, प्राथमिक कुंजियों और विदेशी कुंजियों को परिभाषित करके इसे एक तार्किक मॉडल में परिष्कृत करें। अंततः, भंडारण, प्रदर्शन और अनुक्रमण को संबोधित करते हुए, एक विशिष्ट डेटाबेस प्रबंधन प्रणाली के लिए अनुकूलित भौतिक मॉडल में तार्किक मॉडल को बदलें।"
+      },
+      {
+        "question": "Differentiate between Conceptual, Logical, and Physical data models with examples.",
+        "answerEn": "Conceptual model focuses on 'what' data is needed (e.g., Customer and Order entities). Logical model adds structure, attributes, and relationships without technical constraints (e.g., table fields and data types). Physical model includes DBMS-specific implementation details (e.g., SQL CREATE TABLE statements, indexes, and storage engines).",
+        "answerHi": "वैचारिक मॉडल इस बात पर ध्यान केंद्रित करता है कि किस डेटा की आवश्यकता है (जैसे, ग्राहक और ऑर्डर इकाइयां)। तार्किक मॉडल तकनीकी बाधाओं के बिना संरचना, विशेषताओं और संबंधों को जोड़ता है (जैसे, तालिका फ़ील्ड और डेटा प्रकार)। भौतिक मॉडल में DBMS-विशिष्ट कार्यान्वयन विवरण शामिल हैं (जैसे, SQL CREATE TABLE कथन, इंडेक्स और स्टोरेज इंजन)।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which data model represents the highest level of abstraction in database design?",
+        "options": [
+          "Conceptual Data Model",
+          "Logical Data Model",
+          "Physical Data Model",
+          "External Data Model"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The conceptual model is the highest level of abstraction, focusing on business concepts rather than technical details.",
+        "explanationHi": "वैचारिक मॉडल अमूर्तता का उच्चतम स्तर है, जो तकनीकी विवरणों के बजाय व्यावसायिक अवधारणाओं पर ध्यान केंद्रित करता है।"
+      },
+      {
+        "question": "What is the primary output of translating requirement models into data design?",
+        "options": [
+          "Source code",
+          "Data architecture and schema",
+          "Test cases",
+          "User manual"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Data modeling translates requirements into a database schema and data architecture.",
+        "explanationHi": "डेटा मॉडलिंग आवश्यकताओं को डेटाबेस स्कीमा और डेटा आर्किटेक्चर में अनुवादित करती है।"
+      },
+      {
+        "question": "Which model phase specifies primary and foreign keys independently of a specific DBMS?",
+        "options": [
+          "Physical Model",
+          "Logical Model",
+          "Conceptual Model",
+          "Context Model"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The logical model defines tables, columns, and keys independent of any specific database management system.",
+        "explanationHi": "तार्किक मॉडल किसी भी विशिष्ट डेटाबेस प्रबंधन प्रणाली से स्वतंत्र तालिकाएं, कॉलम और कुंजियों को परिभाषित करता है।"
+      },
+      {
+        "question": "SQL DDL scripts and indexes are designed during which data modeling phase?",
+        "options": [
+          "Conceptual Modeling",
+          "Logical Modeling",
+          "Physical Modeling",
+          "Requirement Analysis"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Physical modeling deals with the actual database implementation details like DDL scripts and indexing.",
+        "explanationHi": "भौतिक मॉडलिंग डीडीएल स्क्रिप्ट और इंडेक्सिंग जैसे वास्तविक डेटाबेस कार्यान्वयन विवरण से संबंधित है।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Explain the transition from analysis ER diagrams to design relational database schemas.",
+        "reason": "This tests the student's ability to bridge analysis and design phases effectively."
+      },
+      {
+        "question": "What are the key differences between logical and physical data modeling?",
+        "reason": "A frequently asked theoretical comparison question in university examinations."
+      },
+      {
+        "question": "How do data objects identified in the requirement model map into database tables?",
+        "reason": "Evaluates fundamental understanding of data transformation in software design."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": ""
+}

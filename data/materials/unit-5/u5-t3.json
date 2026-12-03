@@ -1,0 +1,234 @@
+{
+  "unitId": "unit-5",
+  "unitNumber": 5,
+  "topicId": "u5-t3",
+  "topicCode": "5.3",
+  "topicTitle": "Test planning and management: Test Strategy, Test Plan, Test Estimation, Test Case Design, Test Data Preparation, Test Progress Monitoring and Reporting.",
+  "status": "published",
+  "verificationStatus": "Published",
+  "verificationIssues": [],
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T15:22:00.954637+00:00",
+  "updatedAt": "2026-12-03T17:03:49.890004+00:00",
+  "content": {
+    "definitionEn": "Test Planning and Management is the systematic process of organizing, scheduling, estimating, and controlling testing activities to ensure a software product meets quality standards before release.",
+    "definitionHi": "टेस्ट प्लानिंग और मैनेजमेंट (Test Planning and Management) सॉफ्टवेयर टेस्टिंग गतिविधियों को व्यवस्थित, शेड्यूल, अनुमानित और नियंत्रित करने की एक व्यवस्थित प्रक्रिया है, जिससे यह सुनिश्चित होता है कि सॉफ्टवेयर रिलीज से पहले गुणवत्ता के मानकों को पूरा करता है।",
+    "explanationEn": "Test planning and management forms the backbone of successful Quality Assurance (QA). It begins with defining a Test Strategy, which is a high-level document outlining the testing approach for the organization. Next, a detailed Test Plan is created for a specific project, specifying resources, schedules, scope, and deliverables. Test Estimation uses historical data or expert judgment (such as Function Point Analysis or Three-Point Estimation) to calculate the effort and cost required. Following this, Test Case Design applies techniques like Boundary Value Analysis and Equivalence Partitioning to write precise test scripts. Test Data Preparation involves setting up valid and invalid datasets required to execute these cases. Finally, Test Progress Monitoring and Reporting track defect metrics and test execution status, ensuring stakeholders remain informed throughout the software lifecycle.",
+    "explanationHi": "टेस्ट प्लानिंग और मैनेजमेंट सफल क्वालिटी एश्योरेंस (QA) की रीढ़ है। इसकी शुरुआत टेस्ट स्ट्रेटजी (Test Strategy) को परिभाषित करने से होती है, जो संगठन के लिए टेस्टिंग के दृष्टिकोण को रेखांकित करने वाला एक उच्च-स्तरीय दस्तावेज़ है। इसके बाद, किसी विशिष्ट प्रोजेक्ट के लिए एक विस्तृत टेस्ट प्लान (Test Plan) बनाया जाता है, जिसमें संसाधनों, शेड्यूल, दायरे और डिलीवरएबल्स को निर्दिष्ट किया जाता है। टेस्ट एस्टीमेशन (Test Estimation) आवश्यक प्रयास और लागत की गणना करने के लिए ऐतिहासिक डेटा या विशेषज्ञ निर्णय (जैसे फंक्शन पॉइंट एनालिसिस) का उपयोग करता है। इसके बाद, टेस्ट केस डिज़ाइन (Test Case Design) सटीक टेस्ट स्क्रिप्ट लिखने के लिए बाउंड्री वैल्यू एनालिसिस और इक्वेलेंस पार्टीशनिंग जैसी तकनीकों का उपयोग करता है। टेस्ट डेटा प्रिपरेशन (Test Data Preparation) में इन मामलों को निष्पादित करने के लिए आवश्यक वैध और अवांछित डेटासेट स्थापित करना शामिल है। अंत में, टेस्ट प्रोग्रेस मॉनिटरिंग और रिपोर्टिंग (Test Progress Monitoring and Reporting) दोष मेट्रिक्स और टेस्ट निष्पादन की स्थिति को ट्रैक करती है, जिससे पूरे सॉफ्टवेयर जीवनचक्र के दौरान हितधारक सूचित रहते हैं।",
+    "keyConcepts": [
+      {
+        "en": "Test Strategy",
+        "hi": "टेस्ट स्ट्रेटजी (टेस्ट रणनीति)"
+      },
+      {
+        "en": "Test Plan",
+        "hi": "टेस्ट प्लान (परीक्षण योजना)"
+      },
+      {
+        "en": "Test Estimation",
+        "hi": "टेस्ट एस्टीमेशन (परीक्षण अनुमान)"
+      },
+      {
+        "en": "Test Case Design",
+        "hi": "टेस्ट केस डिज़ाइन"
+      },
+      {
+        "en": "Test Data Preparation",
+        "hi": "टेस्ट डेटा तैयार करना"
+      },
+      {
+        "en": "Test Progress Monitoring and Reporting",
+        "hi": "टेस्ट प्रगति की निगरानी और रिपोर्टिंग"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "E-Commerce Checkout Testing",
+        "en": "For an online shopping portal, the test team prepares a test plan covering payment gateway integration, designs test cases for valid and invalid credit cards, generates mock customer data, and reports daily execution metrics to management.",
+        "hi": "एक ऑनलाइन शॉपिंग पोर्टल के लिए, टेस्ट टीम पेमेंट गेटवे इंटीग्रेशन को कवर करने वाला टेस्ट प्लान तैयार करती है, वैध और अवांछित क्रेडिट कार्ड के लिए टेस्ट केस डिज़ाइन करती है, मॉक ग्राहक डेटा उत्पन्न करती है, और प्रबंधन को दैनिक निष्पादन मेट्रिक्स की रिपोर्ट करती है।"
+      },
+      {
+        "title": "Banking App Upgrade",
+        "en": "A bank updating its mobile application uses test estimation to allocate 120 person-hours for security and usability testing, creates a master test plan, and monitors test progress using defect density dashboards.",
+        "hi": "अपने मोबाइल एप्लिकेशन को अपडेट करने वाला बैंक सुरक्षा और उपयोगिता परीक्षण के लिए 120 व्यक्ति-घंटे आवंटित करने के लिए टेस्ट एस्टीमेशन का उपयोग करता है, एक मास्टर टेस्ट प्लान बनाता है, और दोष घनत्व डैशबोर्ड का उपयोग करके परीक्षण प्रगति की निगरानी करता है।"
+      }
+    ],
+    "diagramType": "Software Testing Lifecycle (STLC) Workflow",
+    "diagramLayout": "flow",
+    "sourceReference": "IEEE 829 Standard for Software Test Documentation",
+    "mermaidDiagram": "graph TD\n    A[Test Strategy Definition] --> B[Test Plan Creation]\n    B --> C[Test Estimation]\n    C --> D[Test Case Design]\n    D --> E[Test Data Preparation]\n    E --> F[Test Progress Monitoring and Reporting]",
+    "diagramComponents": [
+      {
+        "id": "comp1",
+        "name": "Test Strategy Definition",
+        "nameHi": "टेस्ट स्ट्रेटजी परिभाषा",
+        "roleEn": "Establishes organizational guidelines and testing types to be performed across projects.",
+        "roleHi": "संगठन के दिशा-निर्देश और सभी प्रोजेक्ट्स पर किए जाने वाले परीक्षण के प्रकारों को स्थापित करता है।",
+        "exampleEn": "Deciding to use Agile testing framework for all web apps.",
+        "exampleHi": "सभी वेब ऐप के लिए एजाइल टेस्टिंग फ्रेमवर्क का उपयोग करने का निर्णय लेना।",
+        "connectsTo": [
+          "Test Plan Creation"
+        ]
+      },
+      {
+        "id": "comp2",
+        "name": "Test Plan Creation",
+        "nameHi": "टेस्ट प्लान निर्माण",
+        "roleEn": "Outlines project-specific scope, resources, schedule, and deliverables.",
+        "roleHi": "प्रोजेक्ट-विशिष्ट दायरे, संसाधनों, शेड्यूल और डिलीवरएबल्स को रेखांकित करता है।",
+        "exampleEn": "Document detailing sprint-wise testing timelines for a mobile banking app.",
+        "exampleHi": "मोबाइल बैंकिंग ऐप के लिए स्प्रिंट-वार परीक्षण समयसीमा का विवरण देने वाला दस्तावेज़।",
+        "connectsTo": [
+          "Test Estimation"
+        ]
+      },
+      {
+        "id": "comp3",
+        "name": "Test Estimation",
+        "nameHi": "टेस्ट एस्टीमेशन (अनुमान)",
+        "roleEn": "Calculates effort, time, and cost required for testing activities.",
+        "roleHi": "परीक्षण गतिविधियों के लिए आवश्यक प्रयास, समय और लागत की गणना करता है।",
+        "exampleEn": "Estimating 50 hours for writing and executing login test cases.",
+        "exampleHi": "लॉगिन टेस्ट केस लिखने और निष्पादित करने के लिए 50 घंटे का अनुमान लगाना।",
+        "connectsTo": [
+          "Test Case Design"
+        ]
+      },
+      {
+        "id": "comp4",
+        "name": "Test Case Design",
+        "nameHi": "टेस्ट केस डिज़ाइन",
+        "roleEn": "Creates concrete inputs, execution conditions, and expected results.",
+        "roleHi": "ठोस इनपुट, निष्पादन स्थितियां और अपेक्षित परिणाम बनाता है।",
+        "exampleEn": "Writing test scripts for boundary value conditions in input fields.",
+        "exampleHi": "इनपुट फ़ील्ड में बाउंड्री वैल्यू स्थितियों के लिए टेस्ट स्क्रिप्ट लिखना।",
+        "connectsTo": [
+          "Test Data Preparation"
+        ]
+      },
+      {
+        "id": "comp5",
+        "name": "Test Data Preparation",
+        "nameHi": "टेस्ट डेटा तैयार करना",
+        "roleEn": "Gathers or generates realistic data needed to execute test cases.",
+        "roleHi": "टेस्ट केस निष्पादित करने के लिए आवश्यक यथार्थवादी डेटा एकत्र या उत्पन्न करता है।",
+        "exampleEn": "Creating a database of 500 test user profiles with active and expired statuses.",
+        "exampleHi": "सक्रिय और समाप्त स्थितियों के साथ 500 टेस्ट यूजर प्रोफाइल का डेटाबेस बनाना।",
+        "connectsTo": [
+          "Test Progress Monitoring and Reporting"
+        ]
+      },
+      {
+        "id": "comp6",
+        "name": "Test Progress Monitoring and Reporting",
+        "nameHi": "टेस्ट प्रगति की निगरानी और रिपोर्टिंग",
+        "roleEn": "Tracks execution metrics, defect counts, and provides status updates to stakeholders.",
+        "roleHi": "निष्पादन मेट्रिक्स, दोष गणना को ट्रैक करता है और हितधारकों को स्थिति अपडेट प्रदान करता है।",
+        "exampleEn": "Generating daily defect leakage and pass/fail summary reports.",
+        "exampleHi": "दैनिक दोष रिसाव और पास/फेल सारांश रिपोर्ट तैयार करना।",
+        "connectsTo": []
+      }
+    ],
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is the difference between Test Strategy and Test Plan?",
+        "answerEn": "A Test Strategy is a high-level organizational document that defines the overall testing approach, whereas a Test Plan is a project-specific document detailing scope, schedule, resources, and activities.",
+        "answerHi": "टेस्ट स्ट्रेटजी एक उच्च-स्तरीय संगठनात्मक दस्तावेज़ है जो समग्र परीक्षण दृष्टिकोण को परिभाषित करता है, जबकि टेस्ट प्लान एक प्रोजेक्ट-विशिष्ट दस्तावेज़ है जो दायरे, शेड्यूल, संसाधनों और गतिविधियों का विवरण देता है।"
+      },
+      {
+        "question": "Why is Test Data Preparation important?",
+        "answerEn": "Test Data Preparation ensures that the testing environment has valid, invalid, and boundary data required to thoroughly execute test cases and validate application behavior.",
+        "answerHi": "टेस्ट डेटा तैयार करना यह सुनिश्चित करता है कि परीक्षण वातावरण में टेस्ट केस को पूरी तरह से निष्पादित करने और एप्लिकेशन के व्यवहार को मान्य करने के लिए आवश्यक वैध, अवांछित और सीमा डेटा मौजूद है।"
+      },
+      {
+        "question": "What is the objective of Test Progress Monitoring?",
+        "answerEn": "The objective is to compare actual test progress against the planned schedule, identify bottlenecks, track defect resolution, and take corrective actions promptly.",
+        "answerHi": "इसका उद्देश्य नियोजित शेड्यूल के मुकाबले वास्तविक परीक्षण प्रगति की तुलना करना, बाधाओं की पहचान करना, दोष समाधान को ट्रैक करना और तुरंत सुधारात्मक कार्रवाई करना है।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the major components of a comprehensive Test Plan document according to IEEE standards.",
+        "answerEn": "A comprehensive Test Plan includes Test Plan Identifier, Introduction, Test Items (features to be tested), Features to be Tested and Not to be Tested, Approach (Strategy), Item Pass/Fail Criteria, Test Deliverables, Testing Tasks, Environmental Needs, Responsibilities, Schedule, and Risks/Mitigation.",
+        "answerHi": "एक व्यापक टेस्ट प्लान में टेस्ट प्लान आइडेंटिफ़ायर, परिचय, टेस्ट आइटम (परीक्षण की जाने वाली विशेषताएं), परीक्षण की जाने वाली और न की जाने वाली विशेषताएं, दृष्टिकोण (स्ट्रेटजी), आइटम पास/फेल मानदंड, टेस्ट डिलीवरएबल्स, परीक्षण कार्य, पर्यावरण की आवश्यकताएं, जिम्मेदारियां, शेड्यूल और जोखिम/शमन शामिल हैं।"
+      },
+      {
+        "question": "Describe the relationship between Test Estimation, Test Case Design, and Test Data Preparation in the testing lifecycle.",
+        "answerEn": "Test Estimation determines the effort and resources needed, which sets the boundaries for Test Case Design (identifying how many test cases can be written). Once test cases are designed, Test Data Preparation identifies the specific inputs, mock databases, and files required to execute those test cases successfully.",
+        "answerHi": "टेस्ट एस्टीमेशन आवश्यक प्रयास और संसाधनों निर्धारित करता है, जो टेस्ट केस डिज़ाइन (कितने टेस्ट केस लिखे जा सकते हैं) के लिए सीमाएं तय करता है। एक बार टेस्ट केस डिज़ाइन हो जाने के बाद, टेस्ट डेटा प्रिपरेशन उन टेस्ट केस को सफलतापूर्वक निष्पादित करने के लिए आवश्यक विशिष्ट इनपुट, मॉक डेटाबेस और फ़ाइलों की पहचान करता है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which document is typically prepared at the organizational level rather than for a single project?",
+        "options": [
+          "Test Plan",
+          "Test Strategy",
+          "Test Script",
+          "Bug Report"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "A Test Strategy is a generic, high-level document applicable across multiple projects in an organization.",
+        "explanationHi": "टेस्ट स्ट्रेटजी एक जेनेरिक, उच्च-स्तरीय दस्तावेज़ है जो संगठन के कई प्रोजेक्ट्स पर लागू होता ਹੈ।"
+      },
+      {
+        "question": "What is the primary purpose of Test Case Design?",
+        "options": [
+          "To allocate project budget",
+          "To write code for the software",
+          "To define specific inputs, execution conditions, and expected outputs",
+          "To install servers"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Test Case Design focuses on specifying exact inputs and expected results to test specific software functionalities.",
+        "explanationHi": "टेस्ट केस डिज़ाइन विशिष्ट सॉफ्टवेयर कार्यक्षमताओं का परीक्षण करने के लिए सटीक इनपुट और अपेक्षित परिणामों को निर्दिष्ट करने पर केंद्रित है।"
+      },
+      {
+        "question": "Which of the following is an activity during Test Progress Monitoring?",
+        "options": [
+          "Writing requirement specifications",
+          "Tracking test execution status and reporting defects",
+          "Coding the software module",
+          "Purchasing hardware components"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Test progress monitoring involves tracking execution metrics and reporting defects to stakeholders.",
+        "explanationHi": "टेस्ट प्रगति निगरानी में निष्पादन मेट्रिक्स को ट्रैक करना और हितधारकों को दोषों की रिपोर्ट करना शामिल है।"
+      },
+      {
+        "question": "IEEE 829 standard is primarily used for what purpose?",
+        "options": [
+          "Software architectural design",
+          "Software test documentation (Test Plans, Summaries, etc.)",
+          "Object-oriented modeling",
+          "Database normalization"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "IEEE 829 is the standard for software test documentation, covering test plans, design specifications, and test incident reports.",
+        "explanationHi": "IEEE 829 सॉफ्टवेयर परीक्षण दस्तावेज़ीकरण के लिए मानक है, जिसमें टेस्ट प्लान, डिज़ाइन विनिर्देश और टेस्ट इंसिडेंट रिपोर्ट शामिल हैं।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Differentiate between Test Strategy and Test Plan with suitable examples.",
+        "reason": "Frequently asked conceptual question in university examinations to test planning clarity."
+      },
+      {
+        "question": "Explain the step-by-step procedure of Test Case Design and Test Data Preparation.",
+        "reason": "Important for evaluating practical understanding of how testing inputs are formulated."
+      },
+      {
+        "question": "What are the key metrics monitored during Test Progress Monitoring and Reporting?",
+        "reason": "Crucial topic for understanding QA governance and project status tracking."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": ""
+}

@@ -1,0 +1,210 @@
+{
+  "unitId": "unit-2",
+  "unitNumber": 2,
+  "topicId": "u2-t2",
+  "topicCode": "2.2",
+  "topicTitle": "Communication practices, planning practices, modeling Practices. Construction practices, software deployment (Statement and meaning of each Principles for each practice).",
+  "status": "published",
+  "verificationStatus": "Published",
+  "verificationIssues": [],
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T15:02:54.347484+00:00",
+  "updatedAt": "2026-12-03T16:58:40.907112+00:00",
+  "content": {
+    "definitionEn": "Software Engineering practices comprise a set of core principles across communication, planning, modeling, construction, and deployment that guide developers from requirements gathering to system delivery.",
+    "definitionHi": "सॉफ्टवेयर इंजीनियरिंग अभ्यास (practices) में संचार, योजना, मॉडलिंग, निर्माण और परिनियोजन के वे मुख्य सिद्धांत शामिल हैं जो डेवलपर्स को आवश्यकताओं को जुटाने से लेकर सिस्टम को डिलीवर करने तक मार्गदर्शन करते हैं।",
+    "explanationEn": "Software development is not a random activity; it follows structured practices to ensure quality. Communication practices help understand stakeholders' problems and requirements. Planning practices establish a roadmap, estimating cost, schedule, and resources. Modeling practices create representations (models) of the system architecture and data flow to better understand the design before writing code. Construction practices involve actual coding and testing to build the software product. Finally, deployment practices ensure the software is delivered to customers, installed correctly, and supported through feedback and maintenance.",
+    "explanationHi": "सॉफ़्टवेयर विकास कोई यादृच्छिक गतिविधि नहीं है; यह गुणवत्ता सुनिश्चित करने के लिए संरचित प्रथाओं का पालन करता है। संचार अभ्यास हितधारकों की समस्याओं और आवश्यकताओं को समझने में मदद करते हैं। योजना अभ्यास लागत, समय और संसाधनों का अनुमान लगाकर एक रोडमैप तैयार करते हैं। मॉडलिंग अभ्यास कोड लिखने से पहले डिज़ाइन को बेहतर ढंग से समझने के लिए सिस्टम आर्किटेक्चर और डेटा प्रवाह का प्रतिनिधित्व (मॉडल) बनाते हैं। निर्माण अभ्यास में सॉफ़्टवेयर उत्पाद बनाने के लिए वास्तविक कोडिंग और परीक्षण शामिल हैं। अंत में, परिनियोजन अभ्यास यह सुनिश्चित करता है कि सॉफ़्टवेयर ग्राहकों तक पहुँचाया जाए, सही ढंग से स्थापित किया जाए, और फीडबैक और रखरखाव के माध्यम से समर्थित हो।",
+    "keyConcepts": [
+      {
+        "en": "Communication Principles: Listen, prepare, collaborate, and validate requirements with stakeholders.",
+        "hi": "संचार सिद्धांत: हितधारकों के साथ सुनें, तैयारी करें, सहयोग करें और आवश्यकताओं को सत्यापित करें।"
+      },
+      {
+        "en": "Planning Principles: Understand scope, define workflow, track progress, and manage risks.",
+        "hi": "योजना सिद्धांत: दायरे को समझें, वर्कफ़्लो को परिभाषित करें, प्रगति को ट्रैक करें और जोखिमों का प्रबंधन करें।"
+      },
+      {
+        "en": "Modeling & Construction Principles: Design architectural models and write clean, tested code.",
+        "hi": "मॉडलिंग और निर्माण सिद्धांत: वास्तुकला के मॉडल डिज़ाइन करें और साफ, परीक्षण किया गया कोड लिखें।"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "E-Commerce App Development Lifecycle",
+        "en": "For an online shopping app, communication gathers user login and payment needs, planning sets a 3-month timeline, modeling creates database diagrams, construction writes the Java/React code, and deployment releases it to Google Play Store.",
+        "hi": "एक ऑनलाइन शॉपिंग ऐप के लिए, संचार उपयोगकर्ता लॉगिन और भुगतान की जरूरतों को इकट्ठा करता है, योजना 3 महीने की समय सीमा निर्धारित करती है, मॉडलिंग डेटाबेस आरेख बनाती है, निर्माण जावा/रिएक्ट कोड लिखता है, और परिनियोजन इसे Google Play Store पर जारी करता है।"
+      },
+      {
+        "title": "Hospital Management System",
+        "en": "Doctors' requirements are communicated, project milestones are planned, data flow models are built, software is coded and unit tested, and finally deployed securely on hospital servers.",
+        "hi": "डॉक्टरों की आवश्यकताओं का संचार किया जाता है, परियोजना के मील के पत्थर की योजना बनाई जाती है, डेटा प्रवाह मॉडल बनाए जाते हैं, सॉफ्टवेयर को कोडित और परीक्षण किया जाता है, और अंत में अस्पताल के सर्वर पर सुरक्षित रूप से तैनात किया जाता है।"
+      }
+    ],
+    "diagramType": "Waterfall SDLC",
+    "diagramLayout": "flow",
+    "sourceReference": "Pressman Software Engineering A Practitioner's Approach",
+    "mermaidDiagram": "graph TD\n    Communication --> Planning\n    Planning --> Modeling\n    Modeling --> Construction\n    Construction --> Deployment",
+    "diagramComponents": [
+      {
+        "id": "comp1",
+        "name": "Communication Practice",
+        "nameHi": "संचार अभ्यास",
+        "roleEn": "Gathers requirements and builds understanding with stakeholders.",
+        "roleHi": "आवश्यकताओं को एकत्र करता है और हितधारकों के साथ समझ बनाता है।",
+        "exampleEn": "Conducting interviews with bank managers for a new ATM software.",
+        "exampleHi": "नए एटीएम सॉफ्टवेयर के लिए बैंक प्रबंधकों के साथ साक्षात्कार आयोजित करना।",
+        "connectsTo": [
+          "Planning Practice"
+        ]
+      },
+      {
+        "id": "comp2",
+        "name": "Planning Practice",
+        "nameHi": "योजना अभ्यास",
+        "roleEn": "Establishes a project plan, schedule, and resource allocation.",
+        "roleHi": "एक परियोजना योजना, अनुसूची और संसाधन आवंटन स्थापित करता है।",
+        "exampleEn": "Creating a Gantt chart and estimating project completion in 6 months.",
+        "exampleHi": "गैंट चार्ट बनाना और 6 महीने में परियोजना के पूरा होने का अनुमान लगाना।",
+        "connectsTo": [
+          "Modeling Practice"
+        ]
+      },
+      {
+        "id": "comp3",
+        "name": "Modeling Practice",
+        "nameHi": "मॉडलिंग अभ्यास",
+        "roleEn": "Creates analysis and design models to visualize system architecture.",
+        "roleHi": "सिस्टम आर्किटेक्चर की कल्पना करने के लिए विश्लेषण और डिज़ाइन मॉडल बनाता है।",
+        "exampleEn": "Drawing UML Class Diagrams and Data Flow Diagrams.",
+        "exampleHi": "यूएमएल क्लास आरेख और डेटा फ्लो आरेख बनाना।",
+        "connectsTo": [
+          "Construction Practice"
+        ]
+      },
+      {
+        "id": "comp4",
+        "name": "Construction Practice",
+        "nameHi": "निर्माण अभ्यास",
+        "roleEn": "Involves coding the software and performing unit/integration testing.",
+        "roleHi": "सॉफ़्टवेयर को कोडिंग करना और यूनिट/इंटीग्रेशन परीक्षण करना शामिल है।",
+        "exampleEn": "Writing Python code and testing functions using PyTest.",
+        "exampleHi": "पायथन कोड लिखना और PyTest का उपयोग करके कार्यों का परीक्षण करना।",
+        "connectsTo": [
+          "Deployment Practice"
+        ]
+      },
+      {
+        "id": "comp5",
+        "name": "Deployment Practice",
+        "nameHi": "परिनियोजन अभ्यास",
+        "roleEn": "Delivers the software to the user, provides feedback mechanism and support.",
+        "roleHi": "उपयोगकर्ता को सॉफ़्टवेयर वितरित करता है, प्रतिक्रिया तंत्र और सहायता प्रदान करता है।",
+        "exampleEn": "Releasing an app update to Apple App Store and monitoring user reviews.",
+        "exampleHi": "Apple App Store पर ऐप अपडेट जारी करना और उपयोगकर्ता समीक्षाओं की निगरानी करना।",
+        "connectsTo": []
+      }
+    ],
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is the primary goal of communication practices in software engineering?",
+        "answerEn": "To understand the stakeholder's problem, gather requirements, and establish a baseline for software development.",
+        "answerHi": "हितधारक की समस्या को समझना, आवश्यकताओं को एकत्र करना और सॉफ्टवेयर विकास के लिए एक आधार स्थापित करना।"
+      },
+      {
+        "question": "Why is modeling practice important before construction?",
+        "answerEn": "It allows developers and stakeholders to visualize the system design, catch errors early, and ensure architectural soundness before writing code.",
+        "answerHi": "यह डेवलपर्स और हितधारकों को सिस्टम डिज़ाइन की कल्पना करने, त्रुटियों को जल्दी पकड़ने और कोड लिखने से पहले वास्तुकला की सुदृढ़ता सुनिश्चित करने की अनुमति देता है।"
+      },
+      {
+        "question": "What activities are included in deployment practices?",
+        "answerEn": "Delivering software to users, installation, user training, feedback collection, and maintenance support.",
+        "answerHi": "उपयोगकर्ताओं को सॉफ्टवेयर वितरित करना, स्थापना, उपयोगकर्ता प्रशिक्षण, प्रतिक्रिया संग्रह और रखरखाव सहायता।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain all five generic software engineering practices (Communication, Planning, Modeling, Construction, Deployment) with their core principles.",
+        "answerEn": "Detailed explanation of each practice: Communication focuses on listening and collaboration; Planning establishes project scope, timeline, and risk management; Modeling creates analysis and design representations; Construction involves coding and rigorous testing; Deployment delivers the product to the end user with ongoing support.",
+        "answerHi": "प्रत्येक अभ्यास की विस्तृत व्याख्या: संचार सुनने और सहयोग पर ध्यान केंद्रित करता है; योजना परियोजना के दायरे, समय सीमा और जोखिम प्रबंधन को स्थापित करती है; मॉडलिंग विश्लेषण और डिज़ाइन प्रतिनिधित्व बनाती है; निर्माण में कोडिंग और कठोर परीक्षण शामिल है; परिनियोजन निरंतर सहायता के साथ अंतिम उपयोगकर्ता को उत्पाद वितरित करता है।"
+      },
+      {
+        "question": "How do modeling and construction practices interact during the software development lifecycle? Explain with examples.",
+        "answerEn": "Modeling provides the blueprint (like architectural diagrams and data structures), while construction translates these blueprints into executable code and validates them through testing. For example, a Class Diagram (Modeling) is directly converted into Java classes (Construction).",
+        "answerHi": "मॉडलिंग ब्लूप्रिंट प्रदान करती है (जैसे वास्तुशिल्प आरेख और डेटा संरचनाएं), जबकि निर्माण इन ब्लूप्रिंट को निष् ejecutable कोड में अनुवादित करता है और परीक्षण के माध्यम से उन्हें मान्य करता है। उदाहरण के लिए, एक क्लास आरेख (मॉडलिंग) को सीधे जावा कक्षाओं (निर्माण) में परिवर्तित किया जाता है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which software engineering practice focuses directly on gathering user requirements and stakeholder communication?",
+        "options": [
+          "Planning Practice",
+          "Communication Practice",
+          "Construction Practice",
+          "Deployment Practice"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Communication practice is specifically designed for listening, collaborating, and understanding user requirements.",
+        "explanationHi": "संचार अभ्यास विशेष रूप से सुनने, सहयोग करने और उपयोगकर्ता की आवश्यकताओं को समझने के लिए डिज़ाइन किया गया है।"
+      },
+      {
+        "question": "Creating UML diagrams and system architecture models falls under which practice?",
+        "options": [
+          "Modeling Practice",
+          "Construction Practice",
+          "Deployment Practice",
+          "Planning Practice"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Modeling practice involves creating analysis and design representations of the software.",
+        "explanationHi": "मॉडलिंग अभ्यास में सॉफ्टवेयर के विश्लेषण और डिजाइन प्रतिनिधित्व बनाना शामिल है।"
+      },
+      {
+        "question": "Writing source code and executing unit tests are key components of:",
+        "options": [
+          "Communication Practice",
+          "Planning Practice",
+          "Construction Practice",
+          "Deployment Practice"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Construction practice involves actual coding and testing to build the software product.",
+        "explanationHi": "निर्माण अभ्यास में सॉफ्टवेयर उत्पाद बनाने के लिए वास्तविक कोडिंग और परीक्षण शामिल है।"
+      },
+      {
+        "question": "Delivering the completed software system to the customer environment is part of:",
+        "options": [
+          "Deployment Practice",
+          "Modeling Practice",
+          "Planning Practice",
+          "Communication Practice"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Deployment practice deals with delivery, installation, feedback, and support for the end user.",
+        "explanationHi": "परिनियोजन अभ्यास अंतिम उपयोगकर्ता के लिए वितरण, स्थापना, प्रतिक्रिया और समर्थन से संबंधित है।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Discuss the principles of planning practices and why risk management is a vital part of it.",
+        "reason": "Planning and risk management are high-weightage topics in university exams regarding project estimation and scheduling."
+      },
+      {
+        "question": "Differentiate between modeling practices and construction practices with suitable examples.",
+        "reason": "Frequently asked conceptual question to test the student's understanding of design versus implementation phases."
+      },
+      {
+        "question": "What is the significance of deployment practices in modern agile software development?",
+        "reason": "With Continuous Integration and Continuous Deployment (CI/CD) being industry standards, this question bridges theory with modern practice."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": ""
+}

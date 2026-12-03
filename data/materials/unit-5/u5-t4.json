@@ -1,0 +1,216 @@
+{
+  "unitId": "unit-5",
+  "unitNumber": 5,
+  "topicId": "u5-t4",
+  "topicCode": "5.4",
+  "topicTitle": "Software Quality Management vs. Software Quality Assurance. Phases of Software Quality Assurance: Planning, Activities Audit, and review.",
+  "status": "published",
+  "verificationStatus": "Published",
+  "verificationIssues": [],
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T15:22:13.469979+00:00",
+  "updatedAt": "2026-12-03T17:04:11.248181+00:00",
+  "content": {
+    "definitionEn": "Software Quality Management (SQM) is an overarching management process that ensures the software satisfies both functional requirements and implicit user needs through continuous improvement. Software Quality Assurance (SQA) is a subset of SQM focused on systematically evaluating processes and standards used to build the software to prevent defects before they occur.",
+    "definitionHi": "सॉफ्टवेयर क्वालिटी मैनेजमेंट (SQM) एक व्यापक प्रबंधन प्रक्रिया है जो यह सुनिश्चित करती है कि सॉफ्टवेयर निरंतर सुधार के माध्यम से कार्यात्मक आवश्यकताओं और उपयोगकर्ता की जरूरतों दोनों को पूरा करता है। सॉफ्टवेयर क्वालिटी Assurance (SQA) उसी का एक हिस्सा है जो सॉफ्टवेयर बनाने में उपयोग होने वाली प्रक्रियाओं और मानकों का व्यवस्थित रूप से मूल्यांकन करने पर ध्यान केंद्रित करता है ताकि दोषों को होने से पहले ही रोका जा सके।",
+    "explanationEn": "Software Quality Management involves an organization-wide effort to direct and control an organization with regard to quality. It sets the policies, goals, and organizational structures required to achieve high quality. Software Quality Assurance (SQA) acts as the operational arm of SQM. SQA activities are not just about finding bugs after the code is written (which is testing); rather, SQA focuses on defect prevention by auditing processes, establishing coding standards, and reviewing artifacts.\n\nThe SQA process flows through well-defined phases. The first phase is SQA Planning, where quality goals, standards, metrics, and resources are defined in a formal SQA plan at the start of the project. The second phase involves Activities Audit, where an independent quality team monitors development tasks, testing processes, and deliverables to ensure compliance with the predefined standards. The final phase is Review, which includes formal technical reviews, code walkthroughs, and milestone inspections to validate that deliverables meet the required quality criteria before proceeding to the next stage.",
+    "explanationHi": "सॉफ्टवेयर क्वालिटी मैनेजमेंट (SQM) गुणवत्ता के संबंध में किसी संगठन को निर्देशित और नियंत्रित करने का एक संपूर्ण प्रयास है। यह उच्च गुणवत्ता प्राप्त करने के लिए आवश्यक नीतियों, लक्ष्यों और संगठनात्मक संरचनाओं को निर्धारित करता है। सॉफ्टवेयर क्वालिटी Assurance (SQA) इस प्रक्रिया का संचालन अंग है। SQA गतिविधियां केवल कोड लिखने के बाद बग खोजने के बारे में नहीं हैं (जो कि टेस्टिंग है); बल्कि SQA प्रक्रियाओं का ऑडिट करके, कोडिंग मानक स्थापित करके और दस्तावेजों की समीक्षा करके दोषों को रोकने पर ध्यान केंद्रित करता है।\n\nSQA प्रक्रिया अच्छी तरह से परिभाषित चरणों से होकर गुजरती है। पहला चरण SQA प्लानिंग है, जहां प्रोजेक्ट की शुरुआत में एक औपचारिक SQA योजना में गुणवत्ता लक्ष्यों, मानकों, मेट्रिक्स और संसाधनों को परिभाषित किया जाता है। दूसरे चरण में एक्टिविटीज ऑडिट शामिल है, जहां एक स्वतंत्र गुणवत्ता टीम यह सुनिश्चित करने के लिए विकास कार्यों और डिलिवरेबल्स की निगरानी करती है कि वे पूर्व-निर्धारित मानकों का पालन कर रहे हैं। अंतिम चरण रिव्यू (समीक्षा) है, जिसमें यह जांचने के लिए औपचारिक तकनीकी समीक्षा, कोड वॉकथ्रू और निरीक्षण शामिल हैं कि अगले चरण में जाने से पहले डिलिवरेबल्स आवश्यक गुणवत्ता मानदंडों को पूरा करते हैं या नहीं।",
+    "keyConcepts": [
+      {
+        "en": "Software Quality Management (SQM)",
+        "hi": "सॉफ्टवेयर क्वालिटी मैनेजमेंट (SQM)"
+      },
+      {
+        "en": "Software Quality Assurance (SQA)",
+        "hi": "सॉफ्टवेयर क्वालिटी Assurance (SQA)"
+      },
+      {
+        "en": "SQA Planning",
+        "hi": "SQA प्लानिंग (योजना)"
+      },
+      {
+        "en": "Process Audit and Review",
+        "hi": "प्रक्रिया ऑडिट और समीक्षा"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Banking App SQA Plan",
+        "en": "For a mobile banking application, the SQA team creates a quality plan specifying that all transactions must meet ISO 25010 security and reliability standards, auditing the coding process weekly and conducting milestone reviews before release.",
+        "hi": "एक मोबाइल बैंकिंग एप्लिकेशन के लिए, SQA टीम एक गुणवत्ता योजना बनाती है जो यह निर्दिष्ट करती है कि सभी लेनदेन ISO 25010 सुरक्षा और विश्वसनीयता मानकों को पूरा करते हैं, साप्ताहिक रूप से कोडिंग प्रक्रिया का ऑडिट करते हैं और रिलीज़ से पहले मील का पत्थर समीक्षा करते हैं।"
+      },
+      {
+        "title": "E-commerce Code Review",
+        "en": "During an e-commerce platform development, senior developers conduct formal technical reviews and audits on the payment gateway module to prevent security loopholes before final testing.",
+        "hi": "ई-कॉमर्स प्लेटफॉर्म के विकास के दौरान, वरिष्ठ डेवलपर अंतिम परीक्षण से पहले सुरक्षा कमियों को रोकने के लिए भुगतान गेटवे मॉड्यूल पर औपचारिक तकनीकी समीक्षा और ऑडिट करते हैं।"
+      }
+    ],
+    "diagramType": "Waterfall SDLC",
+    "diagramLayout": "flow",
+    "sourceReference": "IEEE Standard for Software Quality Assurance Processes (IEEE Std 730)",
+    "mermaidDiagram": "graph TD\n    SQM[Software Quality Management] --> SQA[Software Quality Assurance]\n    SQA --> Planning[SQA Planning Phase]\n    Planning --> Audit[SQA Activities Audit Phase]\n    Audit --> Review[Review and Milestone Inspection]\n    Review --> Improvement[Continuous Quality Improvement]",
+    "diagramComponents": [
+      {
+        "id": "comp1",
+        "name": "Software Quality Management",
+        "nameHi": "सॉफ्टवेयर क्वालिटी मैनेजमेंट",
+        "roleEn": "Top-level management strategy and policies for software quality across the organization.",
+        "roleHi": "संगठन में सॉफ्टवेयर गुणवत्ता के लिए उच्च-स्तरीय प्रबंधन रणनीति और नीतियां।",
+        "exampleEn": "Setting organizational targets for defect density.",
+        "exampleHi": "दोष घनत्व के लिए संगठनात्मक लक्ष्य निर्धारित करना।",
+        "connectsTo": [
+          "Software Quality Assurance"
+        ]
+      },
+      {
+        "id": "comp2",
+        "name": "Software Quality Assurance",
+        "nameHi": "सॉफ्टवेयर क्वालिटी Assurance",
+        "roleEn": "Operational framework to monitor processes and ensure standards compliance.",
+        "roleHi": "प्रक्रियाओं की निगरानी करने और मानकों के अनुपालन को सुनिश्चित करने के लिए परिचालन ढांचा।",
+        "exampleEn": "Defining coding guidelines and testing protocols.",
+        "exampleHi": "कोडिंग दिशानिर्देश और परीक्षण प्रोटोकॉल परिभाषित करना।",
+        "connectsTo": [
+          "SQA Planning Phase"
+        ]
+      },
+      {
+        "id": "comp3",
+        "name": "SQA Planning Phase",
+        "nameHi": "SQA प्लानिंग चरण",
+        "roleEn": "Defines quality goals, metrics, checklists, and resources needed for the project.",
+        "roleHi": "प्रोजेक्ट के लिए आवश्यक गुणवत्ता लक्ष्यों, मेट्रिक्स, चेकलिस्ट और संसाधनों को परिभाषित करता है।",
+        "exampleEn": "Creating the master SQA plan document at project kickoff.",
+        "exampleHi": "प्रोजेक्ट किकऑफ पर मास्टर SQA योजना दस्तावेज़ तैयार करना।",
+        "connectsTo": [
+          "SQA Activities Audit Phase"
+        ]
+      },
+      {
+        "id": "comp4",
+        "name": "SQA Activities Audit Phase",
+        "nameHi": "SQA एक्टिविटीज ऑडिट चरण",
+        "roleEn": "Monitors development lifecycle activities to check if processes are strictly followed.",
+        "roleHi": "यह जांचने के लिए विकास जीवनचक्र गतिविधियों की निगरानी करता है कि प्रक्रियाओं का सख्ती से पालन किया जा रहा है या नहीं।",
+        "exampleEn": "Auditing GitHub pull requests against coding standards.",
+        "exampleHi": "कोडिंग मानकों के विरुद्ध GitHub पुल अनुरोधों का ऑडिट करना।",
+        "connectsTo": [
+          "Review and Milestone Inspection"
+        ]
+      },
+      {
+        "id": "comp5",
+        "name": "Review and Milestone Inspection",
+        "nameHi": "रिव्यू और माइलस्टोन निरीक्षण",
+        "roleEn": "Evaluates project deliverables through technical reviews before moving to production.",
+        "roleHi": "उत्पादन में जाने से पहले तकनीकी समीक्षाओं के माध्यम से प्रोजेक्ट डिलिवरेबल्स का मूल्यांकन करता है।",
+        "exampleEn": "Conducting phase-end design review meetings.",
+        "exampleHi": "चरण-समाप्ति डिज़ाइन समीक्षा बैठकें आयोजित करना।",
+        "connectsTo": [
+          "Continuous Quality Improvement"
+        ]
+      }
+    ],
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is the difference between SQM and SQA?",
+        "answerEn": "SQM is the overarching management function that directs quality policies and culture, whereas SQA is a subset of SQM focused on process evaluation and defect prevention.",
+        "answerHi": "SQM एक व्यापक प्रबंधन कार्य है जो गुणवत्ता नीतियों और संस्कृति को निर्देशित करता है, जबकि SQA, SQM का एक हिस्सा है जो प्रक्रिया मूल्यांकन और दोष निवारण पर केंद्रित है।"
+      },
+      {
+        "question": "What is SQA Planning?",
+        "answerEn": "SQA Planning is the initial phase where quality objectives, standards, metrics, and responsibilities are documented in an SQA plan.",
+        "answerHi": "SQA प्लानिंग वह प्रारंभिक चरण है जहाँ गुणवत्ता उद्देश्यों, मानकों, मेट्रिक्स और जिम्मेदारियों को SQA योजना में प्रलेखित किया जाता है।"
+      },
+      {
+        "question": "What is the purpose of an SQA Audit?",
+        "answerEn": "An SQA audit ensures that project teams are actually following the defined processes, procedures, and standards during development.",
+        "answerHi": "SQA ऑडिट यह सुनिश्चित करता है कि प्रोजेक्ट टीमें विकास के दौरान वास्तव में परिभाषित प्रक्रियाओं, प्रक्रियाओं और मानकों का पालन कर रही हैं।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain Software Quality Management and differentiate it clearly from Software Quality Assurance.",
+        "answerEn": "Software Quality Management (SQM) covers all activities through which an organization defines quality policies, objectives, and responsibilities. It ensures that the entire software enterprise delivers quality products. Software Quality Assurance (SQA) is a subset of SQM that concentrates specifically on process monitoring, auditing, and adherence to standards. While SQM establishes the quality framework and corporate culture, SQA executes the planned quality tasks, checks process compliance, and prevents defects. Detailed differences include scope (SQM is organizational, SQA is project/process-oriented), focus (SQM focuses on overall management, SQA on standards adherence), and responsibility (SQM involves top management, SQA involves dedicated quality engineers).",
+        "answerHi": "सॉफ्टवेयर क्वालिटी मैनेजमेंट (SQM) उन सभी गतिविधियों को कवर करता है जिनके माध्यम से कोई संगठन गुणवत्ता नीतियों, उद्देश्यों और जिम्मेदारियों को परिभाषित करता है। यह सुनिश्चित करता है कि पूरा सॉफ्टवेयर उद्यम गुणवत्तापूर्ण उत्पाद प्रदान करे। सॉफ्टवेयर क्वालिटी Assurance (SQA) SQM का एक उपसमुच्चय है जो विशेष रूप से प्रक्रिया की निगरानी, ऑडिट और मानकों के पालन पर ध्यान केंद्रित करता है। जबकि SQM गुणवत्ता ढांचे और कॉर्पोरेट संस्कृति को स्थापित करता है, SQA नियोजित गुणवत्ता कार्यों को निष्पादित करता है, प्रक्रिया अनुपालन की जांच करता है और दोषों को रोकता है।"
+      },
+      {
+        "question": "Describe the major phases of Software Quality Assurance: Planning, Activities Audit, and Review.",
+        "answerEn": "The SQA process is executed in structured phases to ensure defect prevention. 1) SQA Planning Phase: Conducted at the project outset, this phase involves creating an SQA plan that outlines quality standards, evaluation criteria, required documentation, and roles. 2) Activities Audit Phase: Throughout the SDLC, SQA personnel monitor and audit development activities, source code, and test artifacts to verify compliance with the SQA plan and organizational standards. 3) Review and Milestone Inspection Phase: Formal technical reviews, walkthroughs, and milestone audits are conducted to inspect deliverables at the end of specific phases (like requirements or design) before approval and progression.",
+        "answerHi": "दोष निवारण सुनिश्चित करने के लिए SQA प्रक्रिया को संरचित चरणों में निष्पादित किया जाता है। 1) SQA प्लानिंग चरण: प्रोजेक्ट की शुरुआत में आयोजित, इस चरण में एक SQA योजना बनाना शामिल है जो गुणवत्ता मानकों, मूल्यांकन मानदंडों, आवश्यक दस्तावेज और भूमिकाओं की रूपरेखा तैयार करती है। 2) एक्टिविटीज ऑडिट चरण: SDLC के दौरान, SQA कर्मी SQA योजना और संगठनात्मक मानकों के अनुपालन को सत्यापित करने के लिए विकास गतिविधियों, स्रोत कोड और परीक्षण कलाकृतियों की निगरानी और ऑडिट करते हैं। 3) रिव्यू और माइलस्टोन निरीक्षण चरण: अनुमोदन और प्रगति से पहले विशिष्ट चरणों (जैसे आवश्यकताओं या डिजाइन) के अंत में डिलिवरेबल्स का निरीक्षण करने के लिए औपचारिक तकनीकी समीक्षा, वॉकथ्रू और माइलस्टोन ऑडिट आयोजित किए जाते हैं।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which of the following best describes Software Quality Assurance (SQA)?",
+        "options": [
+          "Finding bugs after coding is finished",
+          "A process-oriented approach focused on defect prevention",
+          "Writing code according to customer requirements",
+          "Selling the software to clients"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "SQA is primarily a proactive, process-oriented approach aimed at preventing defects by monitoring development processes.",
+        "explanationHi": "SQA मुख्य रूप से विकास प्रक्रियाओं की निगरानी करके दोषों को रोकने के उद्देश्य से एक सक्रिय, प्रक्रिया-उन्मुख दृष्टिकोण है।"
+      },
+      {
+        "question": "In which SQA phase are quality goals and metrics defined for a project?",
+        "options": [
+          "Activities Audit Phase",
+          "Review Phase",
+          "SQA Planning Phase",
+          "Testing Phase"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "SQA Planning phase is where quality objectives, metrics, and standards are established at the start of the project.",
+        "explanationHi": "SQA प्लानिंग चरण वह है जहाँ प्रोजेक्ट की शुरुआत में गुणवत्ता के उद्देश्य, मेट्रिक्स और मानक स्थापित किए जाते हैं।"
+      },
+      {
+        "question": "What is the main purpose of an SQA Activities Audit?",
+        "options": [
+          "To punish developers for bugs",
+          "To check if the team is adhering to established processes and standards",
+          "To write test cases",
+          "To deploy the software on cloud"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "An SQA audit verifies whether development teams are strictly following the defined processes and standards.",
+        "explanationHi": "एक SQA ऑडिट यह सत्यापित करता है कि विकास टीमें परिभाषित प्रक्रियाओं और मानकों का सख्ती से पालन कर रही हैं या नहीं।"
+      },
+      {
+        "question": "Which activity is part of the Review phase in SQA?",
+        "options": [
+          "Formal technical reviews and milestone inspections",
+          "Writing software requirements specification",
+          "Purchasing hardware equipment",
+          "Marketing the software"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Formal technical reviews and milestone inspections evaluate project deliverables before passing to the next phase.",
+        "explanationHi": "औपचारिक तकनीकी समीक्षा और माइलस्टोन निरीक्षण अगले चरण में जाने से पहले प्रोजेक्ट डिलिवरेबल्स का मूल्यांकन करते हैं।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Differentiate between Software Quality Management (SQM) and Software Quality Assurance (SQA) with suitable examples.",
+        "reason": "This is a fundamental conceptual distinction frequently asked in university examinations to test student understanding of quality hierarchy."
+      },
+      {
+        "question": "Explain the three main phases of SQA: Planning, Activities Audit, and Review.",
+        "reason": "Directly covers the core syllabus topic with a structured lifecycle breakdown expected in long-answer exam questions."
+      },
+      {
+        "question": "Why is SQA considered a defect prevention activity rather than defect detection?",
+        "reason": "Tests the core philosophy of SQA versus traditional software testing."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": ""
+}

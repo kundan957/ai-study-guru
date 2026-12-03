@@ -1,0 +1,208 @@
+{
+  "unitId": "unit-4",
+  "unitNumber": 4,
+  "topicId": "u4-t5",
+  "topicCode": "4.5",
+  "topicTitle": "Risk Management: Risk Identification, Risk Assessment, Risk Containment, RMMM Strategy.",
+  "status": "published",
+  "verificationStatus": "Published",
+  "verificationIssues": [],
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T15:20:09.866722+00:00",
+  "updatedAt": "2026-12-03T17:02:51.320278+00:00",
+  "content": {
+    "definitionEn": "Risk Management in software engineering is the systematic process of identifying, assessing, and containing potential problems that could negatively impact a software project's schedule, budget, or quality, culminating in the RMMM (Risk Mitigation, Monitoring, and Management) strategy.",
+    "definitionHi": "सॉफ्टवेयर इंजीनियरिंग में रिस्क मैनेजमेंट (Risk Management) संभावित समस्याओं की पहचान करने, उनका आकलन करने और उन्हें रोकने की एक व्यवस्थित प्रक्रिया है, जो प्रोजेक्ट के समय, बजट या गुणवत्ता को प्रभावित कर सकती है, और इसमें RMMM रणनीति शामिल होती है।",
+    "explanationEn": "Risk management is a proactive approach in software project estimation and planning. Before a project begins or during its execution, various uncertainties loom—such as technology shifts, budget cuts, staff turnover, or requirement changes. Risk Identification involves finding what can go wrong (risk items). Risk Assessment evaluates each risk's probability of occurrence and potential impact on the project. Risk Containment focuses on reducing the likelihood or impact of these risks through proactive planning. Finally, the RMMM strategy ties everything together: Risk Mitigation (steps to avoid the risk), Risk Monitoring (tracking risk indicators), and Risk Management (contingency planning if the risk actually occurs). By managing risks effectively, project managers avoid crisis mode and deliver software successfully.",
+    "explanationHi": "रिस्क मैनेजमेंट सॉफ्टवेयर प्रोजेक्ट एस्टीमेशन और प्लानिंग में एक सक्रिय दृष्टिकोण है। प्रोजेक्ट शुरू होने से पहले या उसके दौरान विभिन्न अनिश्चितताएं आ सकती हैं - जैसे तकनीक में बदलाव, बजट में कटौती, कर्मचारियों का जाना या आवश्यकताओं में बदलाव। रिस्क आइडेंटिफिकेशन में यह पता लगाया जाता है कि क्या गलत हो सकता है। रिस्क असेसमेंट प्रत्येक जोखिम के होने की संभावना और प्रोजेक्ट पर पड़ने वाले प्रभाव का मूल्यांकन करता है। रिस्क कंटेनमेंट सक्रिय योजना के माध्यम से इन जोखिमों की संभावना या प्रभाव को कम करने पर ध्यान केंद्रित करता है। अंत में, RMMM रणनीति सब कुछ एक साथ जोड़ती है: रिस्क मिटिगेशन (जोखिम से बचने के कदम), रिस्क मॉनिटरिंग (जोखिम संकेतकों पर नज़र रखना), और रिस्क मैनेजमेंट (यदि जोखिम वास्तव में होता है तो आपातकालीन योजना)। जोखिमों को प्रभावी ढंग से प्रबंधित करके, प्रोजेक्ट मैनेजर संकट की स्थिति से बचते हैं और सॉफ्टवेयर सफलतापूर्वक डिलीवर करते हैं।",
+    "keyConcepts": [
+      {
+        "en": "Risk Identification: The process of systematically cataloging what can go wrong in a project, using checklists, historical data, and brainstorming.",
+        "hi": "रिस्क आइडेंटिफिकेशन (Risk Identification): चेकलिस्ट, ऐतिहासिक डेटा और विचार-मंथन का उपयोग करके व्यवस्थित रूप से यह सूची बनाने की प्रक्रिया कि प्रोजेक्ट में क्या गलत हो सकता है।"
+      },
+      {
+        "en": "Risk Assessment (Probability and Impact): Evaluating each identified risk by its likelihood of happening and the severity of loss it would cause.",
+        "hi": "रिस्क असेसमेंट (Risk Assessment): प्रत्येक पहचाने गए जोखिम का उसके होने की संभावना और होने वाले नुकसान की गंभीरता के आधार पर मूल्यांकन करना।"
+      },
+      {
+        "en": "RMMM Strategy: A comprehensive plan encompassing Risk Mitigation (avoidance), Risk Monitoring (tracking), and Risk Management (contingency execution).",
+        "hi": "RMMM रणनीति (RMMM Strategy): एक व्यापक योजना जिसमें रिस्क मिटिगेशन (बचाव), रिस्क मॉनिटरिंग (निगरानी), और रिस्क मैनेजमेंट (आपातकालीन निष्पादन) शामिल हैं।"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Key Developer Leaving the Project",
+        "en": "During a banking application project, the lead database engineer might resign. Under RMMM, mitigation involves cross-training another developer; monitoring involves tracking developer satisfaction and workload; management involves immediately hiring a contract replacement and invoking backup documentation.",
+        "hi": "बैंकिंग एप्लिकेशन प्रोजेक्ट के दौरान, लीड डेटाबेस इंजीनियर इस्तीफा दे सकता है। RMMM के तहत, मिटिगेशन में दूसरे डेवलपर को क्रॉस-ट्रेन करना शामिल है; मॉनिटरिंग में डेवलपर की संतुष्टि को ट्रैक करना है; मैनेजमेंट में तुरंत एक कॉन्ट्रैक्ट रिप्लेसमेंट हायर करना और बैकअप डॉक्यूमेंटेशन का उपयोग करना शामिल है।"
+      },
+      {
+        "title": "Third-Party API Integration Failure",
+        "en": "A project relies on a payment gateway API that might change its protocol. Mitigation involves designing a wrapper interface so the system is decoupled; monitoring includes checking API health status; management involves switching to a backup payment gateway if the primary one fails.",
+        "hi": "एक प्रोजेक्ट पेमेंट गेटवे एपीआई पर निर्भर करता है जो अपना प्रोटोकॉल बदल सकता है। मिटिगेशन में एक रैपर इंटरफ़ेस डिज़ाइन करना शामिल है ताकि सिस्टम अलग हो सके; मॉनिटरिंग में एपीआई स्वास्थ्य स्थिति की जांच करना शामिल है; मैनेजमेंट में प्राथमिक के विफल होने पर बैकअप पेमेंट गेटवे पर स्विच करना शामिल है।"
+      }
+    ],
+    "diagramType": "Risk Management and RMMM Framework Flow",
+    "diagramLayout": "flow",
+    "sourceReference": "Pressman Software Engineering Standard Convention",
+    "mermaidDiagram": "graph TD\n    A[Risk Identification] --> B[Risk Assessment]\n    B --> C[Risk Containment]\n    C --> D[RMMM Strategy]\n    D --> E[Risk Mitigation]\n    D --> F[Risk Monitoring]\n    D --> G[Risk Management Contingency]",
+    "diagramComponents": [
+      {
+        "id": "comp1",
+        "name": "Risk Identification",
+        "nameHi": "रिस्क आइडेंटिफिकेशन (Risk Identification)",
+        "roleEn": "Uncovers project risks and logs them into a risk table.",
+        "roleHi": "प्रोजेक्ट के जोखिमों का पता लगाता है और उन्हें रिस्क टेबल में दर्ज करता है.",
+        "exampleEn": "Listing risks like database failure or timeline delays.",
+        "exampleHi": "डेटाबेस विफलता या समय सीमा में देरी जैसे जोखिमों की सूची बनाना।",
+        "connectsTo": [
+          "Risk Assessment"
+        ]
+      },
+      {
+        "id": "comp2",
+        "name": "Risk Assessment",
+        "nameHi": "रिस्क असेसमेंट (Risk Assessment)",
+        "roleEn": "Prioritizes risks based on probability and impact.",
+        "roleHi": "संभावना और प्रभाव के आधार पर जोखिमों को प्राथमिकता देता है।",
+        "exampleEn": "Calculating Risk Exposure = Probability * Impact.",
+        "exampleHi": "रिस्क एक्सपोजर = संभावना * प्रभाव की गणना करना।",
+        "connectsTo": [
+          "Risk Containment"
+        ]
+      },
+      {
+        "id": "comp3",
+        "name": "Risk Containment",
+        "nameHi": "रिस्क कंटेनमेंट (Risk Containment)",
+        "roleEn": "Plans actions to keep risks under control before they cause harm.",
+        "roleHi": "जोखिमों को नुकसान पहुँचाने से पहले नियंत्रण में रखने की कार्रवाई की योजना बनाता है।",
+        "exampleEn": "Allocating extra buffer time in project schedule.",
+        "exampleHi": "प्रोजेक्ट शेड्यूल में अतिरिक्त बफर समय आवंटित करना।",
+        "connectsTo": [
+          "RMMM Strategy"
+        ]
+      },
+      {
+        "id": "comp4",
+        "name": "RMMM Strategy",
+        "nameHi": "RMMM रणनीति (RMMM Strategy)",
+        "roleEn": "Combines mitigation, monitoring, and management into a cohesive framework.",
+        "roleHi": "मिटिगेशन, मॉनिटरिंग और मैनेजमेंट को एक सुसंगत ढांचे में जोड़ता है।",
+        "exampleEn": "Creating a comprehensive risk management document.",
+        "exampleHi": "एक व्यापक रिस्क मैनेजमेंट डॉक्यूमेंट तैयार करना।",
+        "connectsTo": [
+          "Risk Mitigation",
+          "Risk Monitoring",
+          "Risk Management Contingency"
+        ]
+      }
+    ],
+    "numericalExample": {
+      "applicable": true,
+      "problemEn": "Consider a software risk where the probability (P) of a critical server crash is estimated at 0.40 (40%), and the projected loss (L) if the crash occurs is Rs. 500,000. Calculate the Risk Exposure (RE) for this project.",
+      "problemHi": "एक सॉफ्टवेयर जोखिम पर विचार करें जहाँ एक महत्वपूर्ण सर्वर क्रैश होने की संभावना (P) 0.40 (40%) है, और क्रैश होने पर अनुमानित नुकसान (L) 500,000 रुपये है। इस प्रोजेक्ट के लिए रिस्क एक्सपोजर (RE) की गणना करें।",
+      "solutionSteps": [
+        "Formula: Risk Exposure (RE) = Probability (P) * Loss (L)",
+        "Given: Probability (P) = 0.40",
+        "Given: Projected Loss (L) = Rs. 500,000",
+        "Calculation: RE = 0.40 * 500,000",
+        "Result: Risk Exposure (RE) = Rs. 200,000"
+      ]
+    },
+    "shortQuestions": [
+      {
+        "question": "What is Risk Identification in software engineering?",
+        "answerEn": "It is the systematic process of discovering and documenting potential problems (risks) that can negatively affect project execution.",
+        "answerHi": "यह संभावित समस्याओं (जोखिमों) को खोजने और दस्तावेज करने की एक व्यवस्थित प्रक्रिया है जो प्रोजेक्ट के निष्पादन को नकारात्मक रूप से प्रभावित कर सकती हैं।"
+      },
+      {
+        "question": "Define Risk Exposure (RE).",
+        "answerEn": "Risk Exposure is a mathematical measure calculated as RE = P * L, where P is the probability of occurrence and L is the total loss associated with the risk.",
+        "answerHi": "रिस्क एक्सपोजर एक गणितीय माप है जिसे RE = P * L के रूप में गणना किया जाता है, जहाँ P होने की संभावना है और L जोखिम से जुड़ा कुल नुकसान है।"
+      },
+      {
+        "question": "What does RMMM stand for?",
+        "answerEn": "RMMM stands for Risk Mitigation, Monitoring, and Management.",
+        "answerHi": "RMMM का अर्थ Risk Mitigation (जोखिम कम करना), Monitoring (निगरानी), और Management (प्रबंधन) है।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the Risk Management steps in detail: Risk Identification, Risk Assessment, and Risk Containment.",
+        "answerEn": "Risk management begins with Risk Identification where project managers use checklists and brainstorming to identify technical, business, and project risks. Next is Risk Assessment, where risks are analyzed based on their probability of occurrence and impact severity, often quantified using Risk Exposure. Finally, Risk Containment involves formulating strategies to prevent risks from turning into actual failures, establishing preventive measures, and setting up triggers.",
+        "answerHi": "रिस्क मैनेजमेंट की शुरुआत रिस्क आइडेंटिफिकेशन से होती है जहाँ प्रोजेक्ट मैनेजर तकनीकी, व्यावसायिक और प्रोजेक्ट जोखिमों की पहचान करने के लिए चेकलिस्ट और विचार-मंथन का उपयोग करते हैं। इसके बाद रिस्क असेसमेंट आता है, जहां जोखिमों का विश्लेषण उनकी होने की संभावना और प्रभाव की गंभीरता के आधार पर किया जाता है। अंत में, रिस्क कंटेनमेंट में ऐसी रणनीतियां तैयार करना शामिल है जो जोखिमों को वास्तविक विफलता में बदलने से रोकती हैं।"
+      },
+      {
+        "question": "Discuss the components of the RMMM strategy and explain how it helps in software project success.",
+        "answerEn": "The RMMM strategy consists of three main pillars: 1. Risk Mitigation: Proactive steps taken before the risk occurs to reduce its probability or impact (e.g., prototyping, staff cross-training). 2. Risk Monitoring: Continuous tracking of risk indicators and warning signs to check if risks are materializing. 3. Risk Management (Contingency): Actions taken when a risk actually occurs, executing backup plans and fallback procedures. Together, RMMM ensures that project teams are never caught off-guard by uncertainties, ensuring smooth project delivery.",
+        "answerHi": "RMMM रणनीति में तीन मुख्य स्तंभ होते हैं: 1. रिस्क मिटिगेशन: जोखिम होने से पहले उसकी संभावना या प्रभाव को कम करने के लिए उठाए गए सक्रिय कदम। 2. रिस्क मॉनिटरिंग: जोखिम संकेतकों की निरंतर ट्रैकिंग। 3. रिस्क मैनेजमेंट (आपातकाल): जोखिम होने पर लागू की जाने वाली बैकअप योजनाएं। ये सब मिलकर प्रोजेक्ट की सफलता सुनिश्चित करते हैं।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "What is the primary formula for calculating Risk Exposure (RE)?",
+        "options": [
+          "RE = Probability * Loss",
+          "RE = Cost + Schedule",
+          "RE = Impact / Frequency",
+          "RE = Mitigation - Monitoring"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Risk Exposure is computed by multiplying the probability of a risk occurring (P) by the loss associated with it (L).",
+        "explanationHi": "रिस्क एक्सपोजर की गणना जोखिम होने की संभावना (P) को उससे जुड़े नुकसान (L) से गुणा करके की जाती है।"
+      },
+      {
+        "question": "What does the first 'M' in RMMM stand for?",
+        "options": [
+          "Maintenance",
+          "Mitigation",
+          "Measurement",
+          "Management"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "In RMMM, the first 'M' stands for Mitigation, referring to risk avoidance and reduction strategies.",
+        "explanationHi": "RMMM में, पहले 'M' का अर्थ Mitigation है, जो जोखिम से बचाव और कमी की रणनीतियों को संदर्भित करता है।"
+      },
+      {
+        "question": "Which activity involves discovering potential project problems using checklists?",
+        "options": [
+          "Risk Assessment",
+          "Risk Containment",
+          "Risk Identification",
+          "Risk Monitoring"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Risk Identification is the step where potential risks are discovered using historical data and checklists.",
+        "explanationHi": "रिस्क आइडेंटिफिकेशन वह चरण है जहां ऐतिहासिक डेटा और चेकलिस्ट का उपयोग करके संभावित जोखिमों की खोज की जाती है।"
+      },
+      {
+        "question": "What is the purpose of Risk Monitoring?",
+        "options": [
+          "To write code faster",
+          "To track risk indicators and warning signs",
+          "To calculate total project budget",
+          "To hire new developers"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Risk Monitoring tracks the indicators of risks to see if they are increasing or becoming active.",
+        "explanationHi": "रिस्क मॉनिटरिंग जोखिमों के संकेतकों को ट्रैक करती है ताकि यह देखा जा सके कि वे बढ़ रहे हैं या सक्रिय हो रहे हैं।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Calculate the Risk Exposure if P = 0.35 and Loss = Rs. 400,000.",
+        "reason": "Numerical problems on Risk Exposure are frequently asked in university examinations."
+      },
+      {
+        "question": "Explain RMMM strategy with suitable software project examples.",
+        "reason": "RMMM is a core theoretical concept tested regularly in long-answer questions."
+      },
+      {
+        "question": "Differentiate between Risk Identification and Risk Assessment.",
+        "reason": "Tests the foundational understanding of the risk management lifecycle phases."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": ""
+}

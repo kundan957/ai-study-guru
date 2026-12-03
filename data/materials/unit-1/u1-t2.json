@@ -1,0 +1,148 @@
+{
+  "unitId": "unit-1",
+  "unitNumber": 1,
+  "topicId": "u1-t2",
+  "topicCode": "1.2",
+  "topicTitle": "Software development frame work.",
+  "status": "published",
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T11:07:50.960279+00:00",
+  "updatedAt": "2026-12-03T16:52:26.605048+00:00",
+  "content": {
+    "definitionEn": "A software development framework is a structured structure or collection of guidelines, tools, and processes that guides software engineers through the phases of planning, building, testing, and deploying an application.",
+    "definitionHi": "सॉफ्टवेयर डेवलपमेंट फ्रेमवर्क नियमों, टूल और प्रक्रियाओं का एक संरचित ढांचा है जो सॉफ्टवेयर इंजीनियरों को किसी एप्लिकेशन की योजना बनाने, निर्माण करने, परीक्षण करने और तैनात करने के चरणों में मार्गदर्शन करता है।",
+    "explanationEn": "A software development framework acts as a foundational blueprint for developers. Instead of starting from scratch every time a new project is initiated, a framework provides predefined templates, standard practices, and architectural patterns. It ensures that the software engineering team follows a systematic approach to deliver high-quality applications on time and within budget.\n\nFrameworks generally encompass various methodologies, such as Agile, Waterfall, or Scrum, and integrate specific tools for coding, version control, and testing. By establishing a common working environment, a development framework improves collaboration among team members, reduces risks, and maintains consistency across the entire software development life cycle (SDLC).",
+    "explanationHi": "सॉफ्टवेयर डेवलपमेंट फ्रेमवर्क डेवलपर्स के लिए एक बुनियादी खाका के रूप में कार्य करता है। हर बार जब कोई नया प्रोजेक्ट शुरू होता है, तो शून्य से शुरुआत करने के बजाय, एक फ्रेमवर्क पूर्वनिर्धारित टेम्पलेट, मानक प्रथाएं और आर्किटेक्चरल पैटर्न प्रदान करता है। यह सुनिश्चित करता है कि सॉफ्टवेयर इंजीनियरिंग टीम समय पर और बजट के भीतर उच्च गुणवत्ता वाले एप्लिकेशन देने के लिए एक व्यवस्थित दृष्टिकोण का पालन करें।\n\nफ्रेमवर्क आम तौर पर विभिन्न पद्धतियों जैसे एजाइल, वॉटरफॉल या स्क्रम को शामिल करते हैं, और कोडिंग, वर्जन कंट्रोल और टेस्टिंग के लिए विशिष्ट टूल को एकीकृत करते हैं। एक सामान्य कार्य वातावरण स्थापित करके, यह विकास फ्रेमवर्क टीम के सदस्यों के बीच सहयोग में सुधार करता है, जोखिमों को कम करता है और संपूर्ण सॉफ्टवेयर विकास जीवन चक्र (SDLC) में एकरूपता बनाए रखता है।",
+    "keyConcepts": [
+      {
+        "en": "Standardization",
+        "hi": "मानकीकरण (Standardization)"
+      },
+      {
+        "en": "Reusability",
+        "hi": "पुनः प्रयोज्यता (Reusability)"
+      },
+      {
+        "en": "Process Integration",
+        "hi": "प्रक्रिया एकीकरण (Process Integration)"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Web Application Framework",
+        "en": "Using a framework like Django or Spring Boot to build a corporate website, which provides built-in user authentication, database management tools, and security features instead of writing them from scratch.",
+        "en_alt": "",
+        "hi": "एक कॉर्पोरेट वेबसाइट बनाने के लिए Django या Spring Boot जैसे फ्रेमवर्क का उपयोग करना, जो स्क्रैच से लिखने के बजाय अंतर्निहित यूजर प्रमाणीकरण, डेटाबेस प्रबंधन टूल और सुरक्षा सुविधाएँ प्रदान करता है।"
+      },
+      {
+        "title": "Agile Scrum Framework",
+        "en": "Implementing a 2-week sprint cycle where developers, testers, and product owners collaborate daily to build and review small chunks of a mobile banking app.",
+        "en_alt": "",
+        "hi": "एक मोबाइल बैंकिंग ऐप के छोटे हिस्सों को बनाने और समीक्षा करने के लिए डेवलपर्स, टेस्टर्स और प्रोडक्ट ओनर्स दैनिक रूप से सहयोग करते हैं, जिसमें 2 सप्ताह के स्प्रिंट चक्र को लागू किया जाता है।"
+      }
+    ],
+    "mermaidDiagram": "flowchart TD\n  A[Requirements Analysis] --> B[Framework Selection]\n  B --> C[Design and Architecture]\n  C --> D[Implementation / Coding]\n  D --> E[Testing & Quality Assurance]\n  E --> F[Deployment & Maintenance]",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is a software development framework?",
+        "answerEn": "It is a structured blueprint providing guidelines, tools, and processes to guide engineers through the software development life cycle.",
+        "answerHi": "यह एक संरचित खाका है जो इंजीनियरों को सॉफ्टवेयर विकास जीवन चक्र के माध्यम से मार्गदर्शन करने के लिए दिशानिर्देश, उपकरण और प्रक्रियाएं प्रदान करता है।"
+      },
+      {
+        "question": "Why is standardization important in a framework?",
+        "answerEn": "Standardization ensures that all team members follow uniform coding standards and methodologies, making the code easier to maintain and understand.",
+        "answerHi": "मानकीकरण यह सुनिश्चित करता है कि सभी टीम के सदस्य समान कोडिंग मानकों और पद्धतियों का पालन करें, जिससे कोड को बनाए रखना और समझना आसान हो जाता है।"
+      },
+      {
+        "question": "Give two examples of popular software frameworks.",
+        "answerEn": "Django (for Python web development) and Spring Boot (for Java enterprise applications).",
+        "answerHi": "Django (पायथन वेब विकास के लिए) और Spring Boot (जावा एंटरप्राइज अनुप्रयोगों के लिए)।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the role and importance of software development frameworks in building enterprise applications.",
+        "answerEn": "A software development framework plays a crucial role by offering pre-built components, standardized coding guidelines, and architectural patterns. In enterprise applications, where complexity is high and scalability is paramount, frameworks save significant development time and cost. They enhance security by using tested modules, improve team collaboration, and simplify long-term maintenance by enforcing structured design.",
+        "answerHi": "एंटरप्राइज एप्लिकेशन बनाने में सॉफ्टवेयर विकास फ्रेमवर्क पूर्व-निर्मित घटकों, मानकीकृत कोडिंग दिशानिर्देशों और वास्तुशिल्प पैटर्न की पेशकश करके एक महत्वपूर्ण भूमिका निभाता है। उद्यम अनुप्रयोगों में, जहां जटिलता अधिक होती है और स्केलेबिलिटी सर्वोपरि होती है, फ्रेमवर्क महत्वपूर्ण विकास समय और लागत बचाते हैं। वे परीक्षण किए गए मॉड्यूल का उपयोग करके सुरक्षा बढ़ाते हैं, टीम सहयोग में सुधार करते हैं, और संरचित डिज़ाइन को लागू करके दीर्घकालिक रखरखाव को सरल बनाते हैं।"
+      },
+      {
+        "question": "Discuss the key components that constitute a comprehensive software development framework.",
+        "answerEn": "A comprehensive software development framework consists of several key components: 1) Methodologies (like Agile or Waterfall) that define the workflow; 2) Architectural patterns (like MVC) that structure the codebase; 3) Reusable libraries and components that speed up coding; 4) Development and testing tools for debugging and quality assurance; and 5) Governance and documentation guidelines to track project progress.",
+        "answerHi": "एक व्यापक सॉफ्टवेयर विकास फ्रेमवर्क में कई प्रमुख घटक होते हैं: 1) पद्धतियां (जैसे एजाइल या वॉटरफॉल) जो वर्कफ़्लो को परिभाषित करती हैं; 2) आर्किटेक्चरल पैटर्न (जैसे MVC) जो कोडबेस को संरचित करते हैं; 3) पुन: प्रयोज्य लाइब्रेरी और घटक जो कोडिंग को गति देते हैं; 4) डिबगिंग और गुणवत्ता आश्वासन के लिए विकास और परीक्षण उपकरण; और 5) प्रोजेक्ट की प्रगति को ट्रैक करने के लिए शासन और दस्तावेज़ीकरण दिशानिर्देश।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "What is the primary purpose of a software development framework?",
+        "options": [
+          "To provide a structured blueprint and guidelines for building software",
+          "To eliminate the need for testing",
+          "To replace human programmers completely",
+          "To increase the cost of development"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "A framework provides structured guidelines and tools to streamline the software development process efficiently.",
+        "explanationHi": "एक फ्रेमवर्क सॉफ्टवेयर विकास प्रक्रिया को कुशलतापूर्वक सुव्यवस्थित करने के लिए संरचित दिशानिर्देश और उपकरण प्रदान करता है।"
+      },
+      {
+        "question": "Which of the following is an example of a web application framework?",
+        "options": [
+          "Microsoft Word",
+          "Django",
+          "Linux Kernel",
+          "Adobe Photoshop"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Django is a high-level Python web framework that encourages rapid development and clean design.",
+        "explanationHi": "Django एक उच्च-स्तरीय पायथन वेब फ्रेमवर्क है जो तेजी से विकास और स्वच्छ डिजाइन को बढ़ावा देता है।"
+      },
+      {
+        "question": "How do frameworks help in code maintenance?",
+        "options": [
+          "By making code random and unpredictable",
+          "By enforcing consistent coding standards and modular structures",
+          "By deleting old codes automatically",
+          "By hiding errors from the developer"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Frameworks enforce modularity and standards, making it easier for developers to read, update, and maintain code.",
+        "explanationHi": "फ्रेमवर्क मॉड्यूलरिटी और मानकों को लागू करते हैं, जिससे डेवलपर्स के लिए कोड को पढ़ना, अपडेट करना और बनाए रखना आसान हो जाता है।"
+      },
+      {
+        "question": "Which component is generally NOT a part of a standard development framework?",
+        "options": [
+          "Reusable libraries",
+          "Coding guidelines",
+          "Hardware manufacturing instructions",
+          "Testing tools"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Hardware manufacturing instructions deal with physical electronics, not software development frameworks.",
+        "explanationHi": "हार्डवेयर निर्माण निर्देश भौतिक इलेक्ट्रॉनिक्स से संबंधित हैं, सॉफ्टवेयर विकास फ्रेमवर्क से नहीं।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "What are the advantages of using a software development framework over coding from scratch?",
+        "reason": "This tests the student's understanding of efficiency, reusability, and practical benefits in software engineering."
+      },
+      {
+        "question": "Differentiate between a software development methodology and a framework.",
+        "reason": "A common conceptual confusion point for beginners in Unit 1."
+      },
+      {
+        "question": "How do frameworks contribute to reducing project risks in large-scale applications?",
+        "reason": "Evaluates analytical thinking regarding enterprise software development practices."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": "",
+  "verificationStatus": "Published"
+}

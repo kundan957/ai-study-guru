@@ -1,0 +1,150 @@
+{
+  "unitId": "unit-1",
+  "unitNumber": 1,
+  "topicId": "u1-t5",
+  "topicCode": "1.5",
+  "topicTitle": "Selection criteria for software process model.",
+  "status": "published",
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T09:46:03.647338+00:00",
+  "updatedAt": "2026-12-03T16:53:05.562740+00:00",
+  "content": {
+    "definitionEn": "Selection criteria for a software process model refer to the set of factors and parameters evaluated by project managers to choose the most appropriate Software Development Life Cycle (SDLC) model for a given software project.",
+    "definitionHi": "सॉफ्टवेयर प्रोसेस मॉडल के लिए चयन मानदंड उन कारकों और मापदंडों का समूह है जिनका उपयोग प्रोजेक्ट मैनेजर किसी दिए गए सॉफ्टवेयर प्रोजेक्ट के लिए सबसे उपयुक्त एसडीएलसी (SDLC) मॉडल चुनने के लिए करते हैं।",
+    "explanationEn": "Choosing the right software process model is critical for the success of any project. Since no single model fits all types of projects, developers must evaluate various factors before making a decision. These factors include user requirements (whether they are clear or changing), project complexity, team expertise, technology stack, project size, delivery deadlines, and potential risks.\n\nFor instance, if the requirements are completely fixed and well-understood, a traditional model like Waterfall is often preferred. However, if requirements are expected to evolve dynamically based on user feedback, an Agile or Iterative model is more suitable. Selecting the right model ensures better time management, cost control, high quality, and client satisfaction throughout the software development lifecycle.",
+    "explanationHi": "किसी भी प्रोजेक्ट की सफलता के लिए सही सॉफ्टवेयर प्रोसेस मॉडल चुनना बहुत महत्वपूर्ण है। चूंकि कोई एक मॉडल सभी प्रकार के प्रोजेक्ट्स पर फिट नहीं बैठता, इसलिए डेवलपर्स को निर्णय लेने से पहले विभिन्न कारकों का मूल्यांकन करना होता है। इन कारकों में यूजर की आवश्यकताएं (क्या वे स्पष्ट हैं या बदल रही हैं), प्रोजेक्ट की जटिलता, टीम की विशेषज्ञता, टेक्नोलॉजी स्टैक, प्रोजेक्ट का आकार, डिलीवरी की समय सीमा और संभावित जोखिम शामिल हैं।\n\nउदाहरण के लिए, यदि आवश्यकताएं पूरी तरह से निश्चित हैं और अच्छी तरह समझी गई हैं, तो वाटरफॉल जैसे पारंपरिक मॉडल को प्राथमिकता दी जाती है। हालांकि, यदि यूजर के फीडबैक के आधार पर आवश्यकताओं में बदलाव की उम्मीद है, तो एजाइल या इटरेटिव मॉडल अधिक उपयुक्त होता है। सही मॉडल चुनने से सॉफ्टवेयर डेवलपमेंट के दौरान समय प्रबंधन, लागत नियंत्रण, उच्च गुणवत्ता और ग्राहक संतुष्टि सुनिश्चित होती है।",
+    "keyConcepts": [
+      {
+        "en": "Requirement Stability",
+        "hi": "आवश्यकताओं की स्थिरता (Requirement Stability)"
+      },
+      {
+        "en": "Project Risk Management",
+        "hi": "प्रोजेक्ट जोखिम प्रबंधन (Project Risk Management)"
+      },
+      {
+        "en": "Team Expertise and Technology",
+        "hi": "टीम की विशेषज्ञता और तकनीक (Team Expertise and Technology)"
+      },
+      {
+        "en": "Time and Budget Constraints",
+        "hi": "समय और बजट की सीमाएं (Time and Budget Constraints)"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Banking System Development",
+        "en": "A banking core system requires high security and completely fixed, well-documented requirements. Therefore, the Waterfall model is selected based on these rigid safety and requirement criteria.",
+        "hi": "एक बैंकिंग कोर सिस्टम को उच्च सुरक्षा और पूरी तरह से निश्चित आवश्यकताओं की आवश्यकता होती है। इसलिए, इन कठोर सुरक्षा और आवश्यकता मानदंडों के आधार पर वाटरफॉल मॉडल चुना जाता है।"
+      },
+      {
+        "title": "E-commerce Mobile App",
+        "en": "A startup building a new e-commerce app anticipates frequent changes in user interface and features based on customer feedback. They select the Agile model to release features incrementally.",
+        "hi": "एक नया ई-कॉमर्स ऐप बनाने वाले स्टार्टअप को ग्राहक प्रतिक्रिया के आधार पर यूजर इंटरफेस और फीचर्स में लगातार बदलाव की उम्मीद है। वे फीचर्स को धीरे-धीरे जारी करने के लिए एजाइल मॉडल चुनते हैं।"
+      }
+    ],
+    "mermaidDiagram": "flowchart TD\n  A[Analyze Project Requirements] --> B{Are requirements stable?}\n  B -- Yes --> C[Choose Waterfall Model]\n  B -- No --> D{Are risks very high?}\n  D -- Yes --> E[Choose Spiral Model]\n  D -- No --> F[Choose Agile / Iterative Model]",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is the primary purpose of selection criteria in software process models?",
+        "answerEn": "The primary purpose is to identify and adopt the most suitable SDLC model that aligns with project constraints, user requirements, and risks to ensure successful delivery.",
+        "answerHi": "इसका मुख्य उद्देश्य सबसे उपयुक्त एसडीएलसी (SDLC) मॉडल की पहचान करना और उसे अपनाना है जो सफल डिलीवरी सुनिश्चित करने के लिए प्रोजेक्ट की सीमाओं, यूजर की आवश्यकताओं और जोखिमों के अनुरूप हो।"
+      },
+      {
+        "question": "Why are user requirements a major factor in model selection?",
+        "answerEn": "If requirements are fixed from the beginning, sequential models fit best. If requirements are volatile, adaptive or iterative models are required.",
+        "answerHi": "यदि आवश्यकताएं शुरुआत से निश्चित हैं, तो अनुक्रमिक (sequential) मॉडल सबसे अच्छा बैठते हैं। यदि आवश्यकताएं परिवर्तनशील हैं, तो अनुकूली (adaptive) या इटरेटिव मॉडल की आवश्यकता होती है।"
+      },
+      {
+        "question": "How does team expertise affect the choice of a software process model?",
+        "answerEn": "If the team lacks experience with new technologies, a model with training phases or prototyping/spiral approach helps mitigate the risk.",
+        "answerHi": "यदि टीम के पास नई तकनीकों का अनुभव नहीं है, तो प्रशिक्षण चरणों या प्रोटोटाइपिंग/स्पाइरल दृष्टिकोण वाला मॉडल जोखिम को कम करने में मदद करता है।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Discuss the major factors and criteria influencing the selection of a software process model.",
+        "answerEn": "The selection of a software process model depends on several critical factors: 1. Nature of Requirements (stable vs dynamic), 2. Project Size and Complexity, 3. Team Skills and Experience, 4. Domain and Technology familiarity, 5. Delivery Schedule and Time-to-Market constraints, and 6. Project Risks. A comprehensive evaluation of these factors ensures minimal project failure and optimal resource utilization.",
+        "answerHi": "सॉफ्टवेयर प्रोसेस मॉडल के चयन को प्रभावित करने वाले प्रमुख कारक: 1. आवश्यकताओं की प्रकृति (स्थिर बनाम गतिशील), 2. प्रोजेक्ट का आकार और जटिलता, 3. टीम का कौशल और अनुभव, 4. डोमेन और तकनीक से परिचित होना, 5. डिलीवरी शेड्यूल और समय सीमा, और 6. प्रोजेक्ट के जोखिम। इन कारकों का व्यापक मूल्यांकन न्यूनतम प्रोजेक्ट विफलता और संसाधनों का इष्टतम उपयोग सुनिश्चित करता है।"
+      },
+      {
+        "question": "Compare how project risk and user involvement dictate the choice between Waterfall and Agile models.",
+        "answerEn": "In Waterfall, user involvement is restricted to the initial requirement gathering and final delivery phases, making it ideal for low-risk, predictable projects. Conversely, Agile demands continuous user involvement and feedback throughout short sprints, making it ideal for high-risk, uncertain, and rapidly changing projects where requirements evolve constantly.",
+        "answerHi": "वाटरफॉल में, यूजर की भागीदारी शुरुआती आवश्यकता संग्रह और अंतिम डिलीवरी चरणों तक सीमित होती है, जो इसे कम जोखिम वाले, अनुमानित प्रोजेक्ट्स के लिए आदर्श बनाती है। इसके विपरीत, एजाइल में छोटे स्पप्रिंट्स के दौरान लगातार यूजर की भागीदारी और फीडबैक की आवश्यकता होती है, जो इसे उच्च जोखिम, अनिश्चित और तेजी से बदलते प्रोजेक्ट्स के लिए आदर्श बनाता है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which factor is most critical when choosing between Waterfall and Agile models?",
+        "options": [
+          "Requirement stability",
+          "Office location of developers",
+          "Programming language syntax",
+          "Name of the client company"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Requirement stability determines whether a linear model (Waterfall) or an adaptive model (Agile) should be used.",
+        "explanationHi": "आवश्यकताओं की स्थिरता यह तय करती है कि रैखिक मॉडल (वाटरफॉल) या अनुकूली मॉडल (एजाइल) का उपयोग किया जाना चाहिए।"
+      },
+      {
+        "question": "If a project has extremely high risks and requires complex risk analysis at every phase, which model is usually selected?",
+        "options": [
+          "Waterfall Model",
+          "Spiral Model",
+          "Standard Code-and-Fix",
+          "Simple V-Model"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Spiral model explicitly focuses on risk analysis and mitigation at each loop/iteration.",
+        "explanationHi": "स्पाइरल मॉडल स्पष्ट रूप से प्रत्येक लूप/इटरेशन में जोखिम विश्लेषण और उसके समाधान पर ध्यान केंद्रित करता है।"
+      },
+      {
+        "question": "Why is team skill considered during software model selection?",
+        "options": [
+          "To decide office timings",
+          "To evaluate if the team can handle complex iterative or unfamiliar tech stacks",
+          "To calculate employee salaries directly",
+          "To assign parking spots"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Team expertise dictates whether the team can successfully execute advanced models like Agile/Spiral or if simpler models are required.",
+        "explanationHi": "टीम की विशेषज्ञता यह तय करती है कि टीम एजाइल/स्पाइरल जैसे उन्नत मॉडल को सफलतापूर्वक निष्पादित कर सकती है या सरल मॉडल की आवश्यकता है।"
+      },
+      {
+        "question": "What should be done if project requirements are vague initially but will solidify later?",
+        "options": [
+          "Strictly use Waterfall",
+          "Abandon the project",
+          "Choose an iterative or prototyping model",
+          "Skip testing phase completely"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Iterative or prototyping models accommodate evolving and vague requirements by refining them over time.",
+        "explanationHi": "इटरेटिव या प्रोटोटाइपिंग मॉडल समय के साथ उन्हें परिष्कृत करके विकसित और अस्पष्ट आवश्यकताओं को समायोजित करते हैं।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Explain any four criteria used for selecting a software development life cycle model with suitable examples.",
+        "reason": "This is a standard long-answer university exam question that tests comprehensive understanding of decision-making in software engineering."
+      },
+      {
+        "question": "When would you recommend the Spiral model over the Waterfall model based on project selection criteria?",
+        "reason": "Frequently asked to test the student's ability to contrast models using risk and requirement criteria."
+      },
+      {
+        "question": "How do time constraints and budget limitations influence the selection of a process model?",
+        "reason": "Evaluates practical application of software economics and management constraints in selecting SDLC models."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": "",
+  "verificationStatus": "Published"
+}

@@ -1,0 +1,210 @@
+{
+  "unitId": "unit-2",
+  "unitNumber": 2,
+  "topicId": "u2-t3",
+  "topicCode": "2.3",
+  "topicTitle": "Requirement Engineering: Requirement gathering and Analysis, type of requirement (functional, product, organizational, external requirements) Electing requirements models, developing use cases building requirements models, requirement negotiation, validation.",
+  "status": "published",
+  "verificationStatus": "Published",
+  "verificationIssues": [],
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T15:04:37.264754+00:00",
+  "updatedAt": "2026-12-03T16:59:09.201529+00:00",
+  "content": {
+    "definitionEn": "Requirement Engineering is the systematic process of defining, documenting, and maintaining software requirements through gathering, analysis, modeling, negotiation, and validation.",
+    "definitionHi": "रिक्वायरमेंट इंजीनियरिंग एक व्यवस्थित प्रक्रिया है जिसके द्वारा सॉफ्टवेयर की आवश्यकताओं (Requirements) को एकत्रित, विश्लेषित, मॉडल, नेगोशिएट और वैलिडेट करके परिभाषित और मेंटेन किया जाता है।",
+    "explanationEn": "Requirement Engineering forms the foundation of the entire software development lifecycle. It begins with Requirement Gathering and Analysis, where software engineers interact with stakeholders to discover what the system must do. Requirements are then categorized into types such as functional (behavioral features), product (performance, usability), organizational (company policies), and external (interoperability, legal standards). Following categorization, requirements models are built using use cases and elicitation techniques to visualize interactions.\n\nOnce models are created, Requirement Negotiation takes place to resolve conflicts between stakeholder demands and technical or budgetary constraints. Finally, Requirement Validation ensures that the documented requirements accurately reflect what the user actually wants, preventing costly errors before design and coding phases begin.",
+    "explanationHi": "रिक्वायरमेंट इंजीनियरिंग पूरे सॉफ्टवेयर डेवलपमेंट लाइफसाइकिल की नींव बनाती है। इसकी शुरुआत रिक्वायरमेंट गैदरिंग और एनालिसिस से होती है, जहां सॉफ्टवेयर इंजीनियर स्टेकहोल्डर्स से मिलकर यह पता लगाते हैं कि सिस्टम को क्या करना चाहिए। इसके बाद आवश्यकताओं को विभिन्न प्रकारों में बांटा जाता है जैसे फंक्शनल (व्यवहार संबंधी विशेषताएं), प्रोडक्ट (प्रदर्शन, उपयोगिता), ऑर्गनाइजेशनल (कंपनी की नीतियां), और एक्सटर्नल (कानूनी मानक)। वर्गीकरण के बाद, यूज़ केस और मॉडलिंग तकनीकों का उपयोग करके आवश्यकताओं के मॉडल बनाए जाते हैं।\n\nमॉडल तैयार होने के बाद, स्टेकहोल्डर्स की मांगों और बजट की सीमाओं के बीच टकराव को हल करने के लिए रिक्वायरमेंट नेगोशिएशन (बातचीत) की जाती है। अंत में, रिक्वायरमेंट वैलिडेशन यह सुनिश्चित करता है कि दस्तावेजी आवश्यकताएं वही हैं जो यूजर वास्तव में चाहता है, जिससे डिज़ाइन और कोडिंग चरण शुरू होने से पहले महंगी गलतियों को रोका जा सके।",
+    "keyConcepts": [
+      {
+        "en": "Requirement Elicitation and Analysis",
+        "hi": "आवश्यकताओं को एकत्र करना और उनका विश्लेषण करना"
+      },
+      {
+        "en": "Functional and Non-Functional Requirements",
+        "hi": "फंक्शनल और नॉन-फंक्शनल आवश्यकताएं"
+      },
+      {
+        "en": "Use Case Modeling and Validation",
+        "hi": "यूज़ केस मॉडलिंग और वैलिडेशन"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Online Banking System",
+        "en": "Gathering requirements for an ATM or Net Banking app where transferring funds securely is a functional requirement, and the app responding within 2 seconds is a product/performance requirement.",
+        "hi": "ऑनलाइन बैंकिंग सिस्टम के लिए आवश्यकताओं को एकत्र करना जहां सुरक्षित रूप से पैसे ट्रांसफर करना एक फंक्शनल आवश्यकता है, और ऐप का 2 सेकंड के भीतर जवाब देना एक प्रोडक्ट/परफॉरमेंस आवश्यकता है।"
+      },
+      {
+        "title": "Railway Reservation System",
+        "en": "Developing use case models for IRCTC to show how a passenger searches for trains, books tickets, and makes online payments while interacting with the payment gateway.",
+        "hi": "आईआरसीटीसी (IRCTC) के लिए यूज़ केस मॉडल विकसित करना जो यह दिखाता है कि एक यात्री कैसे ट्रेनों की खोज करता है, टिकट बुक करता है, और पेमेंट गेटवे के साथ बातचीत करते हुए ऑनलाइन भुगतान करता है।"
+      }
+    ],
+    "diagramType": "Use Case and Requirement Model",
+    "diagramLayout": "flow",
+    "sourceReference": "Pressman - Software Engineering: A Practitioner's Approach",
+    "mermaidDiagram": "graph TD;\n    Stakeholder_Interviews[\"Stakeholder Interviews and Elicitation\"] --> Requirement_Analysis[\"Requirement Analysis and Classification\"];\n    Requirement_Analysis --> Use_Case_Modeling[\"Use Case Modeling and Specification\"];\n    Use_Case_Modeling --> Requirement_Negotiation[\"Requirement Negotiation and Conflict Resolution\"];\n    Requirement_Negotiation --> Requirement_Validation[\"Requirement Validation and SRS Sign-off\"];",
+    "diagramComponents": [
+      {
+        "id": "comp1",
+        "name": "Stakeholder Interviews and Elicitation",
+        "nameHi": "स्टेकहोल्डर्स के साक्षात्कार और elicitation",
+        "roleEn": "Extracting raw requirements directly from users, managers, and clients.",
+        "roleHi": "यूजर्स, प्रबंधकों और ग्राहकों से सीधे कच्चे (raw) रिक्वायरमेंट्स निकालना।",
+        "exampleEn": "Conducting interviews with bank managers for a new loan processing portal.",
+        "exampleHi": "नए लोन प्रोसेसिंग पोर्टल के लिए बैंक मैनेजरों के साथ इंटरव्यू करना।",
+        "connectsTo": [
+          "Requirement Analysis and Classification"
+        ]
+      },
+      {
+        "id": "comp2",
+        "name": "Requirement Analysis and Classification",
+        "nameHi": "रिक्वायरमेंट विश्लेषण और वर्गीकरण",
+        "roleEn": "Filtering raw data and classifying them into functional, product, and organizational types.",
+        "roleHi": "कच्चे डेटा को फ़िल्टर करना और उन्हें फंक्शनल, प्रोडक्ट और ऑर्गनाइजेशनल प्रकारों में वर्गीकृत करना।",
+        "exampleEn": "Separating login security rules from funds transfer logic.",
+        "exampleHi": "लॉगिन सुरक्षा नियमों को फंड ट्रांसफर लॉजिक से अलग करना।",
+        "connectsTo": [
+          "Use Case Modeling and Specification"
+        ]
+      },
+      {
+        "id": "comp3",
+        "name": "Use Case Modeling and Specification",
+        "nameHi": "यूज़ केस मॉडलिंग और स्पेसिफिकेशन",
+        "roleEn": "Visualizing system interactions and actor scenarios using UML use case diagrams.",
+        "roleHi": "यूएमएल (UML) यूज़ केस आरेख का उपयोग करके सिस्टम इंटरैक्शन और एक्टर परिदृश्यों की कल्पना करना।",
+        "exampleEn": "Drawing actors like Customer and Bank Server interacting with 'Withdraw Cash'.",
+        "exampleHi": "'नकदी निकालना' के साथ बातचीत करने वाले ग्राहक और बैंक सर्वर जैसे एक्टर्स को चित्रित करना।",
+        "connectsTo": [
+          "Requirement Negotiation and Conflict Resolution"
+        ]
+      },
+      {
+        "id": "comp4",
+        "name": "Requirement Negotiation and Conflict Resolution",
+        "nameHi": "रिक्वायरमेंट नेगोशिएशन और संघर्ष समाधान",
+        "roleEn": "Balancing conflicting stakeholder demands against budget and time constraints.",
+        "roleHi": "बजट और समय की बाधाओं के खिलाफ परस्पर विरोधी स्टेकहोल्डर मांगों को संतुलित करना।",
+        "exampleEn": "Negotiating to drop complex reporting features to meet project deadlines.",
+        "exampleHi": "प्रोजेक्ट की समय सीमा को पूरा करने के लिए जटिल रिपोर्टिंग सुविधाओं को छोड़ने पर बातचीत करना।",
+        "connectsTo": [
+          "Requirement Validation and SRS Sign-off"
+        ]
+      },
+      {
+        "id": "comp5",
+        "name": "Requirement Validation and SRS Sign-off",
+        "nameHi": "रिक्वायरमेंट वैलिडेशन और एसआरएस साइन-ऑफ़",
+        "roleEn": "Checking the SRS document for correctness, consistency, and completeness before sign-off.",
+        "roleHi": "साइन-ऑफ़ से पहले शुद्धता, स्थिरता और पूर्णता के लिए SRS दस्तावेज़ की जाँच करना।",
+        "exampleEn": "Reviewing SRS with client representatives to get formal approval.",
+        "exampleHi": "औपचारिक अनुमोदन प्राप्त करने के लिए ग्राहक प्रतिनिधियों के साथ SRS की समीक्षा करना।",
+        "connectsTo": []
+      }
+    ],
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is Requirement Engineering?",
+        "answerEn": "Requirement Engineering is the process of defining, documenting, and maintaining software requirements systematically.",
+        "answerHi": "रिक्वायरमेंट इंजीनियरिंग सॉफ्टवेयर की आवश्यकताओं को व्यवस्थित रूप से परिभाषित करने, दस्तावेज तैयार करने और बनाए रखने की प्रक्रिया है।"
+      },
+      {
+        "question": "Differentiate between functional and non-functional requirements.",
+        "answerEn": "Functional requirements define what the system must do (features), while non-functional requirements define how well it does it (performance, security).",
+        "answerHi": "फंक्शनल आवश्यकताएं बताती हैं कि सिस्टम को क्या करना चाहिए (फीचर्स), जबकि नॉन-फंक्शनल आवश्यकताएं बताती हैं कि यह इसे कितनी अच्छी तरह करता है (प्रदर्शन, सुरक्षा)।"
+      },
+      {
+        "question": "What is the purpose of Requirement Validation?",
+        "answerEn": "Requirement validation ensures that the software requirements match the actual needs of the stakeholder and are free of errors and ambiguities.",
+        "answerHi": "रिक्वायरमेंट वैलिडेशन यह सुनिश्चित करता है कि सॉफ्टवेयर आवश्यकताएं स्टेकहोल्डर की वास्तविक जरूरतों से मेल खाती हैं और त्रुटियों से मुक्त हैं।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the major phases of the Requirement Engineering process in detail.",
+        "answerEn": "The Requirement Engineering process consists of: 1. Inception (understanding the scope), 2. Elicitation (gathering requirements from stakeholders), 3. Elaboration (refining requirements into models like use cases), 4. Negotiation (resolving conflicts and prioritizing), 5. Specification (documenting SRS), 6. Validation (reviewing accuracy), and 7. Management (handling changes). Each phase plays a crucial role in building the foundation of a successful software project.",
+        "answerHi": "रिक्वायरमेंट इंजीनियरिंग प्रक्रिया के प्रमुख चरणों में शामिल हैं: 1. शुरुआत (स्कोप को समझना), 2. इलिसिटेशन (स्टेकहोल्डर्स से आवश्यकताएं एकत्र करना), 3. एबोरेशन (आवश्यकताओं को यूज़ केस जैसे मॉडल में परिष्कृत करना), 4. नेगोशिएशन (टकराव को हल करना और प्राथमिकता देना), 5. स्पेसिफिकेशन (SRS दस्तावेज़ तैयार करना), 6. वैलिडेशन (सटीकता की समीक्षा करना), और 7. मैनेजमेंट (परिवर्तनों को संभालना)। प्रत्येक चरण सफल सॉफ्टवेयर प्रोजेक्ट की नींव बनाने में महत्वपूर्ण भूमिका निभाता है।"
+      },
+      {
+        "question": "Discuss the different types of software requirements with suitable examples.",
+        "answerEn": "Software requirements are classified into: 1. Functional Requirements (e.g., system must calculate tax), 2. Product Requirements (e.g., response time must be under 1 second), 3. Organizational Requirements (e.g., must follow company coding and security standards), and 4. External Requirements (e.g., compliance with government tax laws and interoperability with legacy systems).",
+        "answerHi": "सॉफ्टवेयर आवश्यकताओं को वर्गीकृत किया जाता है: 1. फंक्शनल आवश्यकताएं (जैसे, सिस्टम को कर की गणना करनी चाहिए), 2. प्रोडक्ट आवश्यकताएं (जैसे, प्रतिक्रिया समय 1 सेकंड से कम होना चाहिए), 3. ऑर्गनाइजेशनल आवश्यकताएं (जैसे, कंपनी के कोडिंग और सुरक्षा मानकों का पालन करना चाहिए), और 4. एक्सटर्नल आवश्यकताएं (जैसे, सरकारी कर कानूनों का अनुपालन और लेगेसी सिस्टम के साथ इंटरऑपरेबिलिटी)।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which of the following is a non-functional requirement?",
+        "options": [
+          "Generating monthly sales report",
+          "System response time must be less than 2 seconds",
+          "User can reset password via email",
+          "Admin can add new products"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Response time is a performance metric, which makes it a non-functional requirement.",
+        "explanationHi": "प्रतिक्रिया समय एक प्रदर्शन मीट्रिक है, जो इसे एक नॉन-फंक्शनल आवश्यकता बनाता है।"
+      },
+      {
+        "question": "What document is produced at the end of requirement analysis?",
+        "options": [
+          "Design Document",
+          "Test Plan",
+          "Software Requirement Specification (SRS)",
+          "Source Code"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "SRS is the official document containing all verified and analyzed requirements.",
+        "explanationHi": "SRS वह आधिकारिक दस्तावेज है जिसमें सभी सत्यापित और विश्लेषित आवश्यकताएं शामिल होती हैं।"
+      },
+      {
+        "question": "What is the primary goal of Requirement Negotiation?",
+        "options": [
+          "To write test cases",
+          "To resolve conflicts between stakeholder demands and project constraints",
+          "To design the user interface",
+          "To deploy the software"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Negotiation balances stakeholder expectations with budget, time, and technical limits.",
+        "explanationHi": "नेगोशिएशन बजट, समय और तकनीकी सीमाओं के साथ स्टेकहोल्डर की अपेक्षाओं को संतुलित करता है।"
+      },
+      {
+        "question": "Use cases are primarily used in which requirement engineering phase?",
+        "options": [
+          "Requirement Elicitation and Modeling",
+          "Coding",
+          "Maintenance",
+          "Testing"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Use cases are modeling tools used during requirement analysis to depict actor-system interactions.",
+        "explanationHi": "यूज़ केस मॉडलिंग टूल्स हैं जिनका उपयोग रिक्वायरमेंट एनालिसिस के दौरान एक्टर-सिस्टम इंटरैक्शन को दर्शाने के लिए किया जाता है।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Explain Requirement Elicitation techniques with examples.",
+        "reason": "Very commonly asked question in university exams to test practical understanding of gathering methods like interviews and questionnaires."
+      },
+      {
+        "question": "What is an SRS document? Discuss its key characteristics and contents.",
+        "reason": "SRS is the central artifact of Requirement Engineering and frequently appears in exam papers."
+      },
+      {
+        "question": "Differentiate between Product, Organizational, and External requirements with real-world examples.",
+        "reason": "Tests the student's ability to classify non-functional and system-level constraints accurately."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": ""
+}

@@ -1,0 +1,208 @@
+{
+  "unitId": "unit-6",
+  "unitNumber": 6,
+  "topicId": "u6-t2",
+  "topicCode": "6.2",
+  "topicTitle": "Project Tracking, Timeline Charts, Earned Value Analysis and Gantt Charts.",
+  "status": "published",
+  "verificationStatus": "Published",
+  "verificationIssues": [],
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T15:28:01.311621+00:00",
+  "updatedAt": "2026-12-03T17:04:48.280283+00:00",
+  "content": {
+    "definitionEn": "Project Tracking, Timeline Charts, Earned Value Analysis (EVA), and Gantt Charts are essential software project management techniques used to monitor project progress, compare actual performance against the baseline schedule and budget, and forecast future project outcomes.",
+    "definitionHi": "प्रोजेक्ट ट्रैकिंग, टाइमलाइन चार्ट्स, अर्नड वैल्यू एनालिसिस (EVA) और गैंट चार्ट्स आवश्यक सॉफ्टवेयर प्रोजेक्ट मैनेजमेंट तकनीकें हैं जिनका उपयोग प्रोजेक्ट की प्रगति की निगरानी करने, वास्तविक प्रदर्शन की तुलना बेसलाइन शेड्यूल और बजट से करने और भविष्य के परिणामों का अनुमान लगाने के लिए किया जाता है।",
+    "explanationEn": "Project tracking involves measuring the actual progress of a software project against the initial project plan. Timeline charts and Gantt charts provide visual representations of project schedules, showing tasks on a timeline along with their durations and dependencies. This helps managers easily identify bottlenecks and schedule slips.\n\nEarned Value Analysis (EVA) is a powerful quantitative project management technique that integrates scope, time, and cost measurements. By using metrics like Planned Value (PV), Earned Value (EV), and Actual Cost (AC), EVA allows managers to calculate Schedule Variance (SV), Cost Variance (CV), Schedule Performance Index (SPI), and Cost Performance Index (CPI). These indicators reveal whether a project is ahead or behind schedule, and whether it is under or over budget, enabling timely corrective actions.",
+    "explanationHi": "प्रोजेक्ट ट्रैकिंग में शुरुआती प्रोजेक्ट योजना के मुकाबले सॉफ्टवेयर प्रोजेक्ट की वास्तविक प्रगति को मापा जाता है। टाइमलाइन चार्ट और गैंट चार्ट प्रोजेक्ट शेड्यूल का विजुअल प्रतिनिधित्व प्रदान करते हैं, जो टाइमलाइन पर कार्यों को उनकी अवधि और निर्भरता के साथ दिखाते हैं। इससे प्रबंधकों को बाधाओं और शेड्यूल की देरी को आसानी से पहचानने में मदद मिलती है।\n\nअर्नड वैल्यू एनालिसिस (EVA) एक शक्तिशाली मात्रात्मक प्रोजेक्ट मैनेजमेंट तकनीक है जो दायरे (scope), समय (time) और लागत (cost) के माप को एकीकृत करती है। प्लान्ड वैल्यू (PV), अर्नड वैल्यू (EV), और एक्चुअल कॉस्ट (AC) जैसे मेट्रिक्स का उपयोग करके, EVA प्रबंधकों को शेड्यूल वेरिएंस (SV), कॉस्ट वेरिएंस (CV), शेड्यूल परफॉर्मेंस इंडेक्स (SPI), और कॉस्ट परफॉर्मेंस इंडेक्स (CPI) की गणना करने की अनुमति देता है। ये संकेतक बताते हैं कि प्रोजेक्ट शेड्यूल से आगे है या पीछे, और बजट के भीतर है या उससे अधिक खर्च हो रहा है।",
+    "keyConcepts": [
+      {
+        "en": "Gantt Chart",
+        "hi": "गैंट चार्ट"
+      },
+      {
+        "en": "Earned Value Analysis (EVA)",
+        "hi": "अर्नड वैल्यू एनालिसिस (EVA)"
+      },
+      {
+        "en": "Schedule Performance Index (SPI) and Cost Performance Index (CPI)",
+        "hi": "शेड्यूल परफॉर्मेंस इंडेक्स (SPI) और कॉस्ट परफॉर्मेंस इंडेक्स (CPI)"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Software Development Schedule Tracking",
+        "en": "A team uses a Gantt chart to track the progress of coding and testing phases. If the coding phase takes 10 days longer than planned, the Gantt chart visibly shows the downstream impact on the testing and deployment phases.",
+        "hi": "एक टीम कोडिंग और टेस्टिंग चरणों की प्रगति को ट्रैक करने के लिए गैंट चार्ट का उपयोग करती है। यदि कोडिंग चरण में योजना से 10 दिन अधिक समय लगता है, तो गैंट चार्ट स्पष्ट रूप से टेस्टिंग और डिप्लॉयमेंट चरणों पर पड़ने वाले प्रभाव को दिखाता है।"
+      },
+      {
+        "title": "Budget and Cost Control using EVA",
+        "en": "During an e-commerce project, the project manager uses Earned Value Analysis to find that despite spending $50,000 (AC), only $40,000 worth of work (EV) has been completed out of $45,000 planned (PV), indicating a budget overrun.",
+        "hi": "ई-कॉमर्स प्रोजेक्ट के दौरान, प्रोजेक्ट मैनेजर अर्नड वैल्यू एनालिसिस का उपयोग करके यह पता लगाता है कि $50,000 (AC) खर्च करने के बावजूद, $45,000 प्लान्ड (PV) में से केवल $40,000 का काम (EV) पूरा हुआ है, जो बजट से अधिक खर्च को दर्शाता है।"
+      }
+    ],
+    "diagramType": "Earned Value Analysis and Gantt Chart Framework",
+    "diagramLayout": "flow",
+    "sourceReference": "Standard Software Engineering Convention",
+    "mermaidDiagram": "graph TD;\n    ProjectPlan[Project Baseline Plan] --> GanttChart[Gantt Chart Schedule Tracking];\n    ProjectPlan --> EVA[Earned Value Analysis EVA];\n    GanttChart --> Tracking[Progress Monitoring & Variance Identification];\n    EVA --> Metrics[Calculate SPI, CPI, SV, CV];\n    Metrics --> CorrectiveAction[Corrective & Preventive Actions];\n    Tracking --> CorrectiveAction;",
+    "diagramComponents": [
+      {
+        "id": "comp1",
+        "name": "Project Baseline Plan",
+        "nameHi": "प्रोजेक्ट बेसलाइन प्लान",
+        "roleEn": "Serves as the reference point for cost, schedule, and scope against which actual progress is measured.",
+        "roleHi": "लागत, शेड्यूल और दायरे के लिए संदर्भ बिंदु के रूप में कार्य करता है जिसके खिलाफ वास्तविक प्रगति को मापा जाता है।",
+        "exampleEn": "The initial approved project schedule and budget.",
+        "exampleHi": "प्रारंभिक स्वीकृत प्रोजेक्ट शेड्यूल और बजट।",
+        "connectsTo": [
+          "Gantt Chart Schedule Tracking",
+          "Earned Value Analysis EVA"
+        ]
+      },
+      {
+        "id": "comp2",
+        "name": "Gantt Chart Schedule Tracking",
+        "nameHi": "गैंट चार्ट शेड्यूल ट्रैकिंग",
+        "roleEn": "Visually displays task durations, milestones, and dependencies along a timeline to track schedule progress.",
+        "roleHi": "शेड्यूल प्रगति को ट्रैक करने के लिए टाइमलाइन के साथ कार्य अवधि, मील का पत्थर और निर्भरता प्रदर्शित करता है।",
+        "exampleEn": "Bar chart showing task start and end dates.",
+        "exampleHi": "बार चार्ट जो कार्य शुरू होने और समाप्त होने की तारीखें दिखाता है।",
+        "connectsTo": [
+          "Progress Monitoring & Variance Identification"
+        ]
+      },
+      {
+        "id": "comp3",
+        "name": "Earned Value Analysis EVA",
+        "nameHi": "अर्नड वैल्यू एनालिसिस EVA",
+        "roleEn": "Integrates scope, schedule, and cost to evaluate project performance numerically.",
+        "roleHi": "प्रोजेक्ट प्रदर्शन का संख्यात्मक रूप से मूल्यांकन करने के लिए दायरे, शेड्यूल और लागत को एकीकृत करता है।",
+        "exampleEn": "Calculating PV, EV, and AC metrics.",
+        "exampleHi": "PV, EV, और AC मेट्रिक्स की गणना करना।",
+        "connectsTo": [
+          "Calculate SPI, CPI, SV, CV"
+        ]
+      },
+      {
+        "id": "comp4",
+        "name": "Calculate SPI, CPI, SV, CV",
+        "nameHi": "SPI, CPI, SV, CV की गणना करना",
+        "roleEn": "Computes variance and performance indices to determine schedule and budget health.",
+        "roleHi": "शेड्यूल और बजट के स्वास्थ्य को निर्धारित करने के लिए वेरिएंस और परफॉर्मेंस इंडेक्स की गणना करता है।",
+        "exampleEn": "SPI = EV / PV and CPI = EV / AC.",
+        "exampleHi": "SPI = EV / PV और CPI = EV / AC।",
+        "connectsTo": [
+          "Corrective & Preventive Actions"
+        ]
+      }
+    ],
+    "numericalExample": {
+      "applicable": true,
+      "problemEn": "Consider a software project with a Planned Value (PV) = $10,000, Earned Value (EV) = $8,000, and Actual Cost (AC) = $9,500. Calculate SV, CV, SPI, and CPI, and comment on the project status.",
+      "problemHi": "एक सॉफ्टवेयर प्रोजेक्ट पर विचार करें जिसमें प्लान्ड वैल्यू (PV) = $10,000, अर्नड वैल्यू (EV) = $8,000, और वास्तविक लागत (AC) = $9,500 है। SV, CV, SPI, और CPI की गणना करें, और प्रोजेक्ट की स्थिति पर टिप्पणी करें।",
+      "solutionSteps": [
+        "Step 1: Identify given values: PV = $10,000, EV = $8,000, AC = $9,500.",
+        "Step 2: Calculate Schedule Variance (SV) = EV - PV = $8,000 - $10,000 = -$2,000.",
+        "Step 3: Calculate Cost Variance (CV) = EV - AC = $8,000 - $9,500 = -$1,500.",
+        "Step 4: Calculate Schedule Performance Index (SPI) = EV / PV = $8,000 / $10,000 = 0.80.",
+        "Step 5: Calculate Cost Performance Index (CPI) = EV / AC = $8,000 / $9,500 = 0.842.",
+        "Step 6: Conclusion - Since SPI < 1 and CPI < 1, the project is behind schedule and over budget."
+      ]
+    },
+    "shortQuestions": [
+      {
+        "question": "What is a Gantt Chart?",
+        "answerEn": "A Gantt chart is a type of bar chart that illustrates a project schedule, showing the start and finish dates of various tasks and dependencies between them.",
+        "answerHi": "गैंट चार्ट एक प्रकार का बार चार्ट है जो प्रोजेक्ट शेड्यूल को चित्रित करता है, जिसमें विभिन्न कार्यों की शुरुआत और समाप्ति की तारीखें और उनके बीच की निर्भरता दिखाई जाती है।"
+      },
+      {
+        "question": "Define Earned Value (EV).",
+        "answerEn": "Earned Value (EV) is the value of the work actually completed to date, expressed in terms of the approved budget assigned to that work.",
+        "answerHi": "अर्नड वैल्यू (EV) आज तक वास्तव में पूरे किए गए कार्य का मूल्य है, जिसे उस कार्य को सौंपे गए स्वीकृत बजट के संदर्भ में व्यक्त किया जाता है।"
+      },
+      {
+        "question": "What do SPI and CPI signify in project management?",
+        "answerEn": "SPI (Schedule Performance Index) measures schedule efficiency, while CPI (Cost Performance Index) measures cost efficiency. Values greater than 1 indicate good performance.",
+        "answerHi": "SPI (शेड्यूल परफॉर्मेंस इंडेक्स) शेड्यूल दक्षता को मापता है, जबकि CPI (कॉस्ट परफॉर्मेंस इंडेक्स) लागत दक्षता को मापता है। 1 से अधिक मान अच्छे प्रदर्शन को दर्शाते हैं।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain Earned Value Analysis (EVA) in detail with its core metrics and formulas.",
+        "answerEn": "Earned Value Analysis (EVA) is an industry-standard method for measuring project progress by combining scope, time, and cost data. The core metrics include Planned Value (PV), Earned Value (EV), and Actual Cost (AC). From these, variances (Schedule Variance SV, Cost Variance CV) and performance indices (Schedule Performance Index SPI, Cost Performance Index CPI) are derived. Formulas: SV = EV - PV, CV = EV - AC, SPI = EV / PV, CPI = EV / AC. EVA helps project managers forecast completion dates and final project costs accurately.",
+        "answerHi": "अर्नड वैल्यू एनालिसिस (EVA) दायरे, समय और लागत डेटा को जोड़कर प्रोजेक्ट की प्रगति को मापने के लिए एक उद्योग-मानक विधि है। मुख्य मेट्रिक्स में प्लान्ड वैल्यू (PV), अर्नड वैल्यू (EV), और एक्चुअल कॉस्ट (AC) शामिल हैं। इनसे वेरिएंस (शेड्यूल वेरिएंस SV, कॉस्ट वेरिएंस CV) और परफॉर्मेंस इंडेक्स (शेड्यूल परफॉर्मेंस इंडेक्स SPI, कॉस्ट परफॉर्मेंस इंडेक्स CPI) प्राप्त किए जाते हैं। सूत्र: SV = EV - PV, CV = EV - AC, SPI = EV / PV, CPI = EV / AC। EVA प्रोजेक्ट मैनेजरों को पूर्ण होने की तारीखों और अंतिम प्रोजेक्ट लागतों का सटीक अनुमान लगाने में मदद करता है।"
+      },
+      {
+        "question": "Discuss the purpose and importance of project tracking and timeline charts in software development.",
+        "answerEn": "Project tracking ensures that a software project adheres to its planned schedule, budget, and quality standards. Timeline charts, such as Gantt charts, provide a graphical overview of the project timeline, milestones, and task dependencies. They help managers track actual versus planned progress, identify potential bottlenecks early, allocate resources effectively, and communicate project status clearly to stakeholders.",
+        "answerHi": "प्रोजेक्ट ट्रैकिंग यह सुनिश्चित करती है कि एक सॉफ्टवेयर प्रोजेक्ट अपने नियोजित शेड्यूल, बजट और गुणवत्ता मानकों का पालन करे। टाइमलाइन चार्ट, जैसे गैंट चार्ट, प्रोजेक्ट टाइमलाइन, मील के पत्थर और कार्य निर्भरता का एक ग्राफिकल विवरण प्रदान करते हैं। वे प्रबंधकों को वास्तविक बनाम नियोजित प्रगति को ट्रैक करने, शुरुआती बाधाओं की पहचान करने, संसाधनों को प्रभावी ढंग से आवंटित करने और हितधारकों के साथ प्रोजेक्ट स्थिति को स्पष्ट रूप से संप्रेषित करने में मदद करते हैं।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which chart represents project tasks against a timeline?",
+        "options": [
+          "Gantt Chart",
+          "Data Flow Diagram",
+          "State Transition Diagram",
+          "Entity Relationship Diagram"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "A Gantt chart is specifically designed to show project tasks along a timeline.",
+        "explanationHi": "गैंट चार्ट को विशेष रूप से टाइमलाइन के साथ प्रोजेक्ट कार्यों को दिखाने के लिए डिज़ाइन किया गया है।"
+      },
+      {
+        "question": "In Earned Value Analysis, what does CPI stand for?",
+        "options": [
+          "Cost Progress Indicator",
+          "Critical Path Index",
+          "Cost Performance Index",
+          "Completed Project Indicator"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "CPI stands for Cost Performance Index, which measures cost efficiency.",
+        "explanationHi": "CPI का अर्थ कॉस्ट परफॉर्मेंस इंडेक्स है, जो लागत दक्षता को मापता है।"
+      },
+      {
+        "question": "If SPI (Schedule Performance Index) is 1.2, what does it mean?",
+        "options": [
+          "The project is behind schedule",
+          "The project is ahead of schedule",
+          "The project is over budget",
+          "The project is under budget"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "An SPI greater than 1 indicates that the project is progressing faster than planned (ahead of schedule).",
+        "explanationHi": "1 से अधिक SPI यह दर्शाता है कि प्रोजेक्ट योजना से अधिक तेजी से आगे बढ़ रहा है (शेड्यूल से आगे)।"
+      },
+      {
+        "question": "Cost Variance (CV) in EVA is calculated as:",
+        "options": [
+          "EV - PV",
+          "EV - AC",
+          "PV - AC",
+          "AC - EV"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Cost Variance is the difference between Earned Value and Actual Cost (CV = EV - AC).",
+        "explanationHi": "कॉस्ट वेरिएंस अर्नड वैल्यू और वास्तविक लागत के बीच का अंतर है (CV = EV - AC)।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Explain how Earned Value Analysis helps in forecasting project completion cost at completion (EAC).",
+        "reason": "Very common numerical and conceptual question in university exams regarding EVA forecasting."
+      },
+      {
+        "question": "What are the limitations of Gantt charts in managing large and complex software projects?",
+        "reason": "Tests critical understanding of timeline charts and their scaling issues with complex dependencies."
+      },
+      {
+        "question": "Given PV, EV, and AC, compute all four EVA metrics (SV, CV, SPI, CPI) and interpret the result.",
+        "reason": "Standard numerical problem regularly asked in Software Engineering examinations."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": ""
+}

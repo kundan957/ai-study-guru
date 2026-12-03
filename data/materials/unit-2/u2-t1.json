@@ -1,0 +1,200 @@
+{
+  "unitId": "unit-2",
+  "unitNumber": 2,
+  "topicId": "u2-t1",
+  "topicCode": "2.1",
+  "topicTitle": "Software engineering practices and its importance, core Principles.",
+  "status": "published",
+  "verificationStatus": "Published",
+  "verificationIssues": [],
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T15:00:49.314678+00:00",
+  "updatedAt": "2026-12-03T16:53:27.335130+00:00",
+  "content": {
+    "definitionEn": "Software engineering practices encompass a collection of proven methods, techniques, tools, and core principles that guide developers in transforming a user's requirements into a high-quality, reliable, and maintainable software product efficiently.",
+    "definitionHi": "सॉफ्टवेयर इंजीनियरिंग प्रथाएं (practices) उन परीक्षित तरीकों, तकनीकों, उपकरणों और मुख्य सिद्धांतों का एक समूह हैं जो डेवलपर्स को यूजर की आवश्यकताओं को एक उच्च गुणवत्ता वाले, विश्वसनीय और रखरखाव योग्य सॉफ्टवेयर उत्पाद में कुशलतापूर्वक बदलने के लिए मार्गदर्शन करते हैं।",
+    "explanationEn": "Software engineering practices are essential because software development is complex and prone to failure without a structured approach. By following established practices, development teams reduce error rates, control project costs, and ensure delivery within deadlines. These practices establish a consistent workflow from planning to deployment.\n\nCore principles serve as the foundational philosophy for engineers. They include maintaining a clear separation of concerns, ensuring high component cohesion, reducing coupling, and focusing on user requirements throughout the lifecycle. Importance lies in repeatability; good practices allow different team members to collaborate seamlessly, scale projects, and adapt easily to changing customer needs without rewriting the entire system.",
+    "explanationHi": "सॉफ्टवेयर इंजीनियरिंग प्रथाएं इसलिए आवश्यक हैं क्योंकि सॉफ्टवेयर विकास जटिल है और एक संरचित दृष्टिकोण के बिना इसमें असफलता का खतरा रहता है। स्थापित प्रथाओं का पालन करके, विकास टीमें त्रुटि दरों को कम करती हैं, प्रोजेक्ट की लागत को नियंत्रित करती हैं, और समय सीमा के भीतर डिलीवरी सुनिश्चित करती हैं। ये प्रथाएं योजना से लेकर तैनाती तक एक सुसंगत कार्यप्रवाह स्थापित करती हैं।\n\nमुख्य सिद्धांत इंजीनियरों के लिए बुनियादी दर्शन के रूप में कार्य करते हैं। इनमें चिंताओं का स्पष्ट अलगाव बनाए रखना, उच्च घटक सामंजस्य (cohesion) सुनिश्चित करना, युग्मन (coupling) को कम करना और पूरे जीवनचक्र में उपयोगकर्ता की आवश्यकताओं पर ध्यान केंद्रित करना शामिल है। इसका महत्व पुनरावृत्ति (repeatability) में है; अच्छी प्रथाएं विभिन्न टीम के सदस्यों को मूल रूप से सहयोग करने, प्रोजेक्ट्स को बढ़ाने और पूरे सिस्टम को फिर से लिखे बिना बदलती ग्राहक जरूरतों के अनुकूल होने की अनुमति देती हैं。",
+    "keyConcepts": [
+      {
+        "en": "Separation of Concerns",
+        "hi": "चिंताओं का अलगाव"
+      },
+      {
+        "en": "Component Cohesion and Coupling",
+        "hi": "घटक सामंजस्य और युग्मन"
+      },
+      {
+        "en": "Maintainability and Scalability",
+        "hi": "रखरखाव और मापनीयता"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "E-Commerce Checkout System",
+        "en": "Applying core principles by separating the payment gateway logic from the shopping cart module to ensure modular debugging and updates.",
+        "hi": "मॉड्यूलर डिबगिंग और अपडेट सुनिश्चित करने के लिए शॉपिंग कार्ट मॉड्यूल से पेमेंट गेटवे लॉजिक को अलग करके मुख्य सिद्धांतों को लागू करना।"
+      },
+      {
+        "title": "Banking Mobile App",
+        "en": "Using rigorous software engineering practices like code reviews and automated testing to ensure transaction security and reliability.",
+        "hi": "लेनदेन की सुरक्षा और विश्वसनीयता सुनिश्चित करने के लिए कोड समीक्षा और स्वचालित परीक्षण जैसी कठोर सॉफ्टवेयर इंजीनियरिंग प्रथाओं का उपयोग करना।"
+      }
+    ],
+    "diagramType": "Waterfall SDLC",
+    "diagramLayout": "flow",
+    "sourceReference": "Standard Software Engineering Convention",
+    "mermaidDiagram": "graph TD\n    SoftwareRequirementAnalysis --> SystemDesign\n    SystemDesign --> ImplementationAndCoding\n    ImplementationAndCoding --> TestingPhase\n    TestingPhase --> DeploymentAndMaintenance",
+    "diagramComponents": [
+      {
+        "id": "comp1",
+        "name": "Software Requirement Analysis",
+        "nameHi": "सॉफ्टवेयर आवश्यकता विश्लेषण",
+        "roleEn": "Gathers and defines what the software must accomplish based on stakeholder inputs.",
+        "roleHi": "हितधारक इनपुट के आधार पर सॉफ्टवेयर को क्या पूरा करना चाहिए, इसे इकट्ठा और परिभाषित करता है.",
+        "exampleEn": "Interacting with clients to list functional features of a portal.",
+        "exampleHi": "पोर्टल की कार्यात्मक विशेषताओं को सूचीबद्ध करने के लिए ग्राहकों के साथ बातचीत करना।",
+        "connectsTo": [
+          "System Design"
+        ]
+      },
+      {
+        "id": "comp2",
+        "name": "System Design",
+        "nameHi": "सिस्टम डिजाइन",
+        "roleEn": "Translates requirements into an architectural blueprint for coding.",
+        "roleHi": "आवश्यकताओं को कोडिंग के लिए एक वास्तुकला खाका में परिवर्तित करता है।",
+        "exampleEn": "Creating database schemas and component diagrams.",
+        "exampleHi": "डेटाबेस स्कीमा और घटक आरेख बनाना।",
+        "connectsTo": [
+          "Implementation and Coding"
+        ]
+      },
+      {
+        "id": "comp3",
+        "name": "Implementation and Coding",
+        "nameHi": "कार्यान्वयन और कोडिंग",
+        "roleEn": "Writes actual program code based on the design specification.",
+        "roleHi": "डिजाइन विनिर्देश के आधार पर वास्तविक प्रोग्राम कोड लिखता है।",
+        "exampleEn": "Writing Java or Python modules.",
+        "exampleHi": "जावा या पायथन मॉड्यूल लिखना।",
+        "connectsTo": [
+          "Testing Phase"
+        ]
+      },
+      {
+        "id": "comp4",
+        "name": "Testing Phase",
+        "nameHi": "परीक्षण चरण",
+        "roleEn": "Validates software functionality and rectifies software bugs.",
+        "roleHi": "सॉफ्टवेयर कार्यक्षमता को सत्यापित करता है और सॉफ्टवेयर बग को ठीक करता है।",
+        "exampleEn": "Running unit tests and integration tests.",
+        "exampleHi": "यूनिट टेस्ट और इंटीग्रेशन टेस्ट चलाना।",
+        "connectsTo": [
+          "Deployment and Maintenance"
+        ]
+      }
+    ],
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is software engineering practice?",
+        "answerEn": "It is a collection of systematic methods, tools, and procedures used to build quality software.",
+        "answerHi": "यह गुणवत्तापूर्ण सॉफ्टवेयर बनाने के लिए उपयोग किए जाने वाले व्यवस्थित तरीकों, उपकरणों और प्रक्रियाओं का एक संग्रह है।"
+      },
+      {
+        "question": "Why are core principles important?",
+        "answerEn": "They provide foundational rules that guide engineers in writing clean, modular, and maintainable code.",
+        "answerHi": "वे बुनियादी नियम प्रदान करते हैं जो इंजीनियरों को स्वच्छ, मॉड्यूलर और रखरखाव योग्य कोड लिखने में मार्गदर्शन करते हैं।"
+      },
+      {
+        "question": "What is the primary goal of separation of concerns?",
+        "answerEn": "To divide a computer program into distinct sections so that each section addresses a separate concern.",
+        "answerHi": "कंप्यूटर प्रोग्राम को अलग-अलग अनुभागों में विभाजित करना ताकि प्रत्येक अनुभाग एक अलग चिंता का समाधान कर सके।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the importance of software engineering practices in modern software development.",
+        "answerEn": "Software engineering practices are crucial because they transform software development from an ad-hoc art into a disciplined engineering discipline. They help manage complexity, improve product quality, reduce development time and cost, and ensure that the software meets user requirements reliably. Without these practices, projects suffer from scope creep, budget overruns, and high failure rates.",
+        "answerHi": "सॉफ्टवेयर इंजीनियरिंग प्रथाएं महत्वपूर्ण हैं क्योंकि वे सॉफ्टवेयर विकास को एक तदर्थ कला से एक अनुशासित इंजीनियरिंग अनुशासन में बदलती हैं। वे जटिलता को प्रबंधित करने, उत्पाद की गुणवत्ता में सुधार करने, विकास के समय और लागत को कम करने, और यह सुनिश्चित करने में मदद करती हैं कि सॉफ्टवेयर विश्वसनीय रूप से उपयोगकर्ता की आवश्यकताओं को पूरा करता है। इन प्रथाओं के बिना, प्रोजेक्ट्स को स्कोप क्रीप, बजट अतिरेक और उच्च विफलता दरों का सामना करना पड़ता है।"
+      },
+      {
+        "question": "Discuss the core principles of software engineering and how they guide developers.",
+        "answerEn": "Core principles include rigor and formality, separation of concerns, modularity, abstraction, locality, and anticipation of change. Rigor ensures correctness through mathematical or logical analysis. Modularity and separation of concerns break down massive problems into smaller, manageable units. Abstraction hides unnecessary details. Anticipation of change ensures the software can evolve over time. Together, these principles guide developers to build robust, scalable architectures.",
+        "answerHi": "मुख्य सिद्धांतों में कठोरता और औपचारिकता, चिंताओं का अलगाव, मॉड्यूलरिटी, अमूर्तता, स्थानीयता और परिवर्तन की प्रत्याशा शामिल हैं। कठोरता गणितीय या तार्किक विश्लेषण के माध्यम से शुद्धता सुनिश्चित करती है। मॉड्यूलरिटी और चिंताओं का अलगाव बड़े पैमाने पर समस्याओं को छोटे, प्रबंधनीय इकाइयों में तोड़ते हैं। अमूर्तता अनावश्यक विवरणों को छिपाती है। परिवर्तन की प्रत्याशा सुनिश्चित करती है कि सॉफ्टवेयर समय के साथ विकसित हो सके। एक साथ, ये सिद्धांत डेवलपर्स को मजबूत, स्केलेबल आर्किटेक्चर बनाने के लिए मार्गदर्शन करते हैं।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "What is the main purpose of software engineering practices?",
+        "options": [
+          "To increase software bugs",
+          "To ensure systematic and quality software development",
+          "To make coding completely manual",
+          "To avoid documentation"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Software engineering practices bring discipline to ensure systematic, high-quality development.",
+        "explanationHi": "सॉफ्टवेयर इंजीनियरिंग प्रथाएं व्यवस्थित, उच्च गुणवत्ता वाले विकास को सुनिश्चित करने के लिए अनुशासन लाती हैं।"
+      },
+      {
+        "question": "Which principle suggests dividing a system into smaller, independent modules?",
+        "options": [
+          "Coupling",
+          "Modularity",
+          "Monolithic design",
+          "Obfuscation"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Modularity refers to dividing a system into manageable, independent pieces.",
+        "explanationHi": "मॉड्यूलरिटी का तात्पर्य किसी सिस्टम को प्रबंधनीय, स्वतंत्र टुकड़ों में विभाजित करना है।"
+      },
+      {
+        "question": "What does 'Separation of Concerns' mean?",
+        "options": [
+          "Mixing all code together",
+          "Isolating distinct features into separate code blocks",
+          "Ignoring user requirements",
+          "Deleting old files"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Separation of concerns isolates different aspects of a program so each addresses a specific responsibility.",
+        "explanationHi": "चिंताओं का अलगाव एक प्रोग्राम के विभिन्न पहलुओं को अलग करता है ताकि प्रत्येक विशिष्ट जिम्मेदारी को संबोधित कर सके।"
+      },
+      {
+        "question": "Why is software engineering considered an engineering discipline?",
+        "options": [
+          "Because it uses physical raw materials",
+          "Because it applies scientific and structured principles to build software",
+          "Because it is performed only by civil engineers",
+          "Because it requires no planning"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "It is an engineering discipline because it applies structured methods and principles to software creation.",
+        "explanationHi": "यह एक इंजीनियरिंग अनुशासन है क्योंकि यह सॉफ्टवेयर निर्माण के लिए संरचित तरीकों और सिद्धांतों को लागू करता है।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Explain why software engineering practices are necessary for large-scale projects.",
+        "reason": "Frequently asked to test understanding of scale and management in software projects."
+      },
+      {
+        "question": "Differentiate between software engineering principles and software engineering tools.",
+        "reason": "Tests clarity on foundational concepts versus physical software utilities."
+      },
+      {
+        "question": "How does modularity improve the maintainability of a software product?",
+        "reason": "Modularity is a core exam theme related to code quality and troubleshooting."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": ""
+}

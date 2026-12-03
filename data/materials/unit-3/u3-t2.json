@@ -1,0 +1,190 @@
+{
+  "unitId": "unit-3",
+  "unitNumber": 3,
+  "topicId": "u3-t2",
+  "topicCode": "3.2",
+  "topicTitle": "Analysis Modelling: Elements of Analysis model.",
+  "status": "published",
+  "verificationStatus": "Published",
+  "verificationIssues": [],
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T15:08:33.202618+00:00",
+  "updatedAt": "2026-12-03T17:00:24.968941+00:00",
+  "content": {
+    "definitionEn": "Analysis modeling is a technical bridge between system description and design model. It uses text and diagrammatic forms to depict requirements, classes, behaviors, and data flows of the target software.",
+    "definitionHi": "एनालिसिस मॉडलिंग (Analysis Modeling) सिस्टम के विवरण और डिजाइन मॉडल के बीच एक तकनीकी पुल है। यह लक्षित सॉफ्टवेयर की आवश्यकताओं, कक्षाओं, व्यवहारों और डेटा प्रवाह को चित्रित करने के लिए पाठ और आरेख रूपों का उपयोग करता है।",
+    "explanationEn": "The analysis model acts as the first technical representation of the system. It translates the information gathered during requirements engineering into a set of structured models. These models focus on 'what' the system must do, rather than 'how' it will be built.\n\nThere are three main categories of elements in an analysis model: Scenario-based elements (showing how the user interacts with the system), Class-based elements (defining the objects, attributes, and relationships), and Behavioral elements (depicting how the system responds to external events and state changes). Together, these elements provide a complete, multi-dimensional view of the software before actual coding begins.",
+    "explanationHi": "एनालिसिस मॉडल सिस्टम का पहला तकनीकी प्रतिनिधित्व कार्य करता है। यह आवश्यकताओं के इंजीनियरिंग के दौरान एकत्र की गई जानकारी को संरचित मॉडलों के एक सेट में अनुवादित करता है। ये मॉडल इस बात पर ध्यान केंद्रित करते हैं कि सिस्टम को 'क्या' करना चाहिए, न कि यह कैसे बनाया जाएगा।\n\nएनालिसिस मॉडल में तत्वों की तीन मुख्य श्रेणियां हैं: परिदृश्य-आधारित तत्व (दिखाते हैं कि उपयोगकर्ता सिस्टम के साथ कैसे बातचीत करता है), वर्ग-आधारित तत्व (वस्तुओं, विशेषताओं और संबंधों को परिभाषित करते हैं), और व्यावहारिक तत्व (चित्रित करते हैं कि सिस्टम बाहरी घटनाओं और स्थिति परिवर्तनों पर कैसे प्रतिक्रिया देता है)। ये सभी तत्व मिलकर वास्तविक कोडिंग शुरू होने से पहले सॉफ्टवेयर का एक पूर्ण और बहु-आयामी दृष्टिकोण प्रदान करते हैं।",
+    "keyConcepts": [
+      {
+        "en": "Scenario-Based Elements",
+        "hi": "परिदृश्य-आधारित तत्व (Scenario-Based Elements)"
+      },
+      {
+        "en": "Class-Based Elements",
+        "hi": "वर्ग-आधारित तत्व (Class-Based Elements)"
+      },
+      {
+        "en": "Behavioral Elements",
+        "hi": "व्यवहार संबंधी तत्व (Behavioral Elements)"
+      },
+      {
+        "en": "Data Models",
+        "hi": "डेटा मॉडल (Data Models)"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Online Shopping System Analysis",
+        "en": "In an e-commerce website, use-case diagrams (scenario-based) show how a customer searches and checks out, class diagrams show 'Customer', 'Product', and 'Order' objects, and state diagrams show order status changes from 'Placed' to 'Delivered'.",
+        "hi": "एक ई-कॉमर्स वेबसाइट में, यूज़-केस आरेख यह दिखाते हैं कि ग्राहक कैसे खोज करता है और चेकआउट करता है, क्लास आरेख 'कस्टमर', 'प्रोडक्ट', और 'ऑर्डर' ऑब्जेक्ट्स को दर्शाते हैं, और स्टेट आरेख 'प्लेस्ड' से 'डिलिवर्ड' तक ऑर्डर स्थिति के बदलाव को दिखाते हैं।"
+      },
+      {
+        "title": "ATM Machine Behavioral Modeling",
+        "en": "For an ATM machine, behavioral modeling uses state transition diagrams to represent how the system moves from 'Idle' to 'PIN_Entered' to 'Dispensing_Cash' based on user inputs.",
+        "hi": "एक एटीएम मशीन के लिए, व्यवहार मॉडलिंग उपयोगकर्ता इनपुट के आधार पर यह दर्शाने के लिए स्टेट ट्रांजिशन आरेख का उपयोग करती है कि सिस्टम 'आइडल' से 'पिन_एंटर्ड' और फिर 'डिस्पेंसिंग_कैश' में कैसे जाता है।"
+      }
+    ],
+    "diagramType": "Data Flow Diagram (DFD)",
+    "diagramLayout": "flow",
+    "sourceReference": "Pressman - Software Engineering: A Practitioner's Approach",
+    "mermaidDiagram": "graph TD\n    ExternalActor[External Actor / User] -->|Inputs Data| DataStore[Data Store / Repository]\n    DataStore -->|Transforms| TransformProcess[Process Requirements]\n    TransformProcess -->|Generates Output| AnalysisModel[Analysis Model Elements]",
+    "diagramComponents": [
+      {
+        "id": "comp1",
+        "name": "External Actor",
+        "nameHi": "बाहरी अभिनेता (External Actor)",
+        "roleEn": "Represents users or other systems that interact with the target software.",
+        "roleHi": "उन उपयोगकर्ताओं या अन्य प्रणालियों का प्रतिनिधित्व करता है जो लक्ष्य सॉफ्टवेयर के साथ बातचीत करते हैं।",
+        "exampleEn": "A bank customer using an ATM.",
+        "exampleHi": "एटीएम का उपयोग करने वाला बैंक ग्राहक।",
+        "connectsTo": [
+          "Process Requirements"
+        ]
+      },
+      {
+        "id": "comp2",
+        "name": "Process Requirements",
+        "nameHi": "प्रक्रिया आवश्यकताएँ (Process Requirements)",
+        "roleEn": "Transforms incoming data and operational rules into system functions.",
+        "roleHi": "आने वाले डेटा और परिचालन नियमों को सिस्टम कार्यों में परिवर्तित करता है।",
+        "exampleEn": "Validating user account credentials.",
+        "exampleHi": "उपयोगकर्ता खाता प्रमाण की जाँच करना।",
+        "connectsTo": [
+          "Analysis Model Elements"
+        ]
+      },
+      {
+        "id": "comp3",
+        "name": "Analysis Model Elements",
+        "nameHi": "एनालिसिस मॉडल तत्व (Analysis Model Elements)",
+        "roleEn": "Combines scenario, class, and behavioral models to form the complete specification.",
+        "roleHi": "पूर्ण विनिर्देश बनाने के लिए परिदृश्य, वर्ग और व्यवहार मॉडल को जोड़ता है।",
+        "exampleEn": "Use cases, class diagrams, and state diagrams.",
+        "exampleHi": "यूज़ केस, क्लास आरेख और स्टेट आरेख।",
+        "connectsTo": []
+      }
+    ],
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is the primary purpose of an analysis model?",
+        "answerEn": "To translate requirements into a structured technical model focusing on what the system must do.",
+        "answerHi": "आवश्यकताओं को एक संरचित तकनीकी मॉडल में अनुवादित करना जो इस बात पर ध्यान केंद्रित करता है कि सिस्टम को क्या करना चाहिए।"
+      },
+      {
+        "question": "Name the three main categories of elements in the analysis model.",
+        "answerEn": "Scenario-based elements, Class-based elements, and Behavioral elements.",
+        "answerHi": "परिदृश्य-आधारित तत्व, वर्ग-आधारित तत्व, और व्यवहार संबंधी तत्व।"
+      },
+      {
+        "question": "How do behavioral elements help software engineers?",
+        "answerEn": "They depict how the software responds to external events, state transitions, and environmental triggers.",
+        "answerHi": "वे यह चित्रित करते हैं कि सॉफ्टवेयर बाहरी घटनाओं, स्थिति संक्रमण और पर्यावरणीय ट्रिगर पर कैसे प्रतिक्रिया देता है।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the major elements of the analysis model in detail with suitable examples.",
+        "answerEn": "The analysis model bridges requirements engineering and design. It consists of scenario-based elements (like use cases and activity diagrams to show user interaction), class-based elements (identifying objects, attributes, and operations like a Customer class), behavioral elements (state diagrams showing state changes), and data models (entity-relationship diagrams showing information structure). Together they provide a complete blueprint.",
+        "answerHi": "एनालिसिस मॉडल आवश्यकताओं के इंजीनियरिंग और डिजाइन के बीच सेतु का काम करता है। इसमें परिदृश्य-आधारित तत्व (यूज़ केस और गतिविधि आरेख उपयोगकर्ता इंटरैक्शन दिखाने के लिए), वर्ग-आधारित तत्व (ऑब्जेक्ट्स, विशेषताओं और संचालन की पहचान करना), व्यवहार संबंधी तत्व (स्थिति आरेख), और डेटा मॉडल (इकाई-संबंध आरेख) शामिल हैं।"
+      },
+      {
+        "question": "Why is the analysis model focused on 'what' rather than 'how'? Discuss its significance.",
+        "answerEn": "Focusing on 'what' (requirements analysis) prevents premature design decisions. It ensures all stakeholders agree on functional and behavioral expectations before architectural and coding choices are made, reducing costly rework later.",
+        "answerHi": "'क्या' (आवश्यकता विश्लेषण) पर ध्यान केंद्रित करने से समय से पहले डिजाइन निर्णय लेने से बचा जा सकता है। यह सुनिश्चित करता है कि आर्किटेक्चरल और कोडिंग विकल्प बनाने से पहले सभी हितधारक कार्यात्मक और व्यावहारिक अपेक्षाओं पर सहमत हों।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "What is the primary focus of the analysis model?",
+        "options": [
+          "How the system will be coded",
+          "What the system must do",
+          "Which programming language to use",
+          "Hardware server configuration"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The analysis model specifies system requirements ('what'), leaving implementation details ('how') to the design model.",
+        "explanationHi": "एनालिसिस मॉडल सिस्टम की आवश्यकताओं ('क्या') को निर्दिष्ट करता है, और कार्यान्वयन विवरण ('कैसे') को डिजाइन मॉडल पर छोड़ देता है।"
+      },
+      {
+        "question": "Which of the following is a behavioral element in an analysis model?",
+        "options": [
+          "Class diagram",
+          "Use case",
+          "State transition diagram",
+          "Entity-relationship diagram"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "State transition diagrams represent how a system changes states in response to events, which is a behavioral aspect.",
+        "explanationHi": "स्टेट ट्रांजिशन आरेख यह दर्शाते हैं कि सिस्टम घटनाओं के जवाब में राज्यों को कैसे बदलता है, जो एक व्यवहार पहलू है।"
+      },
+      {
+        "question": "Scenario-based elements in an analysis model typically include:",
+        "options": [
+          "Use cases and activity diagrams",
+          "Memory allocation charts",
+          "Network topologies",
+          "Syntax error logs"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Scenario-based elements describe the system from the user's point of view using use cases and activity diagrams.",
+        "explanationHi": "परिदृश्य-आधारित तत्व यूज़ केस और गतिविधि आरेखों का उपयोग करके उपयोगकर्ता के दृष्टिकोण से सिस्टम का वर्णन करते हैं।"
+      },
+      {
+        "question": "Class-based modeling defines which of the following?",
+        "options": [
+          "CPU speeds",
+          "Objects, attributes, and operations",
+          "Network cable types",
+          "Database backup schedules"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Class-based elements define the objects that the system will manipulate, their attributes, and operations.",
+        "explanationHi": "वर्ग-आधारित तत्व उन वस्तुओं को परिभाषित करते हैं जिन्हें सिस्टम हेरफेर करेगा, उनकी विशेषताएं और संचालन।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Discuss the transition from requirements engineering to analysis modeling.",
+        "reason": "Very common conceptual question to test how raw requirements are structured into models."
+      },
+      {
+        "question": "Differentiate between scenario-based elements and behavioral elements with examples.",
+        "reason": "Tests the student's ability to distinguish core categories of analysis modeling elements."
+      },
+      {
+        "question": "Explain why class-based elements are crucial for object-oriented software design.",
+        "reason": "High exam relevance as object-oriented analysis forms the foundation of modern software design."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": ""
+}

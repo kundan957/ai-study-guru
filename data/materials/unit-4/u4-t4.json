@@ -1,0 +1,187 @@
+{
+  "unitId": "unit-4",
+  "unitNumber": 4,
+  "topicId": "u4-t4",
+  "topicCode": "4.4",
+  "topicTitle": "COCOMO (Constructive Cost Model), COCOMO II.",
+  "status": "published",
+  "verificationStatus": "Published",
+  "verificationIssues": [],
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T15:20:35.822607+00:00",
+  "updatedAt": "2026-12-03T17:02:30.836667+00:00",
+  "content": {
+    "definitionEn": "COCOMO (Constructive Cost Model) is an algorithmic software cost estimation model developed by Barry Boehm. It uses historical project data and current project characteristics, primarily Source Instructions (KLOC), to estimate effort, cost, and schedule. COCOMO II is its modern evolution, designed to address modern software development practices like object orientation, reusability, and agile methodologies.",
+    "definitionHi": "COCOMO (Constructive Cost Model) बैरी बोहम द्वारा विकसित एक एल्गोरिथम सॉफ्टवेयर लागत अनुमान मॉडल है। यह प्रयास, लागत और समय का अनुमान लगाने के लिए ऐतिहासिक प्रोजेक्ट डेटा और मुख्य रूप से स्रोत निर्देशों (KLOC) का उपयोग करता है। COCOMO II इसका आधुनिक रूप है, जिसे ऑब्जेक्ट-ओरिएंटेशन और एगिले जैसी आधुनिक विकास पद्धतियों को संभालने के लिए डिज़ाइन किया गया है।",
+    "explanationEn": "Software project estimation is vital for planning, budgeting, and resource allocation. COCOMO provides mathematical equations derived from past projects to predict effort (in Person-Months) and duration (in Months). The original COCOMO comes in three forms: Basic COCOMO (rough estimate using only size), Intermediate COCOMO (uses size plus Cost Drivers), and Detailed COCOMO (evaluates cost drivers at different phases of the product life cycle).\n\nCOCOMO II improves upon the original model by incorporating three distinct hierarchical models: Application Composition Model (for prototyping and GUI-heavy apps), Early Design Model (for architectural exploration using Function Points or KLOC), and Post-Architecture Model (the most detailed phase once the architecture is established). It uses Scale Factors (SF) that account for project scale and Effort Multipliers (EM) to adjust estimates based on product, computer, personnel, and project attributes.",
+    "explanationHi": "सॉफ्टवेयर प्रोजेक्ट का अनुमान लगाना योजना, बजट और संसाधन आवंटन के लिए महत्वपूर्ण है। COCOMO पिछले प्रोजेक्ट्स से प्राप्त गणितीय समीकरणों का उपयोग करके प्रयास (Person-Months में) और अवधि (महीनों में) की भविष्यवाणी करता है। मूल COCOMO तीन रूपों में आता है: बेसिक COCOMO (केवल आकार का उपयोग करके अनुमान), इंटरमीडिएट COCOMO (आकार और कॉस्ट ड्राइवर्स का उपयोग), और डिटेल्ड COCOMO।\n\nCOCOMO II तीन अलग-अलग पदानुक्रमित मॉडलों को शामिल करके मूल मॉडल को बेहतर बनाता है: एप्लीकेशन कंपोजीशन मॉडल, अर्ली डिज़ाइन मॉडल, और पोस्ट-आर्किटेक्चर मॉडल। यह प्रोजेक्ट के पैमाने को ध्यान में रखने के लिए स्केल फैक्टर्स (SF) और एफ़र्ट मल्टीप्लायर (EM) का उपयोग करता है।",
+    "keyConcepts": [
+      {
+        "en": "KLOC (Thousand Lines of Code)",
+        "hi": "केएलओसी (हजार लाइनों का कोड)"
+      },
+      {
+        "en": "Cost Drivers & Scale Factors",
+        "hi": "कॉस्ट ड्राइवर्स और स्केल फैक्टर्स"
+      },
+      {
+        "en": "COCOMO II Sub-models (Early Design & Post-Architecture)",
+        "hi": "COCOMO II उप-मॉडल (अर्ली डिज़ाइन और पोस्ट-आर्किटेक्चर)"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Developing a Mobile Banking App",
+        "en": "Using COCOMO II Post-Architecture model to estimate a banking app with 50 KLOC. High reliability and strict security requirements act as cost multipliers that increase total person-months.",
+        "hi": "50 KLOC वाले बैंकिंग ऐप का अनुमान लगाने के लिए COCOMO II पोस्ट-आर्किटेक्चर मॉडल का उपयोग करना। उच्च विश्वसनीयता और सुरक्षा आवश्यकताएं कॉस्ट मल्टीप्लायर के रूप में काम करती हैं।"
+      },
+      {
+        "title": "Rapid Prototyping in Startup",
+        "en": "Using the Application Composition Model with Object Points to quickly estimate a minimum viable product (MVP) for an e-commerce startup.",
+        "hi": "ई-कॉमर्स स्टार्टअप के लिए मिनिमम वायेबल प्रोडक्ट (MVP) का त्वरित अनुमान लगाने के लिए ऑब्जेक्ट पॉइंट्स के साथ एप्लीकेशन कंपोजीशन मॉडल का उपयोग करना।"
+      }
+    ],
+    "diagramType": "COCOMO II Hierarchy",
+    "diagramLayout": "flow",
+    "sourceReference": "Software Engineering: A Practitioner's Approach by Roger S. Pressman / Barry Boehm COCOMO II Model",
+    "mermaidDiagram": "graph TD\n    A[COCOMO II Framework] --> B[Application Composition Model]\n    A --> C[Early Design Model]\n    A --> D[Post-Architecture Model]\n    B --> E[Prototyping & Object Points]\n    C --> F[Architectural Exploration & Function Points]\n    D --> G[Detailed Life Cycle & KLOC with Cost Drivers]",
+    "diagramComponents": [
+      {
+        "id": "comp1",
+        "name": "Application Composition Model",
+        "nameHi": "एप्लीकेशन कंपोजीशन मॉडल",
+        "roleEn": "Used during early prototyping stage using Object Points for GUI-heavy applications.",
+        "roleHi": "जीयूआई-भारी अनुप्रयोगों के लिए ऑब्जेक्ट पॉइंट्स का उपयोग करके शुरुआती प्रोटोटाइप चरण के दौरान उपयोग किया जाता है।",
+        "exampleEn": "Estimating a drag-and-drop web portal.",
+        "exampleHi": "ड्रैग-एंड-ड्रॉप वेब पोर्टल का अनुमान लगाना।",
+        "connectsTo": [
+          "Early Design Model"
+        ]
+      },
+      {
+        "id": "comp2",
+        "name": "Early Design Model",
+        "nameHi": "अर्ली डिज़ाइन मॉडल",
+        "roleEn": "Used when requirements are clear but architecture is not yet finalized, using Function Points.",
+        "roleHi": "जब आवश्यकताएं स्पष्ट होती हैं लेकिन वास्तुकला अभी तक अंतिम रूप नहीं दी जाती है, तब उपयोग किया जाता है।",
+        "exampleEn": "Evaluating alternative system architectures.",
+        "exampleHi": "वैकल्पिक सिस्टम आर्किटेक्चर का मूल्यांकन करना।",
+        "connectsTo": [
+          "Post-Architecture Model"
+        ]
+      },
+      {
+        "id": "comp3",
+        "name": "Post-Architecture Model",
+        "nameHi": "पोस्ट-आर्किटेक्चर मॉडल",
+        "roleEn": "The most detailed model used after the system architecture is established, relying on KLOC and 17 Cost Drivers.",
+        "roleHi": "सिस्टम आर्किटेक्चर स्थापित होने के बाद उपयोग किया जाने वाला सबसे विस्तृत मॉडल, जो KLOC पर आधारित है।",
+        "exampleEn": "Final budgeting for a large enterprise software release.",
+        "exampleHi": "एक बड़े एंटरप्राइज सॉफ्टवेयर रिलीज के लिए अंतिम बजट।",
+        "connectsTo": []
+      }
+    ],
+    "numericalExample": {
+      "applicable": true,
+      "problemEn": "Calculate the nominal effort and development time for an Organic software project with 32 KLOC using Basic COCOMO equations: Effort = a * (KLOC)^b and TDEV = c * (Effort)^d. For Organic mode, constants are a = 2.4, b = 1.05, c = 2.5, d = 0.38.",
+      "problemHi": "बेसिक COCOMO समीकरणों का उपयोग करके 32 KLOC वाले ऑर्गेनिक सॉफ्टवेयर प्रोजेक्ट के लिए नाममात्र प्रयास और विकास समय की गणना करें: Effort = a * (KLOC)^b और TDEV = c * (Effort)^d। ऑर्गेनिक मोड के लिए, स्थिरांक a = 2.4, b = 1.05, c = 2.5, d = 0.38 हैं।",
+      "solutionSteps": [
+        "Step 1: Identify given parameters. Size (KLOC) = 32, a = 2.4, b = 1.05, c = 2.5, d = 0.38.",
+        "Step 2: Calculate Effort using formula Effort = a * (KLOC)^b. Effort = 2.4 * (32)^1.05. (32)^1.05 approx 38.74. Effort = 2.4 * 38.74 = 92.98 Person-Months.",
+        "Step 3: Calculate Development Time (TDEV) using formula TDEV = c * (Effort)^d. TDEV = 2.5 * (92.98)^0.38. (92.98)^0.38 approx 6.27. TDEV = 2.5 * 6.27 = 15.68 Months.",
+        "Step 4: Conclude final results - Total Effort = 92.98 Person-Months, Development Time = 15.68 Months."
+      ]
+    },
+    "shortQuestions": [
+      {
+        "question": "What is KLOC in COCOMO?",
+        "answerEn": "KLOC stands for Kilo Lines of Code, representing thousands of lines of source code used as a metric for software size.",
+        "answerHi": "KLOC का अर्थ किलो लाइन्स ऑफ़ कोड है, जो सॉफ्टवेयर आकार के माप के रूप में उपयोग किए जाने वाले स्रोत कोड की हजारों लाइनों का प्रतिनिधित्व करता है।"
+      },
+      {
+        "question": "Name the three project modes in Basic COCOMO.",
+        "answerEn": "The three modes are Organic, Semidetached, and Embedded.",
+        "answerHi": "तीन मोड ऑर्गेनिक, सेमीडिटैचड और एंबेडेड हैं।"
+      },
+      {
+        "question": "What are Cost Drivers in COCOMO?",
+        "answerEn": "Cost drivers are attributes of the project, product, computer, and personnel that affect the effort required to complete a software project.",
+        "answerHi": "कॉस्ट ड्राइवर्स प्रोजेक्ट, उत्पाद, कंप्यूटर और कर्मियों की विशेषताएं हैं जो सॉफ्टवेयर प्रोजेक्ट को पूरा करने के लिए आवश्यक प्रयास को प्रभावित करती हैं।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the COCOMO II model hierarchy in detail with its three sub-models.",
+        "answerEn": "COCOMO II is structured around three sub-models: (1) Application Composition Model used for prototyping using Object Points, (2) Early Design Model used during architectural design using Function Points, and (3) Post-Architecture Model used during construction using KLOC and 17 Cost Drivers. Each model serves a specific phase of the software life cycle.",
+        "answerHi": "COCOMO II तीन उप-मोडलों के इर्द-गिर्द संरचित है: (1) एप्लीकेशन कंपोजीशन मॉडल, (2) अर्ली डिज़ाइन मॉडल, और (3) पोस्ट-आर्किटेक्चर मॉडल। प्रत्येक मॉडल सॉफ्टवेयर जीवन चक्र के एक विशिष्ट चरण को पूरा करता है।"
+      },
+      {
+        "question": "Compare Basic COCOMO, Intermediate COCOMO, and COCOMO II.",
+        "answerEn": "Basic COCOMO is a static single-variable model based only on KLOC. Intermediate COCOMO incorporates a set of cost drivers to adjust the basic estimate based on product, hardware, and personnel attributes. COCOMO II is a comprehensive modern successor that includes multiple sub-models, scale factors, non-linear equations, and handles modern paradigms like reuse and agile development.",
+        "answerHi": "बेसिक COCOMO केवल KLOC पर आधारित एक स्थिर मॉडल है। इंटरमीडिएट COCOMO उत्पाद, हार्डवेयर और कार्मिक विशेषताओं के आधार पर बुनियादी अनुमान को समायोजित करने के लिए कॉस्ट ड्राइवर्स को शामिल करता है। COCOMO II एक व्यापक आधुनिक मॉडल है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "What does COCOMO stand for?",
+        "options": [
+          "Constructive Cost Model",
+          "Complete Computer Model",
+          "Cost Computation Module",
+          "Common Code Management"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "COCOMO stands for Constructive Cost Model, introduced by Barry Boehm.",
+        "explanationHi": "COCOMO का पूर्ण रूप Constructive Cost Model है, जिसे बैरी बोहम द्वारा पेश किया गया था।"
+      },
+      {
+        "question": "Which of the following is NOT a mode in Basic COCOMO?",
+        "options": [
+          "Organic",
+          "Semidetached",
+          "Embedded",
+          "Dynamic"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "Dynamic is not a COCOMO mode. The three modes are Organic, Semidetached, and Embedded.",
+        "explanationHi": "Dynamic कोई COCOMO मोड नहीं है। तीन मोड ऑर्गेनिक, सेमीडिटैचड और एंबेडेड हैं।"
+      },
+      {
+        "question": "COCOMO II uses which metric in its Post-Architecture model?",
+        "options": [
+          "Object Points",
+          "KLOC (Thousand Lines of Code)",
+          "Function Points only",
+          "Number of screens"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Post-Architecture model relies heavily on KLOC along with 17 cost drivers.",
+        "explanationHi": "पोस्ट-आर्किटेक्चर मॉडल 17 कॉस्ट ड्राइवर्स के साथ KLOC पर निर्भर करता है।"
+      },
+      {
+        "question": "In COCOMO equations, what does TDEV represent?",
+        "options": [
+          "Total Development Effort",
+          "Total Development Velocity",
+          "Development Time (Schedule)",
+          "Test Device Evaluation"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "TDEV represents the estimated development time or schedule in months.",
+        "explanationHi": "TDEV महीनों में अनुमानित विकास समय या शेड्यूल का प्रतिनिधित्व करता है।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Explain the necessity of Scale Factors in COCOMO II compared to Basic COCOMO.",
+        "reason": "Scale factors account for economies or diseconomies of scale as project size increases, which was lacking in the original static COCOMO."
+      },
+      {
+        "question": "Solve a numerical problem calculating Effort and TDEV for an Embedded system using COCOMO.",
+        "reason": "Numerical problems based on COCOMO formulas frequently appear in university examinations."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": ""
+}

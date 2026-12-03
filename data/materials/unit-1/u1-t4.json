@@ -1,0 +1,154 @@
+{
+  "unitId": "unit-1",
+  "unitNumber": 1,
+  "topicId": "u1-t4",
+  "topicCode": "1.4",
+  "topicTitle": "Agile software development: agile process and its importance, extreme programming, adaptive software development, scrum, dynamics system development method (DSDM), crystal",
+  "status": "published",
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-03T09:45:19.194986+00:00",
+  "updatedAt": "2026-12-03T16:51:59.884318+00:00",
+  "content": {
+    "definitionEn": "Agile software development is an iterative approach to software delivery that builds software incrementally from the start of the project, instead of trying to deliver it all at once near the end. It emphasizes flexibility, customer feedback, and small, rapid releases.",
+    "definitionHi": "एजाइल सॉफ्टवेयर विकास (Agile Software Development) सॉफ्टवेयर डिलीवर करने का एक ऐसा तरीका है जिसमें सॉफ्टवेयर को एक बार में अंत में देने के बजाय प्रोजेक्ट की शुरुआत से ही छोटे-छोटे हिस्सों (increments) में बनाया जाता है। यह लचीलेपन, ग्राहक की प्रतिक्रिया और तेजी से छोटे रिलीज पर जोर देता है।",
+    "explanationEn": "Traditional software development models like Waterfall require extensive planning upfront and follow a strict sequential flow, making it difficult to change requirements later. Agile solves this by breaking the project into short development cycles called 'Sprints' or iterations, usually lasting 2 to 4 weeks. At the end of each cycle, a working piece of software is delivered, reviewed, and tested against customer needs.\n\nAgile is guided by the Agile Manifesto, which values individuals and interactions over processes and tools, working software over comprehensive documentation, customer collaboration over contract negotiation, and responding to change over following a plan. Various frameworks exist under the Agile umbrella to implement these principles effectively in real-world software engineering.\n\nKey methodologies include Scrum (focuses on sprints, roles like Scrum Master, and product backlog), Extreme Programming (XP - emphasizes technical excellence, pair programming, and test-driven development), Adaptive Software Development (ASD - focuses on human collaboration and continuous learning), Dynamic Systems Development Method (DSDM - focuses on business needs and strict timeboxing), and Crystal (a family of methodologies tailored to team size and project criticality).",
+    "explanationHi": "पारंपरिक सॉफ्टवेयर विकास मॉडल जैसे वाटरफॉल (Waterfall) में शुरुआत में ही बहुत योजना बनानी पड़ती है और एक कड़े क्रम का पालन करना होता है, जिससे बाद में बदलाव करना बहुत कठिन होता है। एजाइल इस समस्या को हल करता है क्योंकि यह प्रोजेक्ट को छोटे विकास चक्रों में बांटता है जिन्हें 'Sprint' या 'इटरेशन' कहा जाता है, जो आमतौर पर 2 से 4 सप्ताह के होते हैं। प्रत्येक चक्र के अंत में सॉफ्टवेयर का एक काम करने वाला हिस्सा तैयार किया जाता है, जिसकी समीक्षा की जाती है और ग्राहक की जरूरतों के अनुसार जांच की जाती है।\n\nएजाइल, 'एजाइल मेनिफेस्टो' (Agile Manifesto) द्वारा निर्देशित होता है, जो प्रक्रियाओं और उपकरणों की तुलना में व्यक्तियों और आपसी बातचीत को, व्यापक दस्तावेजों की तुलना में काम करने वाले सॉफ्टवेयर को, अनुबंध की बातचीत की तुलना में ग्राहक के सहयोग को, और योजना का पालन करने की तुलना में बदलाव के प्रति प्रतिक्रिया देने को अधिक महत्व देता है। इन सिद्धांतों को प्रभावी ढंग से लागू करने के लिए कई रूपरेखाएँ (Frameworks) मौजूद हैं।\n\nप्रमुख पद्धतियों में स्क्रम (Scrum - स्प्रिंट, स्क्रम मास्टर और प्रोडक्ट बैकलॉग पर ध्यान देता है), एक्सट्रीम प्रोग्रामिंग (XP - तकनीकी उत्कृष्टता, पेयर प्रोग्रामिंग और टेस्ट-डिवेन डेवलपमेंट पर जोर देता है), एडाप्टिव सॉफ्टवेयर डेवलपमेंट (ASD - मानवीय सहयोग और निरंतर सीखने पर ध्यान देता है), डायनेमिक सिस्टम डेवलपमेंट मेथड (DSDM - व्यावसायिक जरूरतों और समय की पाबंदी पर ध्यान देता है), और क्रिस्टल (Crystal - टीम के आकार और प्रोजेक्ट की गंभीरता के अनुसार बनाई गई पद्धतियों का समूह) शामिल हैं।",
+    "keyConcepts": [
+      {
+        "en": "Incremental and Iterative Development",
+        "hi": "वृद्धिशील और पुनरावृत्ति विकास (Incremental and Iterative)"
+      },
+      {
+        "en": "Customer Collaboration and Feedback",
+        "hi": "ग्राहक सहयोग और प्रतिक्रिया (Customer Collaboration)"
+      },
+      {
+        "en": "Responding to Change over Following a Plan",
+        "hi": "योजना का पालन करने के बजाय बदलाव को स्वीकार करना"
+      },
+      {
+        "en": "Scrum Framework and Sprints",
+        "hi": "स्क्रम फ्रेमवर्क और स्प्रिंट्स (Scrum and Sprints)"
+      },
+      {
+        "en": "Extreme Programming (XP) Practices",
+        "hi": "एक्सट्रीम प्रोग्रामिंग (XP) प्रथाएँ"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Mobile Banking App Development",
+        "en": "A bank wants to launch a new mobile application. Instead of waiting 12 months to build all features, they use Scrum. In Sprint 1 (2 weeks), they release secure login and account balance viewing. Customers test it and give feedback. In Sprint 2, they add fund transfer functionality, ensuring continuous delivery of value.",
+        "hi": "एक बैंक एक नया मोबाइल ऐप लॉन्च करना चाहता है। सभी फीचर्स को बनाने के लिए 12 महीने इंतजार करने के बजाय, वे स्क्रम का उपयोग करते हैं। स्प्रिंट 1 (2 सप्ताह) में, वे सुरक्षित लॉगिन और अकाउंट बैलेंस देखने की सुविधा जारी करते हैं। ग्राहक इसका परीक्षण करते हैं और प्रतिक्रिया देते हैं। स्प्रिंट 2 में, वे फंड ट्रांसफर की सुविधा जोड़ते हैं।"
+      },
+      {
+        "title": "E-Commerce Website Updates using XP",
+        "en": "An online shopping portal uses Extreme Programming (XP). Developers work in pairs (Pair Programming) to write code for the checkout cart feature and write automated tests before writing the actual code (Test-Driven Development). This drastically reduces bugs and ensures high code quality.",
+        "hi": "एक ऑनलाइन शॉपिंग पोर्टल एक्सट्रीम प्रोग्रामिंग (XP) का उपयोग करता है। डेवलपर्स चेकआउट कार्ट फीचर के लिए कोड लिखने के लिए जोड़े में काम करते हैं (Pair Programming) और वास्तविक कोड लिखने से पहले स्वचालित परीक्षण लिखते हैं (TDD)। इससे बग्स कम होते हैं और कोड की गुणवत्ता सुधरती है।"
+      }
+    ],
+    "mermaidDiagram": "flowchart TD\n  A[Product Backlog] --> B[Sprint Planning]\n  B --> C[Sprint Backlog]\n  C --> D[Daily Standup & Sprint Execution]\n  D --> E[Working Increment of Software]\n  E --> F[Sprint Review & Retrospective]\n  F --> C",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is an Agile Sprint?",
+        "answerEn": "A Sprint is a short, time-boxed period (typically 2 to 4 weeks) during which a development team works to complete a set amount of work in Agile methodologies like Scrum.",
+        "answerHi": "स्प्रिंट एक छोटा, समय-बद्ध काल (आमतौर पर 2 से 4 सप्ताह) है जिसके दौरान एक विकास टीम स्क्रम जैसी एजाइल पद्धतियों में काम की एक निश्चित मात्रा को पूरा करने के लिए काम करती है।"
+      },
+      {
+        "question": "What is Pair Programming in Extreme Programming (XP)?",
+        "answerEn": "Pair programming is an XP practice where two programmers share one workstation. One writes code (the driver) while the other reviews each line of code as it is typed (the observer/navigator).",
+        "answerHi": "पेयर प्रोग्रामिंग एक XP प्रथा है जहाँ दो प्रोग्रामर एक ही कंप्यूटर का उपयोग करते हैं। एक कोड लिखता है (ड्राइवर) जबकि दूसरा टाइप होते ही कोड की प्रत्येक पंक्ति की समीक्षा करता है (नेविगेटर)।"
+      },
+      {
+        "question": "Name four core Agile methodologies mentioned in the syllabus.",
+        "answerEn": "Scrum, Extreme Programming (XP), Adaptive Software Development (ASD), and Dynamic Systems Development Method (DSDM).",
+        "answerHi": "स्क्रम (Scrum), एक्सट्रीम प्रोग्रामिंग (XP), एडाप्टिव सॉफ्टवेयर डेवलपमेंट (ASD), और डायनेमिक सिस्टम डेवलपमेंट मेथड (DSDM)।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the Agile Software Development process, its core principles, and its importance in modern software engineering.",
+        "answerEn": "Agile software development is a mindset and process based on iterative development, where requirements and solutions evolve through collaboration. Its importance lies in adaptability, faster time-to-market, high customer satisfaction, and risk reduction. The process involves continuous planning, execution, evaluation, and adaptation. Key frameworks like Scrum and XP help organize teams into self-organizing units that deliver working software increments frequently.",
+        "answerHi": "एजाइल सॉफ्टवेयर विकास एक ऐसी मानसिकता और प्रक्रिया है जो पुनरावृत्ति विकास पर आधारित है, जहाँ आवश्यकताएँ और समाधान सहयोग के माध्यम से विकसित होते हैं। इसका महत्व अनुकूलनशीलता, बाजार में तेजी से उतरने, उच्च ग्राहक संतुष्टि और जोखिम को कम करने में है। इस प्रक्रिया में निरंतर योजना, निष्पादन, मूल्यांकन और अनुकूलन शामिल है। स्क्रम और XP जैसे प्रमुख फ्रेमवर्क टीमों को स्व-संगठित इकाइयों में व्यवस्थित करने में मदद करते हैं जो लगातार काम करने वाले सॉफ्टवेयर इंक्रीमेंट प्रदान करते हैं।"
+      },
+      {
+        "question": "Discuss Extreme Programming (XP) and Scrum in detail. How do they differ in managing software projects?",
+        "answerEn": "Scrum is a management framework focused on governance, transparency, inspection, and adaptation through roles (Product Owner, Scrum Master, Team), artifacts (Backlogs, Burndown charts), and events (Sprint planning, Daily standups). Extreme Programming (XP) is a technical discipline focused on engineering practices like Test-Driven Development (TDD), Pair Programming, Refactoring, Continuous Integration, and Simple Design. While Scrum manages the workflow and project organization, XP provides the engineering practices to build high-quality code efficiently.",
+        "answerHi": "स्क्रम एक प्रबंधन ढांचा है जो भूमिकाओं (प्रोडक्ट ओनर, स्क्रम मास्टर, टीम), कलाकृतियों और आयोजनों (स्प्रिंट प्लानिंग, डेली स्टैंडअप) के माध्यम से पारदर्शिता, निरीक्षण और अनुकूलन पर केंद्रित है। एक्सट्रीम प्रोग्रामिंग (XP) एक तकनीकी अनुशासन है जो टेस्ट-डिवेन डेवलपमेंट (TDD), पेयर प्रोग्रामिंग, रिफैक्टरिंग और कंटीन्यूअस इंटीग्रेशन जैसी इंजीनियरिंग प्रथाओं पर केंद्रित है। जबकि स्क्रम वर्कफ़्लो और प्रोजेक्ट संगठन का प्रबंधन करता है, XP उच्च गुणवत्ता वाले कोड को कुशलता से बनाने के लिए इंजीनियरिंग प्रथा प्रदान करता है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "What is the typical duration of an Agile Sprint in Scrum?",
+        "options": [
+          "1 to 2 days",
+          "2 to 4 weeks",
+          "6 months",
+          "1 year"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Sprints are typically short cycles lasting between 2 to 4 weeks to maintain focus and deliver frequent increments.",
+        "explanationHi": "फोकस बनाए रखने और लगातार इंक्रीमेंट डिलीवर करने के लिए स्प्रिंट आमतौर पर 2 से 4 सप्ताह तक के छोटे चक्र होते हैं।"
+      },
+      {
+        "question": "Which of the following is an engineering practice associated with Extreme Programming (XP)?",
+        "options": [
+          "Waterfall model",
+          "Gantt chart scheduling",
+          "Pair programming",
+          "COCOMO estimation"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Pair programming is a core technical practice of Extreme Programming (XP) to improve code quality.",
+        "explanationHi": "कोड की गुणवत्ता में सुधार के लिए पेयर प्रोग्रामिंग एक्सट्रीम प्रोग्रामिंग (XP) की एक मुख्य तकनीकी प्रथा है।"
+      },
+      {
+        "question": "What does DSDM stand for in Agile methodologies?",
+        "options": [
+          "Dynamic Systems Development Method",
+          "Data Standardized Design Model",
+          "Digital System Deployment Mechanism",
+          "Distributed Software Development Method"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "DSDM stands for Dynamic Systems Development Method, an agile framework focusing on business delivery and timeboxing.",
+        "explanationHi": "DSDM का अर्थ डायनेमिक सिस्टम डेवलपमेंट मेथड है, जो व्यावसायिक डिलीवरी और समय सीमा (timeboxing) पर केंद्रित एक एजाइल फ्रेमवर्क है।"
+      },
+      {
+        "question": "Which Agile principle is prioritized in the Agile Manifesto?",
+        "options": [
+          "Comprehensive documentation over working software",
+          "Following a plan over responding to change",
+          "Contract negotiation over customer collaboration",
+          "Working software over comprehensive documentation"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "The Agile Manifesto values working software over comprehensive documentation.",
+        "explanationHi": "एजाइल मेनिफेस्टो व्यापक दस्तावेजों की तुलना में काम करने वाले सॉफ्टवेयर को अधिक महत्व देता है।"
+      }
+    ],
+    "predictedQuestions": [
+      {
+        "question": "Explain the Scrum framework lifecycle along with its key roles and ceremonies.",
+        "reason": "Scrum is the most widely used Agile methodology in industry and frequently appears in university exams."
+      },
+      {
+        "question": "What are the core values and practices of Extreme Programming (XP)?",
+        "reason": "XP tests the student's understanding of technical agile practices like TDD and pair programming."
+      },
+      {
+        "question": "Compare Agile Software Development with the traditional Waterfall model.",
+        "reason": "A comparative analysis question is a standard favorite for testing fundamental paradigm differences in software engineering."
+      }
+    ]
+  },
+  "verifiedPyqs": [],
+  "adminNotes": "",
+  "verificationStatus": "Published"
+}

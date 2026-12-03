@@ -1,0 +1,1 @@
+# AI Study Guru uses Python 3.13 standard library only (zero external paid/pip dependencies).
