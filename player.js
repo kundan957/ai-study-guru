@@ -374,6 +374,7 @@
     pdfPageImage: null,
     penPhase: 0,
     ttsAudio: null,
+    playToken: 0,
     clockId: null,
     fallbackTimerId: null,
     hudTimerId: null,
@@ -886,19 +887,28 @@
     pEls.videoPauseBtn.classList.toggle("hidden", !lec.isPlaying);
   }
 
-  function stopLecturePlayback() {
-    clearInterval(lec.clockId);
+  function stopAllAudio() {
+    lec.playToken += 1;
     clearTimeout(lec.fallbackTimerId);
-    clearTimeout(lec.hideTimerId);
-    lec.isPlaying = false;
-    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+    if ("speechSynthesis" in window) {
+      try { window.speechSynthesis.cancel(); } catch {}
+    }
     if (lec.ttsAudio) {
       try {
+        lec.ttsAudio.onended = null;
+        lec.ttsAudio.onerror = null;
         lec.ttsAudio.pause();
         lec.ttsAudio.src = "";
       } catch {}
       lec.ttsAudio = null;
     }
+  }
+
+  function stopLecturePlayback() {
+    clearInterval(lec.clockId);
+    clearTimeout(lec.hideTimerId);
+    lec.isPlaying = false;
+    stopAllAudio();
     syncPlayPauseButtons();
     pEls.videoStage?.classList.remove("controls-hidden");
   }
@@ -946,6 +956,7 @@
 
   function startLecturePlayback() {
     if (!lec.chapters.length) return;
+    stopAllAudio();
     lec.isPlaying = true;
     syncPlayPauseButtons();
     showControlsTemporarily();
@@ -1008,17 +1019,19 @@
 
     if (!("speechSynthesis" in window) || !voiceObj) {
       // Server-side Free Indian TTS fallback so Student Portal always has audio even without local OS voices
+      stopAllAudio();
+      const myToken = lec.playToken;
       const sentences = splitNarrationSentences(ch.narration);
       const ptsCount = (ch.points || []).length || 1;
       const shortLang = getOnlineTtsLang(langCode);
       let sentIdx = 0;
 
       function playNextServerTts() {
-        if (!lec.isPlaying) return;
+        if (!lec.isPlaying || myToken !== lec.playToken) return;
         if (sentIdx >= sentences.length) {
           clearTimeout(lec.fallbackTimerId);
           lec.fallbackTimerId = setTimeout(() => {
-            if (!lec.isPlaying) return;
+            if (!lec.isPlaying || myToken !== lec.playToken) return;
             lec.chapterIdx += 1;
             lec.pointIdx = 0;
             playCurrentChapter();
@@ -1035,18 +1048,24 @@
         audio.volume = effectiveVol;
         audio.playbackRate = Math.min(2.5, Math.max(0.7, speed * getOnlineTtsRateMult(langCode)));
         lec.ttsAudio = audio;
+        let settled = false;
         audio.onended = () => {
+          if (settled || !lec.isPlaying || myToken !== lec.playToken) return;
+          settled = true;
           sentIdx += 1;
           playNextServerTts();
         };
-        audio.onerror = () => {
+        const handleErr = () => {
+          if (settled || !lec.isPlaying || myToken !== lec.playToken) return;
+          settled = true;
           sentIdx += 1;
           clearTimeout(lec.fallbackTimerId);
-          lec.fallbackTimerId = setTimeout(playNextServerTts, Math.max(1200, (textChunk.length * 55) / speed));
+          lec.fallbackTimerId = setTimeout(() => {
+            if (lec.isPlaying && myToken === lec.playToken) playNextServerTts();
+          }, Math.max(1200, (textChunk.length * 55) / speed));
         };
-        audio.play().catch(() => {
-          audio.onerror();
-        });
+        audio.onerror = handleErr;
+        audio.play().catch(handleErr);
       }
       playNextServerTts();
       return;
