@@ -552,9 +552,16 @@ class StudyGuruHandler(SimpleHTTPRequestHandler):
 
         if path == "/api/tts":
             q = (query.get("q", [""])[0] or "").strip()[:200]
-            lang = (query.get("lang", ["hi"])[0] or "hi").split("-")[0].lower()
-            if lang not in ("hi", "en"):
-                lang = "hi"
+            raw_lang = (query.get("lang", ["hi"])[0] or "hi").strip().lower()
+            allowed_langs = {
+                "hi", "hi-in", "en", "en-in", "en-us", "en-gb", "en-au",
+                "bn", "ta", "te", "mr", "gu", "kn", "ml", "pa", "ur",
+            }
+            if raw_lang in allowed_langs:
+                lang = raw_lang
+            else:
+                short = raw_lang.split("-")[0]
+                lang = short if short in allowed_langs else "hi"
             if not q:
                 self._send_json(400, {"error": "Missing text"})
                 return

@@ -1016,6 +1016,10 @@ textarea {
   right: 12px;
   z-index: 10;
   width: min(360px, calc(100% - 24px));
+  max-height: calc(100% - 76px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
   background: rgba(15, 23, 42, 0.96);
   color: #f8fafc;
   border: 1px solid #334155;

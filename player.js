@@ -144,70 +144,92 @@
     return [...exact, ...others];
   }
 
-  function fillSelectWithVoices(selectEl, list, savedName, label) {
+  const ONLINE_INDIAN_VOICES = [
+    { value: "__online__:hi", label: "AI Study Guru — हिन्दी (Hindi India)" },
+    { value: "__online__:bn", label: "AI Study Guru — বাংলা (Bengali India)" },
+    { value: "__online__:mr", label: "AI Study Guru — मराठी (Marathi India)" },
+    { value: "__online__:ta", label: "AI Study Guru — தமிழ் (Tamil India)" },
+    { value: "__online__:te", label: "AI Study Guru — తెలుగు (Telugu India)" },
+    { value: "__online__:gu", label: "AI Study Guru — ગુજરાતી (Gujarati India)" },
+    { value: "__online__:kn", label: "AI Study Guru — ಕನ್ನಡ (Kannada India)" },
+    { value: "__online__:ml", label: "AI Study Guru — മലയാളം (Malayalam India)" },
+    { value: "__online__:pa", label: "AI Study Guru — ਪੰਜਾਬੀ (Punjabi India)" },
+    { value: "__online__:ur", label: "AI Study Guru — اردو (Urdu India)" },
+  ];
+
+  const ONLINE_ENGLISH_VOICES = [
+    { value: "__online__:en-in", label: "AI Study Guru — English (India)" },
+    { value: "__online__:en-gb", label: "AI Study Guru — English (UK)" },
+    { value: "__online__:en-us", label: "AI Study Guru — English (US)" },
+    { value: "__online__:en-au", label: "AI Study Guru — English (Australia)" },
+  ];
+
+  function fillSelectWithVoices(selectEl, list, savedName, isHindiGroup) {
     if (!selectEl) return;
     selectEl.innerHTML = "";
-    if (list.length === 0) {
-      const opt = document.createElement("option");
-      opt.value = "__server_tts__";
-      opt.textContent = `AI Study Guru Online ${label} (Built-in)`;
-      selectEl.appendChild(opt);
-      return;
-    }
     list.forEach((v) => {
       const opt = document.createElement("option");
       opt.value = v.name;
       opt.textContent = `${v.name} (${v.lang})`;
       selectEl.appendChild(opt);
     });
-    if (savedName && list.some((v) => v.name === savedName)) {
+    const onlineList = isHindiGroup ? ONLINE_INDIAN_VOICES : ONLINE_ENGLISH_VOICES;
+    onlineList.forEach((ov) => {
+      const opt = document.createElement("option");
+      opt.value = ov.value;
+      opt.textContent = ov.label;
+      selectEl.appendChild(opt);
+    });
+    if (savedName && [...list.map((v) => v.name), ...onlineList.map((o) => o.value)].includes(savedName)) {
       selectEl.value = savedName;
+    } else if (list.length === 0 && onlineList.length > 0) {
+      selectEl.value = onlineList[0].value;
     }
   }
 
   function syncSettingsVoiceDropdown() {
     if (!pEls.settingsVoiceSelect) return;
-    const isHi = pEls.videoLangSelect.value.startsWith("hi");
-    const list = isHi ? getVoicesFor("hi", "hi-IN") : getVoicesFor("en", "en-IN");
-    const saved = isHi ? pEls.hiVoiceSelect.value : pEls.enVoiceSelect.value;
-    fillSelectWithVoices(pEls.settingsVoiceSelect, list, saved, isHi ? "Hindi" : "English");
+    const isEn = pEls.videoLangSelect.value.startsWith("en");
+    const list = isEn ? getVoicesFor("en", "en-IN") : getVoicesFor("hi", "hi-IN");
+    const saved = isEn ? pEls.enVoiceSelect.value : pEls.hiVoiceSelect.value;
+    fillSelectWithVoices(pEls.settingsVoiceSelect, list, saved, !isEn);
   }
 
   function populateVoiceLists() {
     if (!("speechSynthesis" in window)) {
-      if (pEls.voiceStatusMsg) pEls.voiceStatusMsg.textContent = "SpeechSynthesis is not supported in this browser.";
-      return;
+      if (pEls.voiceStatusMsg) pEls.voiceStatusMsg.textContent = "Using AI Study Guru Online Voices.";
+    } else {
+      refreshVoices();
     }
-    refreshVoices();
     const hiVoices = getVoicesFor("hi", "hi-IN");
     const enVoices = getVoicesFor("en", "en-IN");
 
-    fillSelectWithVoices(pEls.hiVoiceSelect, hiVoices, prefs.hiVoice, "Hindi (hi-IN)");
-    fillSelectWithVoices(pEls.enVoiceSelect, enVoices, prefs.enVoice, "English (en-IN)");
+    fillSelectWithVoices(pEls.hiVoiceSelect, hiVoices, prefs.hiVoice, true);
+    fillSelectWithVoices(pEls.enVoiceSelect, enVoices, prefs.enVoice, false);
 
-    pEls.hiVoiceInfo.textContent =
-      hiVoices.length === 0
-        ? "✓ Using AI Study Guru Built-in Online Hindi Voice (works on all devices)."
-        : hiVoices.length < 4
-          ? `${hiVoices.length} Hindi voice(s) available on this device.`
-          : `${hiVoices.length} Hindi voices available.`;
-
-    pEls.enVoiceInfo.textContent =
-      enVoices.length === 0
-        ? "0 English voices found."
-        : enVoices.length < 4
-          ? `${enVoices.length} English voice(s) available (${enVoices.filter((v) => v.lang.toLowerCase() === "en-in").length} en-IN).`
-          : `${enVoices.length} English voices available.`;
+    pEls.hiVoiceInfo.textContent = `✓ ${hiVoices.length + ONLINE_INDIAN_VOICES.length} Indian voices ready (Hindi, Bengali, Marathi, Tamil, Telugu, Gujarati, Kannada, Malayalam, Punjabi, Urdu).`;
+    pEls.enVoiceInfo.textContent = `✓ ${enVoices.length + ONLINE_ENGLISH_VOICES.length} English voices ready (India, UK, US, Australia).`;
 
     syncSettingsVoiceDropdown();
   }
 
   function getSelectedVoiceObject(langCode) {
-    const isHi = langCode.startsWith("hi");
-    const list = isHi ? getVoicesFor("hi", "hi-IN") : getVoicesFor("en", "en-IN");
+    const isEn = langCode.startsWith("en");
+    const chosenName = isEn ? pEls.enVoiceSelect.value : pEls.hiVoiceSelect.value;
+    if (chosenName && chosenName.startsWith("__online__:")) return null;
+    if (!langCode.startsWith("hi") && !langCode.startsWith("en")) return null;
+    const list = isEn ? getVoicesFor("en", "en-IN") : getVoicesFor("hi", "hi-IN");
     if (!list.length) return null;
-    const chosenName = isHi ? pEls.hiVoiceSelect.value : pEls.enVoiceSelect.value;
     return list.find((v) => v.name === chosenName) || list[0];
+  }
+
+  function getOnlineTtsLang(langCode) {
+    const isEn = langCode.startsWith("en");
+    const chosenName = isEn ? pEls.enVoiceSelect.value : pEls.hiVoiceSelect.value;
+    if (chosenName && chosenName.startsWith("__online__:")) {
+      return chosenName.replace("__online__:", "");
+    }
+    return (langCode || "hi-IN").toLowerCase();
   }
 
   function previewVoice(langCode) {
@@ -216,7 +238,7 @@
       ? "नमस्ते! मैं एआई स्टडी गुरु हूँ। आज हम यह विषय सरल भाषा में सीखेंगे।"
       : "Hello! Welcome to AI Study Guru. Let us learn this topic step by step.";
     if (!("speechSynthesis" in window) || !voiceObj) {
-      const shortLang = langCode.startsWith("hi") ? "hi" : "en";
+      const shortLang = getOnlineTtsLang(langCode);
       if (lec.ttsAudio) {
         try { lec.ttsAudio.pause(); } catch {}
       }
@@ -946,7 +968,7 @@
       // Server-side Free Indian TTS fallback so Student Portal always has audio even without local OS voices
       const sentences = splitNarrationSentences(ch.narration);
       const ptsCount = (ch.points || []).length || 1;
-      const shortLang = langCode.startsWith("hi") ? "hi" : "en";
+      const shortLang = getOnlineTtsLang(langCode);
       let sentIdx = 0;
 
       function playNextServerTts() {
@@ -1170,18 +1192,25 @@
   let startVal = 0;
   let lastTapTime = 0;
   let lastTapSide = "";
+  let didDoubleTap = false;
+  let screenClickTimer = null;
 
   pEls.gestureLayer?.addEventListener("touchstart", (e) => {
     if (e.touches.length !== 1) return;
     const t = e.touches[0];
     const rect = pEls.gestureLayer.getBoundingClientRect();
     const relX = t.clientX - rect.left;
-    const side = relX < rect.width * 0.45 ? "left" : relX > rect.width * 0.55 ? "right" : "center";
+    const side = relX < rect.width * 0.38 ? "left" : relX > rect.width * 0.62 ? "right" : "center";
 
+    didDoubleTap = false;
     const now = Date.now();
-    if (now - lastTapTime < 280 && side === lastTapSide && side !== "center") {
+    if (now - lastTapTime < 300 && side === lastTapSide) {
       e.preventDefault();
-      seekBySeconds(side === "left" ? -10 : 10);
+      clearTimeout(screenClickTimer);
+      didDoubleTap = true;
+      if (side === "left") seekBySeconds(-10);
+      else if (side === "right") seekBySeconds(10);
+      else toggleFullscreen();
       lastTapTime = 0;
       return;
     }
@@ -1246,16 +1275,19 @@
     showControlsTemporarily();
   }
 
-  let screenClickTimer = null;
   pEls.gestureLayer?.addEventListener("touchend", (e) => {
     if (touchMode === "seek" && e.changedTouches.length) {
       const dx = e.changedTouches[0].clientX - touchStartX;
       const rect = pEls.gestureLayer.getBoundingClientRect();
       seekToTime(startVal + (dx / rect.width) * 60);
-    } else if (!touchMode) {
+    } else if (!touchMode && !didDoubleTap) {
       e.preventDefault();
-      togglePlayPauseFromScreen();
+      clearTimeout(screenClickTimer);
+      screenClickTimer = setTimeout(() => {
+        togglePlayPauseFromScreen();
+      }, 240);
     }
+    didDoubleTap = false;
     touchMode = null;
   });
 
@@ -1263,12 +1295,20 @@
     clearTimeout(screenClickTimer);
     screenClickTimer = setTimeout(() => {
       togglePlayPauseFromScreen();
-    }, 220);
+    }, 240);
   });
 
-  pEls.gestureLayer?.addEventListener("dblclick", () => {
+  pEls.gestureLayer?.addEventListener("dblclick", (e) => {
     clearTimeout(screenClickTimer);
-    toggleFullscreen();
+    const rect = pEls.gestureLayer.getBoundingClientRect();
+    const relX = e.clientX - rect.left;
+    if (relX < rect.width * 0.38) {
+      seekBySeconds(-10);
+    } else if (relX > rect.width * 0.62) {
+      seekBySeconds(10);
+    } else {
+      toggleFullscreen();
+    }
   });
   pEls.videoStage?.addEventListener("mousemove", showControlsTemporarily);
 
@@ -1343,7 +1383,7 @@
     const fullText = buildFullTopicSpeech(currentMaterial, langCode);
 
     if (!("speechSynthesis" in window) || !voiceObj) {
-      const shortLang = langCode.startsWith("hi") ? "hi" : "en";
+      const shortLang = getOnlineTtsLang(langCode);
       const chunks = splitNarrationSentences(fullText);
       let idx = 0;
       let stopped = false;
