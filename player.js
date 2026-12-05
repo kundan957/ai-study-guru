@@ -145,30 +145,39 @@
   }
 
   const ONLINE_INDIAN_VOICES = [
-    { value: "__online__:hi|1.00", label: "1. Prof. Aarav Sharma — Hindi (Standard Clear)" },
-    { value: "__online__:hi|0.94", label: "2. Prof. Priya Verma — Hindi (Calm Teacher)" },
-    { value: "__online__:hi|0.86", label: "3. Dr. Rajesh Mishra — Hindi (Slow & Deep)" },
-    { value: "__online__:hi|1.10", label: "4. Neha Gupta — Hindi (Fast Exam Coach)" },
-    { value: "__online__:hi|0.98", label: "5. Vikram Singh — Hindi (Technical Mentor)" },
-    { value: "__online__:hi|0.90", label: "6. Ananya Joshi — Hindi (Easy Step-by-Step)" },
-    { value: "__online__:hi|1.16", label: "7. Karan Patel — Hindi (Quick Revision)" },
-    { value: "__online__:hi|0.88", label: "8. Sunita Devi — Hindi (Concept Guide)" },
-    { value: "__online__:bn|1.00", label: "AI Study Guru — বাংলা (Bengali India)" },
-    { value: "__online__:mr|1.00", label: "AI Study Guru — मराठी (Marathi India)" },
-    { value: "__online__:ta|1.00", label: "AI Study Guru — தமிழ் (Tamil India)" },
-    { value: "__online__:te|1.00", label: "AI Study Guru — తెలుగు (Telugu India)" },
-    { value: "__online__:gu|1.00", label: "AI Study Guru — ગુજરાતી (Gujarati India)" },
-    { value: "__online__:kn|1.00", label: "AI Study Guru — ಕನ್ನಡ (Kannada India)" },
-    { value: "__online__:ml|1.00", label: "AI Study Guru — മലയാളം (Malayalam India)" },
-    { value: "__online__:pa|1.00", label: "AI Study Guru — ਪੰਜਾਬੀ (Punjabi India)" },
-    { value: "__online__:ur|1.00", label: "AI Study Guru — اردو (Urdu India)" },
+    { value: "__online__:hi|hi-IN-MadhurNeural|+0Hz|+0%", label: "1. Prof. Madhur (Male) — Hindi Standard Clear" },
+    { value: "__online__:hi|hi-IN-SwaraNeural|+0Hz|+0%", label: "2. Prof. Swara (Female) — Hindi Warm Teacher" },
+    { value: "__online__:hi|hi-IN-MadhurNeural|-12Hz|-8%", label: "3. Dr. Rajesh (Male) — Hindi Deep Senior Prof" },
+    { value: "__online__:hi|hi-IN-SwaraNeural|+8Hz|+6%", label: "4. Neha Ma'am (Female) — Hindi Crisp Exam Coach" },
+    { value: "__online__:hi|hi-IN-MadhurNeural|+8Hz|+4%", label: "5. Vikram Sir (Male) — Hindi Energetic Mentor" },
+    { value: "__online__:hi|hi-IN-SwaraNeural|-8Hz|-6%", label: "6. Ananya Ma'am (Female) — Hindi Calm Easy Pace" },
+    { value: "__online__:hi|hi-IN-MadhurNeural|+0Hz|+12%", label: "7. Karan Sir (Male) — Hindi Fast Revision" },
+    { value: "__online__:hi|hi-IN-SwaraNeural|-4Hz|-10%", label: "8. Sunita Ma'am (Female) — Hindi Concept Guide" },
+    { value: "__online__:bn|bn-IN-BashkarNeural|+0Hz|+0%", label: "বাংলা — Bashkar (Male, Bengali India)" },
+    { value: "__online__:bn|bn-IN-TanishaaNeural|+0Hz|+0%", label: "বাংলা — Tanishaa (Female, Bengali India)" },
+    { value: "__online__:mr|mr-IN-ManoharNeural|+0Hz|+0%", label: "मराठी — Manohar (Male, Marathi India)" },
+    { value: "__online__:mr|mr-IN-AarohiNeural|+0Hz|+0%", label: "मराठी — Aarohi (Female, Marathi India)" },
+    { value: "__online__:ta|ta-IN-ValluvarNeural|+0Hz|+0%", label: "தமிழ் — Valluvar (Male, Tamil India)" },
+    { value: "__online__:ta|ta-IN-PallaviNeural|+0Hz|+0%", label: "தமிழ் — Pallavi (Female, Tamil India)" },
+    { value: "__online__:te|te-IN-MohanNeural|+0Hz|+0%", label: "తెలుగు — Mohan (Male, Telugu India)" },
+    { value: "__online__:te|te-IN-ShrutiNeural|+0Hz|+0%", label: "తెలుగు — Shruti (Female, Telugu India)" },
+    { value: "__online__:gu|gu-IN-NiranjanNeural|+0Hz|+0%", label: "ગુજરાતી — Niranjan (Male, Gujarati India)" },
+    { value: "__online__:gu|gu-IN-DhwaniNeural|+0Hz|+0%", label: "ગુજરાતી — Dhwani (Female, Gujarati India)" },
+    { value: "__online__:kn|kn-IN-GaganNeural|+0Hz|+0%", label: "ಕನ್ನಡ — Gagan (Male, Kannada India)" },
+    { value: "__online__:ml|ml-IN-MidhunNeural|+0Hz|+0%", label: "മലയാളം — Midhun (Male, Malayalam India)" },
+    { value: "__online__:pa|pa-IN-GurpreetNeural|+0Hz|+0%", label: "ਪੰਜਾਬੀ — Gurpreet (Male, Punjabi India)" },
+    { value: "__online__:ur|ur-IN-SalmanNeural|+0Hz|+0%", label: "اردو — Salman (Male, Urdu India)" },
   ];
 
   const ONLINE_ENGLISH_VOICES = [
-    { value: "__online__:en-in", label: "AI Study Guru — English (India)" },
-    { value: "__online__:en-gb", label: "AI Study Guru — English (UK)" },
-    { value: "__online__:en-us", label: "AI Study Guru — English (US)" },
-    { value: "__online__:en-au", label: "AI Study Guru — English (Australia)" },
+    { value: "__online__:en-in|en-IN-PrabhatNeural|+0Hz|+0%", label: "Prabhat Sir (Male) — English India" },
+    { value: "__online__:en-in|en-IN-NeerjaNeural|+0Hz|+0%", label: "Neerja Ma'am (Female) — English India" },
+    { value: "__online__:en-in|en-IN-NeerjaExpressiveNeural|+0Hz|+0%", label: "Neerja Expressive (Female) — English India" },
+    { value: "__online__:en-gb|en-GB-RyanNeural|+0Hz|+0%", label: "Ryan (Male) — English UK" },
+    { value: "__online__:en-gb|en-GB-SoniaNeural|+0Hz|+0%", label: "Sonia (Female) — English UK" },
+    { value: "__online__:en-us|en-US-GuyNeural|+0Hz|+0%", label: "Guy (Male) — English US" },
+    { value: "__online__:en-us|en-US-JennyNeural|+0Hz|+0%", label: "Jenny (Female) — English US" },
+    { value: "__online__:en-au|en-AU-WilliamNeural|+0Hz|+0%", label: "William (Male) — English Australia" },
   ];
 
   function fillSelectWithVoices(selectEl, list, savedName, isHindiGroup) {
@@ -230,22 +239,38 @@
     return list.find((v) => v.name === chosenName) || list[0];
   }
 
-  function getOnlineTtsLang(langCode) {
+  function getOnlineTtsSpec(langCode) {
     const isEn = langCode.startsWith("en");
     const chosenName = isEn ? pEls.enVoiceSelect.value : pEls.hiVoiceSelect.value;
     if (chosenName && chosenName.startsWith("__online__:")) {
-      return chosenName.replace("__online__:", "").split("|")[0];
+      const parts = chosenName.replace("__online__:", "").split("|");
+      return {
+        lang: parts[0] || "hi",
+        voice: parts[1] || "",
+        pitch: parts[2] || "+0Hz",
+        rate: parts[3] || "+0%",
+      };
     }
-    return (langCode || "hi-IN").toLowerCase();
+    return { lang: (langCode || "hi-IN").toLowerCase(), voice: "", pitch: "+0Hz", rate: "+0%" };
   }
 
-  function getOnlineTtsRateMult(langCode) {
-    const isEn = langCode.startsWith("en");
-    const chosenName = isEn ? pEls.enVoiceSelect.value : pEls.hiVoiceSelect.value;
-    if (chosenName && chosenName.includes("|")) {
-      const parsed = Number(chosenName.split("|")[1]);
-      if (parsed > 0.5 && parsed < 2) return parsed;
-    }
+  function buildTtsUrl(langCode, textChunk) {
+    const spec = getOnlineTtsSpec(langCode);
+    const params = new URLSearchParams({
+      lang: spec.lang,
+      q: textChunk,
+    });
+    if (spec.voice) params.set("voice", spec.voice);
+    if (spec.pitch) params.set("pitch", spec.pitch);
+    if (spec.rate) params.set("rate", spec.rate);
+    return `/api/tts?${params.toString()}`;
+  }
+
+  function getOnlineTtsLang(langCode) {
+    return getOnlineTtsSpec(langCode).lang;
+  }
+
+  function getOnlineTtsRateMult() {
     return 1;
   }
 
@@ -259,7 +284,7 @@
       if (lec.ttsAudio) {
         try { lec.ttsAudio.pause(); } catch {}
       }
-      const audio = new Audio(`/api/tts?lang=${shortLang}&q=${encodeURIComponent(sample)}`);
+      const audio = new Audio(buildTtsUrl(langCode, sample));
       audio.volume = Number(prefs.volume ?? 1);
       lec.ttsAudio = audio;
       pEls.voiceStatusMsg.style.color = "#1e40af";
@@ -1006,7 +1031,7 @@
         pEls.videoStatusMsg.style.color = "#1e40af";
         pEls.videoStatusMsg.textContent = `Playing Chapter ${lec.chapterIdx + 1}/${lec.chapters.length} (Online ${shortLang.toUpperCase()} Voice)...`;
 
-        const audio = new Audio(`/api/tts?lang=${shortLang}&q=${encodeURIComponent(textChunk)}`);
+        const audio = new Audio(buildTtsUrl(langCode, textChunk));
         audio.volume = effectiveVol;
         audio.playbackRate = Math.min(2.5, Math.max(0.7, speed * getOnlineTtsRateMult(langCode)));
         lec.ttsAudio = audio;
@@ -1473,7 +1498,7 @@
           pEls.voiceStatusMsg.textContent = "Finished reading topic.";
           return;
         }
-        const audio = new Audio(`/api/tts?lang=${shortLang}&q=${encodeURIComponent(chunks[idx])}`);
+        const audio = new Audio(buildTtsUrl(langCode, chunks[idx]));
         audio.volume = Number(prefs.volume ?? 1);
         audio.playbackRate = Math.min(2, Math.max(0.7, Number(prefs.rate) || 1));
         lec.ttsAudio = audio;

@@ -1,3 +1,4 @@
+import asyncio
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 import hashlib
@@ -13,6 +14,11 @@ import time
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qs, quote, urlparse
 import urllib.request
+
+try:
+    import edge_tts
+except ImportError:
+    edge_tts = None
 
 ROOT_DIR = Path(__file__).resolve().parent
 DATA_DIR = ROOT_DIR / "data"
@@ -551,8 +557,18 @@ class StudyGuruHandler(SimpleHTTPRequestHandler):
                 return
 
         if path == "/api/tts":
-            q = (query.get("q", [""])[0] or "").strip()[:200]
+            q = (query.get("q", [""])[0] or "").strip()[:300]
             raw_lang = (query.get("lang", ["hi"])[0] or "hi").strip().lower()
+            voice = (query.get("voice", [""])[0] or "").strip()
+            pitch = (query.get("pitch", ["+0Hz"])[0] or "+0Hz").strip()
+            rate = (query.get("rate", ["+0%"])[0] or "+0%").strip()
+            if not re.match(r"^[+-]\d{1,2}Hz$", pitch):
+                pitch = "+0Hz"
+            if not re.match(r"^[+-]\d{1,2}%$", rate):
+                rate = "+0%"
+            if voice and not re.match(r"^[a-zA-Z0-9-]+$", voice):
+                voice = ""
+
             allowed_langs = {
                 "hi", "hi-in", "en", "en-in", "en-us", "en-gb", "en-au",
                 "bn", "ta", "te", "mr", "gu", "kn", "ml", "pa", "ur",
@@ -565,21 +581,63 @@ class StudyGuruHandler(SimpleHTTPRequestHandler):
             if not q:
                 self._send_json(400, {"error": "Missing text"})
                 return
+
+            default_neural = {
+                "hi": "hi-IN-MadhurNeural",
+                "hi-in": "hi-IN-MadhurNeural",
+                "en": "en-IN-PrabhatNeural",
+                "en-in": "en-IN-PrabhatNeural",
+                "en-gb": "en-GB-RyanNeural",
+                "en-us": "en-US-GuyNeural",
+                "en-au": "en-AU-WilliamNeural",
+                "bn": "bn-IN-BashkarNeural",
+                "mr": "mr-IN-ManoharNeural",
+                "ta": "ta-IN-ValluvarNeural",
+                "te": "te-IN-MohanNeural",
+                "gu": "gu-IN-NiranjanNeural",
+                "kn": "kn-IN-GaganNeural",
+                "ml": "ml-IN-MidhunNeural",
+                "pa": "pa-IN-GurpreetNeural",
+                "ur": "ur-IN-SalmanNeural",
+            }
+            chosen_voice = voice or default_neural.get(lang, "hi-IN-MadhurNeural")
+
             cache_dir = DATA_DIR / "tts_cache"
             cache_dir.mkdir(parents=True, exist_ok=True)
-            key = hashlib.sha256(f"{lang}:{q}".encode("utf-8")).hexdigest()[:24]
+            key = hashlib.sha256(f"{chosen_voice}|{pitch}|{rate}|{lang}|{q}".encode("utf-8")).hexdigest()[:24]
             mp3_file = cache_dir / f"{key}.mp3"
+
             if not mp3_file.exists():
-                tts_url = f"https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl={lang}&q={quote(q)}"
-                req = urllib.request.Request(tts_url, headers={"User-Agent": "Mozilla/5.0"})
-                try:
-                    with urllib.request.urlopen(req, timeout=10) as resp:
-                        mp3_bytes = resp.read()
-                    if mp3_bytes:
-                        mp3_file.write_bytes(mp3_bytes)
-                except Exception as exc:
-                    self._send_json(502, {"error": f"TTS fetch failed: {exc}"})
+                mp3_bytes = b""
+                if edge_tts is not None:
+                    try:
+                        async def _synth():
+                            comm = edge_tts.Communicate(q, chosen_voice, pitch=pitch, rate=rate)
+                            buf = bytearray()
+                            async for chunk in comm.stream():
+                                if chunk.get("type") == "audio":
+                                    buf.extend(chunk["data"])
+                            return bytes(buf)
+                        mp3_bytes = asyncio.run(_synth())
+                    except Exception:
+                        mp3_bytes = b""
+
+                if not mp3_bytes:
+                    tts_url = f"https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl={lang}&q={quote(q)}"
+                    req = urllib.request.Request(tts_url, headers={"User-Agent": "Mozilla/5.0"})
+                    try:
+                        with urllib.request.urlopen(req, timeout=10) as resp:
+                            mp3_bytes = resp.read()
+                    except Exception as exc:
+                        self._send_json(502, {"error": f"TTS fetch failed: {exc}"})
+                        return
+
+                if mp3_bytes:
+                    mp3_file.write_bytes(mp3_bytes)
+                else:
+                    self._send_json(502, {"error": "Empty TTS audio"})
                     return
+
             audio_bytes = mp3_file.read_bytes()
             self.send_response(200)
             self.send_header("Content-Type", "audio/mpeg")
