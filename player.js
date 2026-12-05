@@ -145,16 +145,23 @@
   }
 
   const ONLINE_INDIAN_VOICES = [
-    { value: "__online__:hi", label: "AI Study Guru — हिन्दी (Hindi India)" },
-    { value: "__online__:bn", label: "AI Study Guru — বাংলা (Bengali India)" },
-    { value: "__online__:mr", label: "AI Study Guru — मराठी (Marathi India)" },
-    { value: "__online__:ta", label: "AI Study Guru — தமிழ் (Tamil India)" },
-    { value: "__online__:te", label: "AI Study Guru — తెలుగు (Telugu India)" },
-    { value: "__online__:gu", label: "AI Study Guru — ગુજરાતી (Gujarati India)" },
-    { value: "__online__:kn", label: "AI Study Guru — ಕನ್ನಡ (Kannada India)" },
-    { value: "__online__:ml", label: "AI Study Guru — മലയാളം (Malayalam India)" },
-    { value: "__online__:pa", label: "AI Study Guru — ਪੰਜਾਬੀ (Punjabi India)" },
-    { value: "__online__:ur", label: "AI Study Guru — اردو (Urdu India)" },
+    { value: "__online__:hi|1.00", label: "1. Prof. Aarav Sharma — Hindi (Standard Clear)" },
+    { value: "__online__:hi|0.94", label: "2. Prof. Priya Verma — Hindi (Calm Teacher)" },
+    { value: "__online__:hi|0.86", label: "3. Dr. Rajesh Mishra — Hindi (Slow & Deep)" },
+    { value: "__online__:hi|1.10", label: "4. Neha Gupta — Hindi (Fast Exam Coach)" },
+    { value: "__online__:hi|0.98", label: "5. Vikram Singh — Hindi (Technical Mentor)" },
+    { value: "__online__:hi|0.90", label: "6. Ananya Joshi — Hindi (Easy Step-by-Step)" },
+    { value: "__online__:hi|1.16", label: "7. Karan Patel — Hindi (Quick Revision)" },
+    { value: "__online__:hi|0.88", label: "8. Sunita Devi — Hindi (Concept Guide)" },
+    { value: "__online__:bn|1.00", label: "AI Study Guru — বাংলা (Bengali India)" },
+    { value: "__online__:mr|1.00", label: "AI Study Guru — मराठी (Marathi India)" },
+    { value: "__online__:ta|1.00", label: "AI Study Guru — தமிழ் (Tamil India)" },
+    { value: "__online__:te|1.00", label: "AI Study Guru — తెలుగు (Telugu India)" },
+    { value: "__online__:gu|1.00", label: "AI Study Guru — ગુજરાતી (Gujarati India)" },
+    { value: "__online__:kn|1.00", label: "AI Study Guru — ಕನ್ನಡ (Kannada India)" },
+    { value: "__online__:ml|1.00", label: "AI Study Guru — മലയാളം (Malayalam India)" },
+    { value: "__online__:pa|1.00", label: "AI Study Guru — ਪੰਜਾਬੀ (Punjabi India)" },
+    { value: "__online__:ur|1.00", label: "AI Study Guru — اردو (Urdu India)" },
   ];
 
   const ONLINE_ENGLISH_VOICES = [
@@ -227,9 +234,19 @@
     const isEn = langCode.startsWith("en");
     const chosenName = isEn ? pEls.enVoiceSelect.value : pEls.hiVoiceSelect.value;
     if (chosenName && chosenName.startsWith("__online__:")) {
-      return chosenName.replace("__online__:", "");
+      return chosenName.replace("__online__:", "").split("|")[0];
     }
     return (langCode || "hi-IN").toLowerCase();
+  }
+
+  function getOnlineTtsRateMult(langCode) {
+    const isEn = langCode.startsWith("en");
+    const chosenName = isEn ? pEls.enVoiceSelect.value : pEls.hiVoiceSelect.value;
+    if (chosenName && chosenName.includes("|")) {
+      const parsed = Number(chosenName.split("|")[1]);
+      if (parsed > 0.5 && parsed < 2) return parsed;
+    }
+    return 1;
   }
 
   function previewVoice(langCode) {
@@ -991,7 +1008,7 @@
 
         const audio = new Audio(`/api/tts?lang=${shortLang}&q=${encodeURIComponent(textChunk)}`);
         audio.volume = effectiveVol;
-        audio.playbackRate = Math.min(2, Math.max(0.7, speed));
+        audio.playbackRate = Math.min(2.5, Math.max(0.7, speed * getOnlineTtsRateMult(langCode)));
         lec.ttsAudio = audio;
         audio.onended = () => {
           sentIdx += 1;
@@ -1194,6 +1211,32 @@
   let lastTapSide = "";
   let didDoubleTap = false;
   let screenClickTimer = null;
+  let longPressTimer = null;
+  let isLongPress2x = false;
+  let prevSpeedBefore2x = "1";
+
+  function beginHold2x() {
+    clearTimeout(longPressTimer);
+    isLongPress2x = false;
+    longPressTimer = setTimeout(() => {
+      if (touchMode || !lec.isPlaying) return;
+      isLongPress2x = true;
+      prevSpeedBefore2x = pEls.videoSpeedSelect?.value || "1";
+      if (pEls.videoSpeedSelect) pEls.videoSpeedSelect.value = "2";
+      if (lec.ttsAudio) lec.ttsAudio.playbackRate = 2;
+      showHud("⚡ 2x Speed (Hold)");
+    }, 420);
+  }
+
+  function endHold2x() {
+    clearTimeout(longPressTimer);
+    if (!isLongPress2x) return false;
+    isLongPress2x = false;
+    if (pEls.videoSpeedSelect) pEls.videoSpeedSelect.value = prevSpeedBefore2x;
+    if (lec.ttsAudio) lec.ttsAudio.playbackRate = Math.min(2.5, Math.max(0.7, Number(prevSpeedBefore2x) || 1));
+    showHud(`${prevSpeedBefore2x}x Speed`);
+    return true;
+  }
 
   pEls.gestureLayer?.addEventListener("touchstart", (e) => {
     if (e.touches.length !== 1) return;
@@ -1207,6 +1250,7 @@
     if (now - lastTapTime < 300 && side === lastTapSide) {
       e.preventDefault();
       clearTimeout(screenClickTimer);
+      clearTimeout(longPressTimer);
       didDoubleTap = true;
       if (side === "left") seekBySeconds(-10);
       else if (side === "right") seekBySeconds(10);
@@ -1220,6 +1264,7 @@
     touchStartX = t.clientX;
     touchStartY = t.clientY;
     touchMode = null;
+    beginHold2x();
   }, { passive: false });
 
   pEls.gestureLayer?.addEventListener("touchmove", (e) => {
@@ -1230,6 +1275,7 @@
     const rect = pEls.gestureLayer.getBoundingClientRect();
 
     if (!touchMode && (Math.abs(dx) > 16 || Math.abs(dy) > 16)) {
+      clearTimeout(longPressTimer);
       if (Math.abs(dx) > Math.abs(dy)) {
         touchMode = "seek";
         startVal = lec.currentTimeSec;
@@ -1276,6 +1322,10 @@
   }
 
   pEls.gestureLayer?.addEventListener("touchend", (e) => {
+    if (endHold2x()) {
+      touchMode = null;
+      return;
+    }
     if (touchMode === "seek" && e.changedTouches.length) {
       const dx = e.changedTouches[0].clientX - touchStartX;
       const rect = pEls.gestureLayer.getBoundingClientRect();
@@ -1291,7 +1341,32 @@
     touchMode = null;
   });
 
+  pEls.gestureLayer?.addEventListener("touchcancel", () => {
+    endHold2x();
+    touchMode = null;
+  });
+
+  pEls.gestureLayer?.addEventListener("mousedown", (e) => {
+    if (e.button === 0) beginHold2x();
+  });
+
+  pEls.gestureLayer?.addEventListener("mouseup", () => {
+    if (endHold2x()) {
+      clearTimeout(screenClickTimer);
+      isLongPress2x = false;
+      didDoubleTap = true;
+    }
+  });
+
+  pEls.gestureLayer?.addEventListener("mouseleave", () => {
+    endHold2x();
+  });
+
   pEls.gestureLayer?.addEventListener("click", () => {
+    if (didDoubleTap) {
+      didDoubleTap = false;
+      return;
+    }
     clearTimeout(screenClickTimer);
     screenClickTimer = setTimeout(() => {
       togglePlayPauseFromScreen();
