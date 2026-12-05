@@ -1,0 +1,75 @@
+{
+  "unitId": "unit-3",
+  "unitNumber": 3,
+  "topicId": "dccn-u3-t5",
+  "topicCode": "3.5",
+  "topicTitle": "Router Forwarding Table & Routing Protocols: Unicast Routing vs Multicast Routing",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:55:00+00:00",
+  "updatedAt": "2026-12-05T07:55:00+00:00",
+  "content": {
+    "definitionEn": "Routing determines the path packets take across networks using router forwarding tables. Unicast Routing is point-to-point (one sender to one receiver across networks), whereas Multicast Routing delivers packets from a single source to multiple joined destinations simultaneously via multicast routers.",
+    "definitionHi": "राउटिंग यह तय करती है कि पैकेट अलग-अलग नेटवर्कों के बीच किस रास्ते से जाएंगे। यूनिकास्ट राउटिंग एक-से-एक (पॉइंट-टू-पॉइंट) होती है, जबकि मल्टीकास्ट राउटिंग एक ही सेंडर से एक साथ कई जुड़े हुए रिसीवरों तक पैकेट पहुँचाती है।",
+    "explanationEn": "1. Unicast Routing Protocol:\n• Point-to-point (One-to-One) communication.\n• A packet travels from one source host in Network 1 (e.g., 90.0.0.0) through routers (M1 -> M2) to one destination host in Network 2 (e.g., 92.0.0.0).\n\n2. Multicast Routing Protocol:\n• Single source, multiple destinations (One-to-Many).\n• A multicast sender sends a packet to Router R1, which duplicates/forwards the multicast packet along a distribution tree (R1 -> R2, R3) only to hosts that have joined the multicast group.",
+    "explanationHi": "1. यूनिकास्ट राउटिंग (Unicast Routing):\n• यह पॉइंट-टू-पॉइंट (एक सेंडर से एक रिसीवर) होती है।\n• पैकेट नेटवर्क 1 से राउटरों के माध्यम से नेटवर्क 2 के एक विशेष होस्ट तक जाता है।\n\n2. मल्टीकास्ट राउटिंग (Multicast Routing):\n• एक सेंडर और कई रिसीवर (One-to-Many)।\n• सेंडर पैकेट भेजता है और राउटर (R1, R2, R3) केवल उन्हीं होस्ट्स को पैकेट फॉरवर्ड करते हैं जिन्होंने मल्टीकास्ट ग्रुप जॉइन किया है।",
+    "keyConcepts": [
+      {
+        "en": "Unicast Routing: Point-to-Point (1-to-1)",
+        "hi": "यूनिकास्ट राउटिंग: एक-से-एक (1-to-1)"
+      },
+      {
+        "en": "Multicast Routing: Single Source to Joined Group (1-to-Many)",
+        "hi": "मल्टीकास्ट राउटिंग: एक सेंडर से कई रिसीवर"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Web Browsing vs Live IPTV",
+        "en": "Loading a webpage is Unicast (1-to-1), while streaming a live IPTV channel to subscribers in a group is Multicast.",
+        "hi": "वेबपेज खोलना यूनिकास्ट है, जबकि एक साथ कई सब्सक्राइबर को लाइव IPTV स्ट्रीम भेजना मल्टीकास्ट है।"
+      }
+    ],
+    "mermaidDiagram": "flowchart LR\n  subgraph Unicast\n    U1[Network 1: 90.0.0.0] --> M1[Router M1] --> M2[Router M2] --> U2[Network 2: 92.0.0.0]\n  end\n  subgraph Multicast\n    MS[Multicast Sender] --> R1[Router R1]\n    R1 --> R2[Router R2] --> H1[Joined Host 1]\n    R1 --> R3[Router R3] --> H2[Joined Host 2]\n  end",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is Unicast routing?",
+        "answerEn": "Point-to-point (one-to-one) routing from a single source to a single destination.",
+        "answerHi": "एक सेंडर से एक रिसीवर तक पॉइंट-टू-पॉइंट राउटिंग।"
+      },
+      {
+        "question": "How does Multicast routing differ from Unicast?",
+        "answerEn": "Multicast delivers data from a single source to multiple receivers that have joined the multicast group, forwarded by multicast routers.",
+        "answerHi": "मल्टीकास्ट में एक सेंडर से मल्टीकास्ट ग्रुप से जुड़े कई रिसीवरों को डेटा भेजा जाता है।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Compare Unicast Routing and Multicast Routing with neat conceptual diagrams.",
+        "answerEn": "Unicast routing is point-to-point (1-to-1) where routers forward packets from one host in Network 1 (e.g., 90.0.0.0) to one host in Network 2 (92.0.0.0). Multicast routing is one-to-many: a single multicast sender transmits to Router R1, which forwards copies via downstream routers (R2, R3) only to hosts that have joined the multicast group.",
+        "answerHi": "यूनिकास्ट राउटिंग पॉइंट-टू-पॉइंट (1-से-1) होती है। मल्टीकास्ट राउटिंग में एक सेंडर से डेटा राउटर R1, R2, R3 के ज़रिए केवल उन होस्ट्स तक पहुँचता है जिन्होंने मल्टीकास्ट ग्रुप जॉइन किया है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which routing type has a single source and multiple joined destinations?",
+        "options": [
+          "Unicast",
+          "Multicast",
+          "Simplex",
+          "Point-to-Point"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Multicast routing sends from one source to multiple joined receivers.",
+        "explanationHi": "मल्टीकास्ट राउटिंग में एक सेंडर और कई जुड़े हुए रिसीवर होते हैं।"
+      }
+    ]
+  }
+}

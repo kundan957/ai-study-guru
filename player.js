@@ -149,8 +149,8 @@
     selectEl.innerHTML = "";
     if (list.length === 0) {
       const opt = document.createElement("option");
-      opt.value = "";
-      opt.textContent = `No ${label} voice installed`;
+      opt.value = "__server_tts__";
+      opt.textContent = `AI Study Guru Online ${label} (Built-in)`;
       selectEl.appendChild(opt);
       return;
     }
@@ -187,7 +187,7 @@
 
     pEls.hiVoiceInfo.textContent =
       hiVoices.length === 0
-        ? "0 Hindi voices found. Install Hindi (India) in Windows Settings > Time & Language > Speech or use Edge."
+        ? "✓ Using AI Study Guru Built-in Online Hindi Voice (works on all devices)."
         : hiVoices.length < 4
           ? `${hiVoices.length} Hindi voice(s) available on this device.`
           : `${hiVoices.length} Hindi voices available.`;
@@ -211,17 +211,27 @@
   }
 
   function previewVoice(langCode) {
-    if (!("speechSynthesis" in window)) return;
     const voiceObj = getSelectedVoiceObject(langCode);
-    if (langCode.startsWith("hi") && !voiceObj) {
-      pEls.voiceStatusMsg.style.color = "#9a3412";
-      pEls.voiceStatusMsg.textContent = "Cannot preview Hindi: no Hindi (hi-IN) voice is installed.";
+    const sample = langCode.startsWith("hi")
+      ? "नमस्ते! मैं एआई स्टडी गुरु हूँ। आज हम यह विषय सरल भाषा में सीखेंगे।"
+      : "Hello! Welcome to AI Study Guru. Let us learn this topic step by step.";
+    if (!("speechSynthesis" in window) || !voiceObj) {
+      const shortLang = langCode.startsWith("hi") ? "hi" : "en";
+      if (lec.ttsAudio) {
+        try { lec.ttsAudio.pause(); } catch {}
+      }
+      const audio = new Audio(`/api/tts?lang=${shortLang}&q=${encodeURIComponent(sample)}`);
+      audio.volume = Number(prefs.volume ?? 1);
+      lec.ttsAudio = audio;
+      pEls.voiceStatusMsg.style.color = "#1e40af";
+      pEls.voiceStatusMsg.textContent = `Previewing: AI Study Guru Online ${shortLang.toUpperCase()} Voice`;
+      audio.play().catch(() => {
+        pEls.voiceStatusMsg.style.color = "#9a3412";
+        pEls.voiceStatusMsg.textContent = "Click anywhere on the page first, then click Preview.";
+      });
       return;
     }
     window.speechSynthesis.cancel();
-    const sample = langCode.startsWith("hi")
-      ? "नमस्ते! मैं एआई स्टडी गुरु हूँ। आज हम सॉफ्टवेयर इंजीनियरिंग सीखेंगे।"
-      : "Hello! Welcome to AI Study Guru. Let us learn Software Engineering step by step.";
     const u = new SpeechSynthesisUtterance(sample);
     u.lang = langCode;
     if (voiceObj) u.voice = voiceObj;
@@ -297,6 +307,9 @@
     panY: 0,
     diagramData: null,
     diagramImage: null,
+    pdfPageImage: null,
+    penPhase: 0,
+    ttsAudio: null,
     clockId: null,
     fallbackTimerId: null,
     hudTimerId: null,
@@ -561,6 +574,47 @@
     }
   }
 
+  function drawTeacherPenMark(ctx, lineX, lineY, lineW, S, phase) {
+    const sweep = Math.max(0.18, Math.min(1, phase || 0.75));
+    const endX = lineX + lineW * sweep;
+    ctx.save();
+    // Red teacher underline mark
+    ctx.strokeStyle = "#ef4444";
+    ctx.lineWidth = 5 * S;
+    ctx.lineCap = "round";
+    ctx.beginPath();
+    ctx.moveTo(lineX, lineY);
+    ctx.quadraticCurveTo(lineX + (endX - lineX) * 0.5, lineY + 6 * S, endX, lineY);
+    ctx.stroke();
+
+    // Glowing red pen tip + pen body
+    ctx.fillStyle = "rgba(239, 68, 68, 0.28)";
+    ctx.beginPath();
+    ctx.arc(endX, lineY - 4 * S, 16 * S, 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.fillStyle = "#ef4444";
+    ctx.beginPath();
+    ctx.arc(endX, lineY - 4 * S, 6 * S, 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.translate(endX + 4 * S, lineY - 8 * S);
+    ctx.rotate(-Math.PI / 5);
+    ctx.fillStyle = "#facc15";
+    ctx.strokeStyle = "#1e293b";
+    ctx.lineWidth = 2 * S;
+    ctx.fillRect(0, -10 * S, 44 * S, 14 * S);
+    ctx.strokeRect(0, -10 * S, 44 * S, 14 * S);
+    ctx.fillStyle = "#ef4444";
+    ctx.beginPath();
+    ctx.moveTo(0, -10 * S);
+    ctx.lineTo(-12 * S, -3 * S);
+    ctx.lineTo(0, 4 * S);
+    ctx.closePath();
+    ctx.fill();
+    ctx.restore();
+  }
+
   function drawCurrentChapter() {
     const canvas = pEls.lectureCanvas;
     if (!canvas || !lec.chapters.length) return;
@@ -638,6 +692,39 @@
       }
       ctx.restore();
     } else {
+      const hasPdf = !!lec.pdfPageImage;
+      let textX = 80 * S;
+      let textW = W - 160 * S;
+
+      if (hasPdf) {
+        // Draw Handwritten PDF Page on Left + Red Pen Focus Band
+        const pBoxX = 50 * S;
+        const pBoxY = 215 * S;
+        const pBoxW = 730 * S;
+        const pBoxH = 695 * S;
+        ctx.fillStyle = "#ffffff";
+        ctx.fillRect(pBoxX, pBoxY, pBoxW, pBoxH);
+        const pImg = lec.pdfPageImage;
+        const pScale = Math.min((pBoxW - 16 * S) / pImg.width, (pBoxH - 16 * S) / pImg.height);
+        const pDrawW = pImg.width * pScale;
+        const pDrawH = pImg.height * pScale;
+        const px = pBoxX + (pBoxW - pDrawW) / 2;
+        const py = pBoxY + (pBoxH - pDrawH) / 2;
+        ctx.drawImage(pImg, px, py, pDrawW, pDrawH);
+
+        // Pen highlight band moving down the PDF page with active point
+        const ptsLen = Math.max(1, (ch.points || []).length);
+        const bandH = pDrawH / ptsLen;
+        const bandY = py + (lec.pointIdx % ptsLen) * bandH;
+        ctx.strokeStyle = "#ef4444";
+        ctx.lineWidth = 4 * S;
+        ctx.strokeRect(px + 6 * S, bandY + 4 * S, pDrawW - 12 * S, Math.max(36 * S, bandH - 8 * S));
+        drawTeacherPenMark(ctx, px + 18 * S, bandY + Math.min(bandH - 10 * S, 44 * S), pDrawW - 40 * S, S, lec.penPhase || 0.7);
+
+        textX = 820 * S;
+        textW = W - textX - 50 * S;
+      }
+
       let curY = 270 * S;
       const effectiveZoom = lec.zoom;
       ctx.save();
@@ -646,12 +733,16 @@
         const active = idx === lec.pointIdx;
         if (active) {
           ctx.fillStyle = "rgba(37, 99, 235, 0.35)";
-          ctx.fillRect(54 * S, curY - 42 * S, W - 108 * S, 120 * S);
+          ctx.fillRect(textX - 24 * S, curY - 42 * S, textW + 40 * S, 125 * S);
         }
         ctx.fillStyle = active ? "#fde047" : "#e2e8f0";
-        const fSize = Math.round((active ? 36 : 32) * S * Math.min(1.3, effectiveZoom));
+        const fSize = Math.round((active ? (hasPdf ? 32 : 36) : (hasPdf ? 28 : 32)) * S * Math.min(1.3, effectiveZoom));
         ctx.font = `${active ? "bold " : ""}${fSize}px Segoe UI, sans-serif`;
-        curY = wrapText(ctx, `• ${pt}`, 80 * S, curY, W - 160 * S, 44 * S, 3) + 28 * S;
+        const nextY = wrapText(ctx, `• ${pt}`, textX, curY, textW, 42 * S, 3);
+        if (active) {
+          drawTeacherPenMark(ctx, textX, nextY - 4 * S, Math.min(textW * 0.85, 640 * S), S, lec.penPhase || 0.75);
+        }
+        curY = nextY + 28 * S;
       });
       ctx.restore();
     }
@@ -737,6 +828,13 @@
     clearTimeout(lec.hideTimerId);
     lec.isPlaying = false;
     if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+    if (lec.ttsAudio) {
+      try {
+        lec.ttsAudio.pause();
+        lec.ttsAudio.src = "";
+      } catch {}
+      lec.ttsAudio = null;
+    }
     syncPlayPauseButtons();
     pEls.videoStage?.classList.remove("controls-hidden");
   }
@@ -836,25 +934,57 @@
     lec.clockId = setInterval(() => {
       if (!lec.isPlaying) return;
       lec.currentTimeSec = Math.min(ch.startSec + ch.durationSec, lec.currentTimeSec + 0.25 * speed);
-      updateTimelineUi();
+      lec.penPhase = (lec.penPhase + 0.14) % 1;
+      drawCurrentChapter();
     }, 250);
 
     const langCode = pEls.videoLangSelect.value;
     const voiceObj = getSelectedVoiceObject(langCode);
     const effectiveVol = lec.isMuted ? 0 : Number(prefs.volume ?? 1);
 
-    if (!("speechSynthesis" in window) || (langCode.startsWith("hi") && !voiceObj)) {
-      if (langCode.startsWith("hi") && !voiceObj) {
-        pEls.videoStatusMsg.style.color = "#9a3412";
-        pEls.videoStatusMsg.textContent = "No Hindi (hi-IN) voice installed; advancing chapters with subtitles.";
-      }
-      clearTimeout(lec.fallbackTimerId);
-      lec.fallbackTimerId = setTimeout(() => {
+    if (!("speechSynthesis" in window) || !voiceObj) {
+      // Server-side Free Indian TTS fallback so Student Portal always has audio even without local OS voices
+      const sentences = splitNarrationSentences(ch.narration);
+      const ptsCount = (ch.points || []).length || 1;
+      const shortLang = langCode.startsWith("hi") ? "hi" : "en";
+      let sentIdx = 0;
+
+      function playNextServerTts() {
         if (!lec.isPlaying) return;
-        lec.chapterIdx += 1;
-        lec.pointIdx = 0;
-        playCurrentChapter();
-      }, Math.max(1500, (ch.durationSec * 1000) / speed));
+        if (sentIdx >= sentences.length) {
+          clearTimeout(lec.fallbackTimerId);
+          lec.fallbackTimerId = setTimeout(() => {
+            if (!lec.isPlaying) return;
+            lec.chapterIdx += 1;
+            lec.pointIdx = 0;
+            playCurrentChapter();
+          }, Math.max(300, Math.round(700 / speed)));
+          return;
+        }
+        lec.pointIdx = Math.min(ptsCount - 1, Math.floor((sentIdx / Math.max(1, sentences.length)) * ptsCount));
+        drawCurrentChapter();
+        const textChunk = sentences[sentIdx];
+        pEls.videoStatusMsg.style.color = "#1e40af";
+        pEls.videoStatusMsg.textContent = `Playing Chapter ${lec.chapterIdx + 1}/${lec.chapters.length} (Online ${shortLang.toUpperCase()} Voice)...`;
+
+        const audio = new Audio(`/api/tts?lang=${shortLang}&q=${encodeURIComponent(textChunk)}`);
+        audio.volume = effectiveVol;
+        audio.playbackRate = Math.min(2, Math.max(0.7, speed));
+        lec.ttsAudio = audio;
+        audio.onended = () => {
+          sentIdx += 1;
+          playNextServerTts();
+        };
+        audio.onerror = () => {
+          sentIdx += 1;
+          clearTimeout(lec.fallbackTimerId);
+          lec.fallbackTimerId = setTimeout(playNextServerTts, Math.max(1200, (textChunk.length * 55) / speed));
+        };
+        audio.play().catch(() => {
+          audio.onerror();
+        });
+      }
+      playNextServerTts();
       return;
     }
 
@@ -1105,19 +1235,41 @@
     }
   }, { passive: false });
 
+  function togglePlayPauseFromScreen() {
+    if (lec.isPlaying) {
+      pEls.videoPauseBtn?.click();
+      showHud("⏸️ Paused");
+    } else {
+      pEls.videoPlayBtn?.click();
+      showHud("▶️ Playing");
+    }
+    showControlsTemporarily();
+  }
+
+  let screenClickTimer = null;
   pEls.gestureLayer?.addEventListener("touchend", (e) => {
     if (touchMode === "seek" && e.changedTouches.length) {
       const dx = e.changedTouches[0].clientX - touchStartX;
       const rect = pEls.gestureLayer.getBoundingClientRect();
       seekToTime(startVal + (dx / rect.width) * 60);
     } else if (!touchMode) {
-      if (pEls.videoStage.classList.contains("controls-hidden")) showControlsTemporarily();
-      else if (lec.isPlaying) pEls.videoStage.classList.add("controls-hidden");
+      e.preventDefault();
+      togglePlayPauseFromScreen();
     }
     touchMode = null;
   });
 
-  pEls.gestureLayer?.addEventListener("dblclick", () => toggleFullscreen());
+  pEls.gestureLayer?.addEventListener("click", () => {
+    clearTimeout(screenClickTimer);
+    screenClickTimer = setTimeout(() => {
+      togglePlayPauseFromScreen();
+    }, 220);
+  });
+
+  pEls.gestureLayer?.addEventListener("dblclick", () => {
+    clearTimeout(screenClickTimer);
+    toggleFullscreen();
+  });
   pEls.videoStage?.addEventListener("mousemove", showControlsTemporarily);
 
   // ---- 4. Controls & Preferences Wiring ----
@@ -1185,16 +1337,57 @@
   });
 
   pEls.speakBtn?.addEventListener("click", () => {
-    if (!("speechSynthesis" in window) || !currentMaterial) return;
+    if (!currentMaterial) return;
     const langCode = pEls.voiceLangSelect.value;
     const voiceObj = getSelectedVoiceObject(langCode);
-    if (langCode.startsWith("hi") && !voiceObj) {
-      pEls.voiceStatusMsg.style.color = "#9a3412";
-      pEls.voiceStatusMsg.textContent = "No Hindi (hi-IN) voice installed on this device/browser.";
+    const fullText = buildFullTopicSpeech(currentMaterial, langCode);
+
+    if (!("speechSynthesis" in window) || !voiceObj) {
+      const shortLang = langCode.startsWith("hi") ? "hi" : "en";
+      const chunks = splitNarrationSentences(fullText);
+      let idx = 0;
+      let stopped = false;
+      setVoiceButtons(true, false);
+      pEls.voiceStatusMsg.style.color = "#1e40af";
+      pEls.voiceStatusMsg.textContent = `Reading complete topic (AI Study Guru Online ${shortLang.toUpperCase()} Voice)...`;
+
+      function nextChunk() {
+        if (stopped || idx >= chunks.length) {
+          setVoiceButtons(false, false);
+          pEls.voiceStatusMsg.style.color = "#065f46";
+          pEls.voiceStatusMsg.textContent = "Finished reading topic.";
+          return;
+        }
+        const audio = new Audio(`/api/tts?lang=${shortLang}&q=${encodeURIComponent(chunks[idx])}`);
+        audio.volume = Number(prefs.volume ?? 1);
+        audio.playbackRate = Math.min(2, Math.max(0.7, Number(prefs.rate) || 1));
+        lec.ttsAudio = audio;
+        audio.onended = () => {
+          idx += 1;
+          nextChunk();
+        };
+        audio.onerror = () => {
+          idx += 1;
+          nextChunk();
+        };
+        audio.play().catch(() => {
+          stopped = true;
+          setVoiceButtons(false, false);
+        });
+      }
+      pEls.stopSpeakBtn.onclick = () => {
+        stopped = true;
+        if (lec.ttsAudio) {
+          try { lec.ttsAudio.pause(); lec.ttsAudio.src = ""; } catch {}
+        }
+        setVoiceButtons(false, false);
+      };
+      nextChunk();
       return;
     }
+
     window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(buildFullTopicSpeech(currentMaterial, langCode));
+    const u = new SpeechSynthesisUtterance(fullText);
     u.lang = langCode;
     if (voiceObj) u.voice = voiceObj;
     u.rate = Math.min(3, Math.max(0.5, Number(prefs.rate) || 1));
@@ -1442,6 +1635,14 @@
       pEls.videoLectureTitle.textContent = `Lecture: ${material.topicCode ? material.topicCode + " " : ""}${material.topicTitle}`;
       applyCanvasResolution(pEls.videoQualitySelect.value || "1080p");
       lec.diagramData = window.AIStudyGuruDiagrams?.getDiagramForTopic(material) || null;
+      lec.pdfPageImage = null;
+      lec.penPhase = 0.65;
+      window.AIStudyGuruDccnPdf?.getFirstPageImageForTopic(material.topicId).then((img) => {
+        if (img && currentMaterial?.topicId === material.topicId) {
+          lec.pdfPageImage = img;
+          drawCurrentChapter();
+        }
+      });
       lec.chapters = buildChapters(material, pEls.videoLangSelect.value);
       lec.chapterIdx = 0;
       lec.pointIdx = 0;
@@ -1460,6 +1661,10 @@
       drawCurrentChapter();
       populateVoiceLists();
       updateCompletedButton();
+    },
+    setPdfPageImage(img) {
+      lec.pdfPageImage = img || null;
+      drawCurrentChapter();
     },
     isTopicCompleted(unitId, topicId) {
       const map = loadJson(COMPLETED_KEY, {});

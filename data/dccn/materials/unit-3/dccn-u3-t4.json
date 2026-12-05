@@ -1,0 +1,87 @@
+{
+  "unitId": "unit-3",
+  "unitNumber": 3,
+  "topicId": "dccn-u3-t4",
+  "topicCode": "3.4",
+  "topicTitle": "Address Mapping: Logical to Physical Address (ARP) & Physical to Logical Address (RARP)",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:55:00+00:00",
+  "updatedAt": "2026-12-05T07:55:00+00:00",
+  "content": {
+    "definitionEn": "Address Mapping translates between Logical (IP) addresses used by the Network Layer and Physical (MAC) addresses used in a local network. ARP (Address Resolution Protocol) maps a known IP address to a MAC address via broadcast request/unicast reply. RARP (Reverse ARP) maps a MAC address back to an IP address for diskless systems.",
+    "definitionHi": "एड्रेस मैपिंग लॉजिकल (IP) एड्रेस और फिजिकल (MAC) एड्रेस के बीच अनुवाद करती है। ARP ज्ञात IP एड्रेस से MAC एड्रेस पता करता है, जबकि RARP (रिवर्स ARP) डिस्क-रहित सिस्टम के लिए MAC एड्रेस से IP एड्रेस प्राप्त करता है।",
+    "explanationEn": "1. Logical to Physical Address Mapping (ARP):\n• Logical address = IP Address used by Network Layer (e.g., `192.168.1.5`).\n• Physical address = MAC Address in local network (e.g., `00:1A:92:7E:AC:10`).\n• Working of ARP:\n  - Host A (knows target IP) broadcasts an ARP Request to the local network.\n  - Host B (matching that IP) sends back its MAC address in an ARP Reply.\n\n2. Physical to Logical Address Mapping (RARP - Reverse Address Resolution Protocol):\n• Used by diskless systems to obtain their IP address from a RARP server.\n• Working of RARP:\n  a) Client sends a RARP request containing its MAC address (`00:1A:92:7E:AC:10`).\n  b) RARP server looks up its table and sends back the assigned IP address (`192.168.1.5`).",
+    "explanationHi": "1. लॉजिकल से फिजिकल मैपिंग (ARP):\n• लॉजिकल एड्रेस = IP एड्रेस (जैसे `192.168.1.5`), फिजिकल एड्रेस = MAC एड्रेस (जैसे `00:1A:92:7E:AC:10`)।\n• कार्यप्रणाली: Host A (जिसे IP पता है) नेटवर्क में ARP Request ब्रॉडकास्ट करता है, और Host B अपना MAC एड्रेस ARP Reply में वापस भेजता है।\n\n2. फिजिकल से लॉजिकल मैपिंग (RARP):\n• डिस्क-रहित (diskless) सिस्टम द्वारा RARP सर्वर से अपना IP एड्रेस पाने के लिए उपयोग होता है।\n• कार्यप्रणाली: क्लाइंट अपना MAC एड्रेस भेजता है और RARP सर्वर टेबल देखकर उसका IP एड्रेस लौटाता है।",
+    "keyConcepts": [
+      {
+        "en": "ARP: IP Address -> MAC Address (Broadcast Request)",
+        "hi": "ARP: IP एड्रेस -> MAC एड्रेस"
+      },
+      {
+        "en": "RARP: MAC Address -> IP Address (Diskless Systems)",
+        "hi": "RARP: MAC एड्रेस -> IP एड्रेस (डिस्कलेस सिस्टम)"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Finding Router MAC via ARP",
+        "en": "When your PC wants to send a packet to 192.168.1.1, it broadcasts an ARP request to learn the router's MAC address.",
+        "hi": "जब आपका PC 192.168.1.1 को डेटा भेजता है, तो वह राउटर का MAC जानने के लिए ARP रिक्वेस्ट भेजता है।"
+      }
+    ],
+    "mermaidDiagram": "sequenceDiagram\n  participant A as Host A\n  participant B as Host B\n  A->>B: ARP Request (Broadcast: Who has 192.168.1.5?)\n  B-->>A: ARP Reply (MAC is 00:1A:92:7E:AC:10)",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is the purpose of ARP?",
+        "answerEn": "To map a known logical IP address to its physical MAC address in a local network.",
+        "answerHi": "लोकल नेटवर्क में ज्ञात IP एड्रेस से उसका फिजिकल MAC एड्रेस पता करना।"
+      },
+      {
+        "question": "Who uses RARP and why?",
+        "answerEn": "Diskless systems use RARP to obtain their IP address from a RARP server using their MAC address.",
+        "answerHi": "डिस्क-रहित सिस्टम अपने MAC एड्रेस की मदद से RARP सर्वर से IP एड्रेस पाने के लिए इसका उपयोग करते हैं।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Differentiate between ARP and RARP and explain how both work with examples.",
+        "answerEn": "ARP (Address Resolution Protocol) maps IP to MAC: Host A broadcasts an ARP Request with the target IP (e.g., 192.168.1.5), and Host B replies with its MAC (00:1A:92:7E:AC:10). RARP (Reverse ARP) maps MAC to IP for diskless systems: the client sends its MAC address in a RARP request, and the RARP server looks up its table and returns the IP address.",
+        "answerHi": "ARP में IP से MAC पता किया जाता है (Host A ब्रॉडकास्ट करता है और Host B MAC लौटाता है)। RARP में MAC से IP पता किया जाता है (डिस्कलेस सिस्टम अपना MAC भेजता है और RARP सर्वर टेबल से IP एड्रेस देता है)।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which protocol maps a MAC address to an IP address for diskless systems?",
+        "options": [
+          "ARP",
+          "RARP",
+          "DHCP",
+          "ICMP"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "RARP (Reverse Address Resolution Protocol) maps physical MAC addresses to logical IP addresses.",
+        "explanationHi": "RARP फिजिकल MAC एड्रेस से लॉजिकल IP एड्रेस प्राप्त करता है।"
+      },
+      {
+        "question": "An ARP Request is sent as a:",
+        "options": [
+          "Unicast",
+          "Broadcast",
+          "Multicast",
+          "Anycast"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Host A broadcasts the ARP Request on the local network.",
+        "explanationHi": "Host A लोकल नेटवर्क पर ARP Request को ब्रॉडकास्ट करता है।"
+      }
+    ]
+  }
+}

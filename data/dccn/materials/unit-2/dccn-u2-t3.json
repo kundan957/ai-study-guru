@@ -1,0 +1,91 @@
+{
+  "unitId": "unit-2",
+  "unitNumber": 2,
+  "topicId": "dccn-u2-t3",
+  "topicCode": "2.3",
+  "topicTitle": "Framing: Character-Oriented Protocol, Byte Stuffing & Unstuffing, Fixed Size Framing (ATM 53-Byte Cell) & Variable Size Framing",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:50:00+00:00",
+  "updatedAt": "2026-12-05T07:50:00+00:00",
+  "content": {
+    "definitionEn": "Framing is the Data Link Layer process of packing bits into distinguishable frames (just like inserting a letter into an envelope). It uses either Fixed-Size Framing (frame length acts as delimiter, e.g., ATM 53-byte cells) or Variable-Size Framing (using count or special delimiters with Byte Stuffing/Unstuffing).",
+    "definitionHi": "फ्रेमिंग डेटा लिंक लेयर की वह प्रक्रिया है जिसमें बिट्स को अलग-अलग फ्रेम्स में पैक किया जाता है (जैसे पत्र को लिफाफे में रखना)। यह फिक्स्ड-साइज़ फ्रेमिंग (जैसे ATM में 53-बाइट सेल) या वेरिएबल-साइज़ फ्रेमिंग (बाइट स्टफिंग और अनस्टफिंग के साथ) हो सकती है।",
+    "explanationEn": "1. Character-Oriented Protocol & Byte Stuffing:\n• Frame structure: [Flag] [Header] [Variable Data] [Trailer] [Flag].\n• Problem: If the data itself contains a Flag or ESC byte, the receiver might mistake it for the end of the frame.\n• Solution (Byte Stuffing): Before sending, an extra ESC (Escape) byte is stuffed before any Flag or ESC appearing inside the data. At the receiver, Byte Unstuffing removes the extra ESC before delivering data to the upper layer.\n\n2. Fixed-Size Framing:\n• Frame size is fixed, so the frame length itself acts as the delimiter (no special characters needed).\n• Advantage: Simple and easy to implement.\n• Example: ATM (Asynchronous Transfer Mode) uses exact 53-byte cells (5-byte header + 48-byte payload).\n\n3. Variable-Size Framing:\n• Frame size varies with data amount using either Count or Stuffing methods.\n• Advantage: Efficient for variable-length data and flexible for different data sizes.",
+    "explanationHi": "1. कैरेक्टर-ओरिएंटेड प्रोटोकॉल और बाइट स्टफिंग:\n• फ्रेम का रूप: [Flag] [Header] [Data] [Trailer] [Flag]।\n• समस्या: यदि डेटा के अंदर भी Flag या ESC बाइट आ जाए तो रिसीवर भ्रमित हो सकता है।\n• समाधान (Byte Stuffing): सेंडर डेटा में आने वाले प्रत्येक Flag या ESC से पहले एक अतिरिक्त ESC बाइट जोड़ (stuff) देता है। रिसीवर पर अनस्टफिंग (Unstuffing) करके उसे हटा दिया जाता है।\n\n2. फिक्स्ड-साइज़ फ्रेमिंग:\n• फ्रेम का आकार निश्चित होता है, इसलिए लंबाई ही सीमा (delimiter) का काम करती है।\n• उदाहरण: ATM (Asynchronous Transfer Mode) में हर सेल 53 बाइट (5-बाइट हेडर + 48-बाइट पेलोड) का होता है।\n\n3. वेरिएबल-साइज़ फ्रेमिंग:\n• डेटा के अनुसार आकार बदलता है (Count या Stuffing विधि द्वारा); यह अलग-अलग आकार के डेटा के लिए कुशल है।",
+    "keyConcepts": [
+      {
+        "en": "Framing: Packing Bits into Distinguishable Frames",
+        "hi": "फ्रेमिंग: बिट्स को अलग फ्रेम्स में पैक करना"
+      },
+      {
+        "en": "Byte Stuffing: Adding ESC before Flag/ESC in Data",
+        "hi": "बाइट स्टफिंग: डेटा में Flag/ESC से पहले ESC जोड़ना"
+      },
+      {
+        "en": "Fixed-Size (ATM 53-byte cell) vs Variable-Size",
+        "hi": "फिक्स्ड-साइज़ (ATM 53-बाइट) बनाम वेरिएबल-साइज़"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "ATM 53-Byte Cell",
+        "en": "Every ATM cell is strictly 53 bytes (5-byte header + 48-byte payload), so no Flag delimiters are needed.",
+        "hi": "ATM में हर सेल ठीक 53 बाइट का होता है (5 हेडर + 48 पेलोड), इसलिए अलग Flag की ज़रूरत नहीं।"
+      }
+    ],
+    "mermaidDiagram": "flowchart LR\n  D[Data with Flag / ESC] -->|Byte Stuffing| TX[Flag + Header + ESC Flag + ESC ESC + Trailer + Flag]\n  TX -->|Byte Unstuffing| RX[Original Data to Upper Layer]",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "Why is Byte Stuffing needed in character-oriented framing?",
+        "answerEn": "To prevent Flag or ESC bytes inside the user data from being misinterpreted as frame delimiters.",
+        "answerHi": "ताकि डेटा के अंदर मौजूद Flag या ESC को गलती से फ्रेम का अंत न समझ लिया जाए।"
+      },
+      {
+        "question": "What is the exact size of an ATM cell?",
+        "answerEn": "53 bytes (5-byte header + 48-byte payload).",
+        "answerHi": "53 बाइट्स (5-बाइट हेडर + 48-बाइट पेलोड)।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain Byte Stuffing/Unstuffing and compare Fixed-Size vs Variable-Size Framing.",
+        "answerEn": "In character-oriented protocols, frames are bounded by Flag bytes. If Flag or ESC appears in the payload, Byte Stuffing inserts an ESC byte before it; the receiver performs Byte Unstuffing to restore original data. Fixed-size framing (e.g., ATM 53-byte cells: 5B header + 48B payload) uses fixed length as delimiter, making it simple. Variable-size framing uses count or stuffing methods, making it efficient for varying data sizes.",
+        "answerHi": "कैरेक्टर-ओरिएंटेड प्रोटोकॉल में डेटा के अंदर Flag/ESC आने पर बाइट स्टफिंग द्वारा पहले ESC जोड़ा जाता है और रिसीवर पर अनस्टफिंग द्वारा हटाया जाता है। फिक्स्ड-साइज़ फ्रेमिंग (जैसे ATM 53-बाइट) सरल है, जबकि वेरिएबल-साइज़ फ्रेमिंग बदलते डेटा आकार के लिए अधिक कुशल है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which byte is inserted before a Flag or ESC inside data during Byte Stuffing?",
+        "options": [
+          "SYNC",
+          "ESC",
+          "ACK",
+          "NULL"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "An ESC (Escape) byte is stuffed before any Flag or ESC in the payload.",
+        "explanationHi": "डेटा में Flag या ESC से पहले ESC बाइट स्टफ किया जाता है।"
+      },
+      {
+        "question": "An ATM cell consists of:",
+        "options": [
+          "5-byte header + 48-byte payload",
+          "8-byte header + 64-byte payload",
+          "16-byte header + 32-byte payload",
+          "Variable size"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "ATM uses fixed 53-byte cells: 5-byte header + 48-byte payload.",
+        "explanationHi": "ATM सेल 53 बाइट का होता है: 5-बाइट हेडर + 48-बाइट पेलोड।"
+      }
+    ]
+  }
+}

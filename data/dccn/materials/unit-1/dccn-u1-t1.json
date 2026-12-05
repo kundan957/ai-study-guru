@@ -1,0 +1,112 @@
+{
+  "unitId": "unit-1",
+  "unitNumber": 1,
+  "topicId": "dccn-u1-t1",
+  "topicCode": "1.1",
+  "topicTitle": "Process of Data Communication and its Components (Message, Sender, Receiver, Transmission Medium, Protocol)",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:50:00+00:00",
+  "updatedAt": "2026-12-05T07:50:00+00:00",
+  "content": {
+    "definitionEn": "Data communication is the exchange of data between two or more devices via a transmission medium such as a wire cable or wireless signal. Every data communication system depends on five core components: Message, Sender (Transmitter), Receiver, Transmission Medium, and Protocol.",
+    "definitionHi": "डेटा कम्युनिकेशन किसी ट्रांसमिशन माध्यम (जैसे केबल या वायरलेस सिग्नल) के द्वारा दो या अधिक डिवाइसों के बीच डेटा के आदान-प्रदान की प्रक्रिया है। हर डेटा कम्युनिकेशन सिस्टम के पाँच मुख्य घटक होते हैं: मैसेज, सेंडर (ट्रांसमीटर), रिसीवर, ट्रांसमिशन मीडियम और प्रोटोकॉल।",
+    "explanationEn": "1. Message: The actual information or data to be communicated, such as text, audio, video, or image.\n2. Sender (Transmitter): The device that initiates communication by sending data to the intended receiver (e.g., computer, mobile phone).\n3. Receiver: The device that receives the message from the sender and is capable of intercepting and interpreting it (e.g., computer, television, or phone).\n4. Transmission Medium: The physical path (cable, fiber optics, or wireless signal) that carries the message from sender to receiver. It can be guided (wired) or unguided (wireless).\n5. Protocol: A set of agreed rules that control how data is sent, received, and interpreted between devices, ensuring compatibility and error-free communication.",
+    "explanationHi": "1. मैसेज (Message): वह वास्तविक जानकारी या डेटा जिसे भेजा जाता है, जैसे टेक्स्ट, ऑडियो, वीडियो या इमेज।\n2. सेंडर / ट्रांसमीटर (Sender): वह डिवाइस जो रिसीवर को डेटा भेजकर कम्युनिकेशन शुरू करता है (जैसे कंप्यूटर, मोबाइल फोन)।\n3. रिसीवर (Receiver): वह डिवाइस जो सेंडर से मैसेज प्राप्त करता है और उसे समझता (interpret) है (जैसे कंप्यूटर, टीवी या फोन)।\n4. ट्रांसमिशन मीडियम (Transmission Medium): वह भौतिक रास्ता जो डेटा को सेंडर से रिसीवर तक ले जाता है, जैसे केबल, फाइबर ऑप्टिक्स या वायरलेस सिग्नल। यह गाइडेड (वायर्ड) या अनगाइडेड (वायरलेस) हो सकता है।\n5. प्रोटोकॉल (Protocol): नियमों का एक तय समूह जो यह नियंत्रित करता है कि विभिन्न डिवाइसों के बीच डेटा कैसे भेजा, प्राप्त और समझा जाएगा, ताकि कम्युनिकेशन बिना त्रुटि (error-free) के हो सके।",
+    "keyConcepts": [
+      {
+        "en": "Message (Text, Audio, Video, Image)",
+        "hi": "मैसेज (टेक्स्ट, ऑडियो, वीडियो, इमेज)"
+      },
+      {
+        "en": "Sender (Transmitter) & Receiver",
+        "hi": "सेंडर (ट्रांसमीटर) और रिसीवर"
+      },
+      {
+        "en": "Transmission Medium (Guided / Unguided)",
+        "hi": "ट्रांसमिशन मीडियम (गाइडेड / अनगाइडेड)"
+      },
+      {
+        "en": "Protocol (Set of Agreed Rules)",
+        "hi": "प्रोटोकॉल (नियमों का समूह)"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "WhatsApp Message",
+        "en": "Your phone is the Sender, your text/photo is the Message, Wi-Fi/4G is the Transmission Medium, friend's phone is the Receiver, and TCP/IP + HTTPS are the Protocols.",
+        "hi": "आपका फोन सेंडर है, टेक्स्ट/फोटो मैसेज है, Wi-Fi/4G मीडियम है, दोस्त का फोन रिसीवर है और TCP/IP व HTTPS प्रोटोकॉल हैं।"
+      },
+      {
+        "title": "TV Broadcast",
+        "en": "Broadcasting station is the Sender, audio-video signal is the Message, air/satellite is the Unguided Medium, and your Television is the Receiver.",
+        "hi": "टीवी स्टेशन सेंडर है, ऑडियो-वीडियो मैसेज है, सैटेलाइट/हवा अनगाइडेड मीडियम है और टीवी रिसीवर है।"
+      }
+    ],
+    "mermaidDiagram": "flowchart LR\n  S[Sender / Transmitter] -->|Message via Transmission Medium| R[Receiver]\n  P[Protocol Rules] -.-> S\n  P -.-> R",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "List the five components of data communication.",
+        "answerEn": "The five components are: Message, Sender (Transmitter), Receiver, Transmission Medium, and Protocol.",
+        "answerHi": "पाँच घटक हैं: मैसेज, सेंडर (ट्रांसमीटर), रिसीवर, ट्रांसमिशन मीडियम और प्रोटोकॉल।"
+      },
+      {
+        "question": "Why is a protocol necessary in data communication?",
+        "answerEn": "A protocol provides agreed rules for sending, receiving, and interpreting data, ensuring compatibility and error-free communication between different devices.",
+        "answerHi": "प्रोटोकॉल डेटा भेजने, प्राप्त करने और समझने के नियम तय करता है, जिससे अलग-अलग डिवाइसों के बीच बिना त्रुटि के कम्युनिकेशन संभव होता है।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the process of data communication and describe all five components with examples.",
+        "answerEn": "Data communication transfers information from a source to a destination. 1) Message: actual data (text, audio, video, image). 2) Sender: device initiating data transfer (computer, mobile). 3) Receiver: device receiving and interpreting data (computer, TV, phone). 4) Transmission Medium: physical path (guided wired cable/fiber optics or unguided wireless waves). 5) Protocol: set of agreed rules governing how data is formatted, transmitted, and error-checked between devices.",
+        "answerHi": "डेटा कम्युनिकेशन सेंडर से रिसीवर तक जानकारी पहुँचाने की प्रक्रिया है। 1) मैसेज: भेजा जाने वाला डेटा (टेक्स्ट, ऑडियो, वीडियो, इमेज)। 2) सेंडर: डेटा भेजने वाला डिवाइस (कंप्यूटर, मोबाइल)। 3) रिसीवर: डेटा प्राप्त कर समझने वाला डिवाइस (कंप्यूटर, टीवी, फोन)। 4) ट्रांसमिशन मीडियम: भौतिक रास्ता (वायर्ड केबल/फाइबर या वायरलेस सिग्नल)। 5) प्रोटोकॉल: नियमों का समूह जो सही और त्रुटि-रहित कम्युनिकेशन सुनिश्चित करता है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which component represents the physical path carrying the data?",
+        "options": [
+          "Protocol",
+          "Sender",
+          "Transmission Medium",
+          "Message"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The transmission medium (cable, fiber, or wireless) is the physical path between sender and receiver.",
+        "explanationHi": "ट्रांसमिशन मीडियम (केबल, फाइबर या वायरलेस) सेंडर और रिसीवर के बीच भौतिक रास्ता होता है।"
+      },
+      {
+        "question": "Without a protocol, two connected devices can:",
+        "options": [
+          "Communicate faster",
+          "Connect physically but fail to understand each other",
+          "Skip the transmission medium",
+          "Eliminate noise"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Devices may be connected, but without agreed protocol rules they cannot interpret each other's data.",
+        "explanationHi": "डिवाइस जुड़ तो सकते हैं, पर प्रोटोकॉल के बिना एक-दूसरे का डेटा समझ नहीं पाएंगे।"
+      },
+      {
+        "question": "Which of the following is NOT one of the 5 data communication components?",
+        "options": [
+          "Message",
+          "Compiler",
+          "Receiver",
+          "Protocol"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Compiler is a programming tool, not a data communication component.",
+        "explanationHi": "कंपाइलर प्रोग्रामिंग टूल है, डेटा कम्युनिकेशन का घटक नहीं।"
+      }
+    ]
+  }
+}

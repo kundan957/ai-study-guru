@@ -1,0 +1,96 @@
+{
+  "unitId": "unit-2",
+  "unitNumber": 2,
+  "topicId": "dccn-u2-t2",
+  "topicCode": "2.2",
+  "topicTitle": "Block Coding & Error Techniques: Simple Parity, 2D Parity, Checksum, CRC (Cyclic Redundancy Check), Hamming Distance & Correction",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:50:00+00:00",
+  "updatedAt": "2026-12-05T07:50:00+00:00",
+  "content": {
+    "definitionEn": "Block Coding divides data into blocks and adds redundant bits for error detection (Simple Parity, 2D Parity Check, Checksum, CRC) and error correction (Hamming Code). Hamming Distance between two codewords is the number of differing bit positions (found by XOR), and CRC uses binary polynomial division.",
+    "definitionHi": "ब्लॉक कोडिंग डेटा को ब्लॉक्स में बांटकर एरर डिटेक्शन (सिंपल पैरिटी, 2D पैरिटी, चेकसम, CRC) और करेक्शन (हैमिंग कोड) के लिए अतिरिक्त बिट्स जोड़ती है। हैमिंग डिस्टेंस दो कोडवर्ड के बीच अलग बिट्स की संख्या है (XOR द्वारा), और CRC बाइनरी पॉलीनोमियल डिवीजन पर आधारित है।",
+    "explanationEn": "Error Detection Methods in Block Coding:\n1. Simple (Single) Parity: Adds 1 parity bit (m+1 bits total) using Even Parity; detects all single-bit errors and any odd number of errors.\n2. 2D Parity Check: Organizes data into rows and columns with row and column parity.\n3. Checksum: Sums data segments and appends the complement for verification.\n4. Cyclic Redundancy Check (CRC): Based on binary division using a generator polynomial (e.g., x⁴ + x³ + 1). Total bits = m + r.\n\nHamming Distance & Error Correction:\n• Hamming Distance d(x, y): Number of bit positions in which two words differ, calculated using XOR (count how many 1s appear in the XOR result).\n• Minimum Hamming Distance rule: To detect up to s errors, minimum distance d_min ≥ s + 1 (or with distance d, can detect d - 1 errors).\n• Correction: Hamming Code locates and corrects single-bit errors.",
+    "explanationHi": "एरर डिटेक्शन तकनीकें:\n1. सिंपल पैरिटी: m बिट्स में 1 पैरिटी बिट (m+1) जोड़ा जाता है (Even Parity)। यह सभी सिंगल-बिट और विषम संख्या (odd) वाले एरर पकड़ सकता है।\n2. 2D पैरिटी चेक: रो और कॉलम दोनों में पैरिटी जांच।\n3. चेकसम (Checksum): डेटा खंडों के योग का कॉम्प्लिमेंट भेजना।\n4. CRC (Cyclic Redundancy Check): बाइनरी डिवीजन और पॉलीनोमियल (जैसे x⁴ + x³ + 1) पर आधारित; कुल बिट्स = m + r।\n\nहैमिंग डिस्टेंस और करेक्शन:\n• हैमिंग डिस्टेंस: दो कोडवर्ड के बीच XOR करने पर जितने 1 आते हैं, वही हैमिंग डिस्टेंस है।\n• न्यूनतम डिस्टेंस d होने पर d - 1 एरर डिटेक्ट किए जा सकते हैं।\n• करेक्शन के लिए हैमिंग कोड का उपयोग होता है।",
+    "keyConcepts": [
+      {
+        "en": "Simple Parity (m+1 bits, detects odd errors)",
+        "hi": "सिंपल पैरिटी (m+1 बिट्स, विषम एरर पकड़ता है)"
+      },
+      {
+        "en": "CRC: Binary Division with Generator Polynomial",
+        "hi": "CRC: पॉलीनोमियल के साथ बाइनरी डिवीजन"
+      },
+      {
+        "en": "Hamming Distance = Count of 1s in XOR",
+        "hi": "हैमिंग डिस्टेंस = XOR में 1 की संख्या"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Ethernet & Storage CRC",
+        "en": "Ethernet frames use CRC-32 to catch corrupted frames before passing them up the stack.",
+        "hi": "ईथरनेट फ्रेम में डेटा की शुद्धता जांचने के लिए CRC का उपयोग होता है।"
+      }
+    ],
+    "mermaidDiagram": "flowchart TD\n  BC[Block Coding] --> ED[Error Detection]\n  BC --> EC[Error Correction]\n  ED --> SP[Simple & 2D Parity]\n  ED --> CS[Checksum]\n  ED --> CRC[CRC Binary Division]\n  EC --> HC[Hamming Code & Distance]",
+    "numericalExample": {
+      "applicable": true,
+      "problemEn": "Find the Hamming Distance between 0101 and 1000 using XOR.",
+      "problemHi": "XOR का उपयोग करके 0101 और 1000 के बीच हैमिंग डिस्टेंस ज्ञात करें।",
+      "solutionSteps": [
+        "Word 1 = 0 1 0 1",
+        "Word 2 = 1 0 0 0",
+        "XOR    = 1 1 0 1",
+        "Count of 1s = 3, so Hamming Distance = 3"
+      ]
+    },
+    "shortQuestions": [
+      {
+        "question": "What errors can a single even-parity bit detect?",
+        "answerEn": "It can detect all single-bit errors and any odd number of errors in a codeword.",
+        "answerHi": "यह सभी सिंगल-बिट एरर और विषम संख्या वाले एरर को पकड़ सकता है।"
+      },
+      {
+        "question": "What is CRC based on?",
+        "answerEn": "CRC (Cyclic Redundancy Check) is based on binary division using a divisor polynomial (total bits = m + r).",
+        "answerHi": "CRC बाइनरी डिवीजन और डिवाइज़र पॉलीनोमियल पर आधारित है (कुल बिट्स = m + r)।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain Block Coding Error Detection techniques and Hamming Distance with an example.",
+        "answerEn": "Block coding includes Simple Parity (m+1 bits, even parity detects odd errors), 2D Parity Check, Checksum, and CRC (binary division with generator polynomial like x^4+x^3+1, total bits = m+r). For correction, Hamming Code is used. Hamming Distance is the number of differing bits between two codewords via XOR—for example, 0101 XOR 1000 = 1101 gives Hamming Distance = 3.",
+        "answerHi": "ब्लॉक कोडिंग में सिंपल पैरिटी, 2D पैरिटी, चेकसम और CRC (बाइनरी डिवीजन) शामिल हैं। सुधार के लिए हैमिंग कोड उपयोग होता है। हैमिंग डिस्टेंस दो शब्दों के XOR में आने वाले 1 की संख्या है, जैसे 0101 और 1000 का XOR 1101 है, इसलिए डिस्टेंस = 3।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "What is the Hamming Distance between 0000 and 1111?",
+        "options": [
+          "0",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "0000 XOR 1111 = 1111, which has 4 ones.",
+        "explanationHi": "0000 XOR 1111 = 1111, जिसमें 4 एक (1) हैं।"
+      },
+      {
+        "question": "Which technique uses binary polynomial division?",
+        "options": [
+          "Simple Parity",
+          "Checksum",
+          "CRC",
+          "Byte Stuffing"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Cyclic Redundancy Check (CRC) is based on binary polynomial division.",
+        "explanationHi": "CRC बाइनरी पॉलीनोमियल डिवीजन पर आधारित है।"
+      }
+    ]
+  }
+}

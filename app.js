@@ -1,4 +1,5 @@
 const state = {
+  subjectId: localStorage.getItem("aiStudyGuruSubject_v1") || "software-engineering",
   syllabus: null,
   materialsIndex: {},
   config: { hasApiKey: false, maskedKey: "", model: "gemini-3.5-flash-lite" },
@@ -98,6 +99,57 @@ function adminHeaders() {
   };
 }
 
+function subjectQuery() {
+  return state.subjectId === "software-engineering" ? "" : `?subject=${encodeURIComponent(state.subjectId)}`;
+}
+
+function dataBasePath() {
+  return state.subjectId === "software-engineering" ? "data" : `data/${state.subjectId}`;
+}
+
+async function switchSubject(newSubjectId) {
+  if (!newSubjectId || newSubjectId === state.subjectId) return;
+  state.subjectId = newSubjectId;
+  localStorage.setItem("aiStudyGuruSubject_v1", newSubjectId);
+  state.selectedUnitIndex = 0;
+  state.selectedTopicIndex = null;
+  state.currentMaterial = null;
+  if (els.subjectSelect) els.subjectSelect.value = newSubjectId;
+  if (els.topicWorkspace) els.topicWorkspace.classList.add("hidden");
+  window.AIStudyGuruPlayer?.hide();
+  await loadSubjectData();
+  render();
+}
+
+async function loadSubjectData() {
+  const sq = subjectQuery();
+  const base = dataBasePath();
+  try {
+    const [sylRes, matRes] = await Promise.all([fetch(`/api/syllabus${sq}`), fetch(`/api/materials${sq}`)]);
+    if (sylRes.ok) {
+      state.syllabus = await sylRes.json();
+    } else {
+      const fallback = await fetch(`${base}/syllabus.json`);
+      if (fallback.ok) {
+        state.syllabus = await fallback.json();
+      } else {
+        els.statusBanner.innerHTML = `<strong>Syllabus file missing on server (<code>${base}/syllabus.json</code> returned ${sylRes.status}).</strong>`;
+        return;
+      }
+    }
+    if (matRes.ok) {
+      const matData = await matRes.json();
+      state.materialsIndex = matData.materials || {};
+    } else {
+      state.materialsIndex = {};
+    }
+  } catch {
+    const fallback = await fetch(`${base}/syllabus.json`);
+    state.syllabus = await fallback.json();
+    state.materialsIndex = {};
+  }
+}
+
 async function loadInitialData() {
   try {
     const authRes = await fetch("/api/auth/status");
@@ -108,27 +160,17 @@ async function loadInitialData() {
       state.csrfToken = authData.csrfToken || "";
     }
 
-    const reqs = [fetch("/api/syllabus"), fetch("/api/materials")];
-    if (state.adminMode) reqs.push(fetch("/api/config"));
-
-    const [sylRes, matRes, cfgRes] = await Promise.all(reqs);
-    if (sylRes.ok) {
-      state.syllabus = await sylRes.json();
-    } else {
-      els.statusBanner.innerHTML = `<strong>Syllabus file missing on server (<code>data/syllabus.json</code> returned ${sylRes.status}).</strong> Upload the <code>data/</code> folder (<code>data/syllabus.json</code> and <code>data/materials/</code>) to GitHub.`;
-      return;
-    }
-    if (matRes.ok) {
-      const matData = await matRes.json();
-      state.materialsIndex = matData.materials || {};
-    }
-    if (cfgRes && cfgRes.ok) {
-      state.config = await cfgRes.json();
+    if (state.adminMode) {
+      const cfgRes = await fetch("/api/config");
+      if (cfgRes && cfgRes.ok) {
+        state.config = await cfgRes.json();
+      }
     }
   } catch {
-    const fallback = await fetch("data/syllabus.json");
-    state.syllabus = await fallback.json();
+    // Static mode fallback
   }
+  await loadSubjectData();
+  if (els.subjectSelect) els.subjectSelect.value = state.subjectId;
   render();
   if (state.isAdminRoute && !state.adminMode) {
     openAdminAuthModal();
@@ -136,7 +178,7 @@ async function loadInitialData() {
 }
 
 async function refreshMaterialsIndex() {
-  const res = await fetch("/api/materials");
+  const res = await fetch(`/api/materials${subjectQuery()}`);
   if (res.ok) {
     const data = await res.json();
     state.materialsIndex = data.materials || {};
@@ -167,9 +209,13 @@ function renderBanner() {
   if (dashPub) dashPub.textContent = `${publishedTopics} / ${totalTopics}`;
   if (dashComp) dashComp.textContent = `${completedTopics}`;
 
+  const subjectTitle = state.syllabus.courseTitle || "Software Engineering";
+  const sidebarTitle = document.querySelector(".sidebar-header h2");
+  if (sidebarTitle) sidebarTitle.textContent = `Units (1 – ${units.length})`;
+
   els.statusBanner.innerHTML = state.adminMode
-    ? `<strong>Owner Admin Console Active:</strong> All ${completeCount}/${units.length} units ready • Published: <strong>${publishedTopics}/${totalTopics} topics</strong>.`
-    : `<strong>Software Engineering (${completeCount}/${units.length} Units Ready):</strong> ${publishedTopics} of ${totalTopics} topics published for free study. Open any topic below to view notes, diagrams, and video lectures.`;
+    ? `<strong>Owner Admin Console Active (${escapeHtml(subjectTitle)}):</strong> All ${completeCount}/${units.length} units ready • Published: <strong>${publishedTopics}/${totalTopics} topics</strong>.`
+    : `<strong>${escapeHtml(subjectTitle)} (${completeCount}/${units.length} Units Ready):</strong> ${publishedTopics} of ${totalTopics} topics published for free study. Open any topic below to view notes, diagrams, and video lectures.`;
 }
 
 function renderDashboardExtras() {
@@ -178,12 +224,18 @@ function renderDashboardExtras() {
   if (grid && window.AIStudyGuruDiagrams?.SUBJECT_REGISTRY) {
     grid.innerHTML = "";
     window.AIStudyGuruDiagrams.SUBJECT_REGISTRY.forEach((subj) => {
+      const isCurrent = subj.id === state.subjectId;
       const card = document.createElement("div");
-      card.className = `subject-card ${subj.active ? "active-subject" : "coming-soon"}`;
+      card.className = `subject-card ${isCurrent ? "active-subject" : subj.active ? "ready-subject" : "coming-soon"}`;
+      if (subj.active) {
+        card.style.cursor = "pointer";
+        card.title = `Click to open ${subj.name}`;
+        card.addEventListener("click", () => switchSubject(subj.id));
+      }
       card.innerHTML = `
         <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
           <span>${subj.icon || "📚"} <strong>${escapeHtml(subj.name)}</strong></span>
-          <span class="pill ${subj.active ? "pill-ok" : "pill-warn"}">${subj.active ? "Active" : "Coming Soon"}</span>
+          <span class="pill ${isCurrent ? "pill-ok" : subj.active ? "pill-saffron" : "pill-warn"}">${isCurrent ? "Selected" : subj.active ? "Open" : "Coming Soon"}</span>
         </div>
         <span class="muted" style="font-size:0.78rem;">${escapeHtml(subj.desc || subj.nameHi || "")}</span>
       `;
@@ -338,7 +390,10 @@ async function openTopic(tIdx) {
 
   state.currentTopicPendingReview = false;
   try {
-    const res = await fetch(`/api/materials/${unit.id}/${topic.id}`);
+    let res = await fetch(`/api/materials/${unit.id}/${topic.id}${subjectQuery()}`);
+    if (!res.ok && res.status !== 403) {
+      res = await fetch(`${dataBasePath()}/materials/${unit.id}/${topic.id}.json`);
+    }
     if (res.ok) {
       state.currentMaterial = await res.json();
     } else if (res.status === 403) {
@@ -348,7 +403,12 @@ async function openTopic(tIdx) {
       state.currentMaterial = null;
     }
   } catch {
-    state.currentMaterial = null;
+    try {
+      const fallback = await fetch(`${dataBasePath()}/materials/${unit.id}/${topic.id}.json`);
+      state.currentMaterial = fallback.ok ? await fallback.json() : null;
+    } catch {
+      state.currentMaterial = null;
+    }
   }
 
   renderTopicWorkspace();
@@ -517,7 +577,26 @@ function renderTopicWorkspace() {
     ? `<ul>${pyqs.map((p) => `<li><strong>[${escapeHtml(p.year)}]</strong> ${escapeHtml(p.question)}</li>`).join("")}</ul>`
     : `<p class="muted">No verified Previous-Year Questions added yet. Admins can add verified PYQs in the review panel below.</p>`;
 
+  const dccnPdfHindiHtml =
+    state.subjectId === "dccn"
+      ? `
+    <div class="study-block" id="dccnPdfAndHindiBlock">
+      <h3>📄 Handwritten PDF Notes &amp; 🇮🇳 सरल हिन्दी व्याख्या (Topic-by-Topic)</h3>
+      <div class="dccn-pdf-hindi-grid">
+        <div id="dccnPdfViewer" class="dccn-pdf-pane">
+          <p class="muted">Loading handwritten PDF page(s)...</p>
+        </div>
+        <div class="dccn-hindi-box">
+          <span class="pill pill-saffron" style="margin-bottom:8px;">सरल हिन्दी में समझें (Easy Hindi Notes)</span>
+          <p style="margin:6px 0;"><strong>परिभाषा:</strong> ${escapeHtml(c.definitionHi || "")}</p>
+          <div style="white-space:pre-line;margin-top:8px;line-height:1.55;">${escapeHtml(c.explanationHi || "")}</div>
+        </div>
+      </div>
+    </div>`
+      : "";
+
   els.topicContentArea.innerHTML = `
+    ${dccnPdfHindiHtml}
     <div class="study-block">
       <h3>1. Definition (परिभाषा)</h3>
       ${renderBilingualText(c.definitionEn || "", c.definitionHi || "")}
@@ -618,6 +697,17 @@ function renderTopicWorkspace() {
       </div>
     </div>
   `;
+
+  // Render DCCN Handwritten PDF pages if active
+  if (state.subjectId === "dccn" && window.AIStudyGuruDccnPdf) {
+    window.AIStudyGuruDccnPdf.renderTopicPdfViewer(
+      document.getElementById("dccnPdfViewer"),
+      mat.topicId,
+      (img) => {
+        window.AIStudyGuruPlayer?.setPdfPageImage?.(img);
+      }
+    );
+  }
 
   // Wire interactive MCQs
   els.topicContentArea.querySelectorAll(".mcq-card").forEach((card) => {
@@ -1148,13 +1238,16 @@ if (els.subjectSelect && window.AIStudyGuruDiagrams?.SUBJECT_REGISTRY) {
     opt.textContent = subj.active ? `${subj.name} (Active)` : `${subj.name} (Template Ready)`;
     els.subjectSelect.appendChild(opt);
   });
+  els.subjectSelect.value = state.subjectId;
   els.subjectSelect.addEventListener("change", () => {
     const chosen = window.AIStudyGuruDiagrams.SUBJECT_REGISTRY.find((s) => s.id === els.subjectSelect.value);
-    if (chosen && !chosen.active) {
+    if (chosen && chosen.active) {
+      switchSubject(chosen.id);
+    } else if (chosen && !chosen.active) {
       els.statusBanner.innerHTML =
         `<strong>${escapeHtml(chosen.name)}</strong> is registered for future expansion (Diagram templates ready: ${escapeHtml((chosen.templates || []).join(", "))}). ` +
-        `Switching back to <strong>Software Engineering</strong> where Units 1–6 are active.`;
-      els.subjectSelect.value = "software-engineering";
+        `Staying on current active subject.`;
+      els.subjectSelect.value = state.subjectId;
     }
   });
 }

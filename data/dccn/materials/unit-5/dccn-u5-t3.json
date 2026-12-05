@@ -1,0 +1,95 @@
+{
+  "unitId": "unit-5",
+  "unitNumber": 5,
+  "topicId": "dccn-u5-t3",
+  "topicCode": "5.3",
+  "topicTitle": "DNS Resolution: Resolver, Forward & Reverse Lookup, Recursive vs Iterative Resolution, Caching & TTL",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:55:00+00:00",
+  "updatedAt": "2026-12-05T07:55:00+00:00",
+  "content": {
+    "definitionEn": "A Resolver is DNS client software that sends queries on behalf of applications. Forward Lookup maps name to IP, while Reverse Lookup maps IP to name. In Recursive Resolution, the resolver takes full responsibility to find and return the final IP; in Iterative Resolution, each server returns the address of the next server step-by-step. Caching stores results for a TTL to speed up future requests.",
+    "definitionHi": "रिज़ॉल्वर एक DNS क्लाइंट सॉफ्टवेयर है जो ऐप की ओर से DNS क्वेरी भेजता है। फॉरवर्ड लुकअप नाम से IP और रिवर्स लुकअप IP से नाम निकालता है। रिकर्सिव रिज़ॉल्यूशन में सर्वर खुद अंतिम उत्तर लाकर देता है, जबकि इटरेटिव में क्लाइंट को अगले सर्वर का पता मिलता है। कैशिंग TTL समय तक उत्तर सुरक्षित रखती है।",
+    "explanationEn": "1. Resolver & Lookups:\n• Resolver: DNS client software (e.g., when you type `insta.com` in Chrome, your PC's resolver queries DNS).\n• Forward Lookup (Name -> IP): e.g., `www.amazon.com` -> `205.251.242.103`; `youtube.com` -> `142.250.186.46`.\n• Reverse Lookup (IP -> Name): e.g., `8.8.8.8` -> `dns.google`; `151.101.1.140` -> `reddit.com`.\n\n2. Recursive vs Iterative Resolution:\n• Recursive Resolution: The DNS server/resolver takes full responsibility for finding the answer by contacting Root -> TLD -> Authoritative servers and returns ONLY the final result to the client.\n• Iterative Resolution: The client queries step-by-step; if a server doesn't have the IP, it refers the client to the next server (e.g., local DNS -> `.in` -> Root -> `.com` -> `edu-resource.com`).\n\n3. DNS Caching & TTL:\n• Temporarily storing DNS query results for a specified period (TTL - Time To Live) to speed up future requests and reduce network traffic.",
+    "explanationHi": "1. रिज़ॉल्वर और लुकअप:\n• रिज़ॉल्वर: क्लाइंट सॉफ्टवेयर जो DNS क्वेरी करता है।\n• फॉरवर्ड लुकअप: नाम से IP (जैसे `youtube.com` -> `142.250.186.46`)।\n• रिवर्स लुकअप: IP से नाम (जैसे `8.8.8.8` -> `dns.google`)।\n\n2. रिकर्सिव बनाम इटरेटिव रिज़ॉल्यूशन:\n• रिकर्सिव: रिज़ॉल्वर/सर्वर खुद सभी सर्वरों से पूछकर केवल अंतिम IP क्लाइंट को देता है।\n• इटरेटिव: क्लाइंट को हर कदम पर अगले सर्वर का रेफरेंस मिलता है (जैसे Root -> .com -> टारगेट सर्वर)।\n\n3. कैशिंग और TTL:\n• भविष्य के अनुरोधों को तेज़ करने के लिए DNS उत्तर को एक तय समय (TTL) तक कैश में स्टोर करना।",
+    "keyConcepts": [
+      {
+        "en": "Forward Lookup (Name->IP) & Reverse Lookup (IP->Name)",
+        "hi": "फॉरवर्ड (नाम->IP) और रिवर्स लुकअप (IP->नाम)"
+      },
+      {
+        "en": "Recursive (Full Responsibility) vs Iterative (Step-by-Step)",
+        "hi": "रिकर्सिव बनाम इटरेटिव रिज़ॉल्यूशन"
+      },
+      {
+        "en": "DNS Caching & TTL (Time To Live)",
+        "hi": "DNS कैशिंग और TTL"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Twitter First Visit vs Second Visit",
+        "en": "First visit to twitter.com takes 150ms (full lookup: PC -> ISP DNS -> Root -> .com TLD -> twitter.com NS, cached for 300s). Second visit within 5 min takes just 2ms from PC cache!",
+        "hi": "twitter.com पर पहली बार जाने में 150ms लगते हैं (300 सेकंड कैश), लेकिन 5 मिनट के भीतर दूसरी बार जाने में PC कैश से केवल 2ms लगते हैं!"
+      }
+    ],
+    "mermaidDiagram": "flowchart LR\n  CL[Client / Resolver] -->|1st Visit 150ms| ISP[ISP DNS] --> RT[Root] --> TLD[.com TLD] --> NS[twitter.com NS]\n  CL -->|2nd Visit 2ms| CACHE[Local PC Cache TTL=300s]",
+    "numericalExample": {
+      "applicable": true,
+      "problemEn": "Compare DNS lookup time for visiting twitter.com the first time vs visiting again within 5 minutes (TTL = 300 sec).",
+      "problemHi": "twitter.com पर पहली बार जाने और 5 मिनट के भीतर दोबारा जाने (TTL = 300 सेकंड) के DNS समय की तुलना करें।",
+      "solutionSteps": [
+        "First visit: PC -> ISP DNS -> Root -> .com TLD -> twitter.com NS = 150 ms (cached for 300 sec = 5 min)",
+        "Second visit (within 5 min): PC checks local cache -> Direct hit = 2 ms (no external DNS query needed)",
+        "Speedup: 150 ms -> 2 ms (75x faster)"
+      ]
+    },
+    "shortQuestions": [
+      {
+        "question": "What is the role of a DNS Resolver?",
+        "answerEn": "A DNS client software that sends queries to DNS servers to translate domain names into IP addresses on behalf of an application.",
+        "answerHi": "यह क्लाइंट सॉफ्टवेयर है जो एप्लीकेशन के लिए डोमेन नाम को IP एड्रेस में बदलने हेतु DNS क्वेरी भेजता है।"
+      },
+      {
+        "question": "How does DNS Caching improve performance?",
+        "answerEn": "It stores DNS results for a TTL period so repeated visits are answered locally (e.g., 2ms instead of 150ms), reducing network traffic.",
+        "answerHi": "यह TTL समय तक उत्तर सेव रखता है ताकि अगली बार तुरंत (2ms में) उत्तर मिले और नेटवर्क ट्रैफिक कम हो।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain Recursive vs Iterative DNS Resolution and the role of Caching with an example.",
+        "answerEn": "In Recursive resolution, the resolver/server takes full responsibility to contact Root, TLD, and Authoritative servers and returns only the final IP to the client. In Iterative resolution, servers refer the client step-by-step to the next server in the hierarchy. Caching saves the resolved IP for a TTL (e.g., 300 seconds): the first lookup to twitter.com takes 150ms across servers, while a second visit within 5 minutes takes only 2ms from local cache.",
+        "answerHi": "रिकर्सिव में रिज़ॉल्वर खुद अंतिम उत्तर लाकर देता है, जबकि इटरेटिव में हर सर्वर अगले सर्वर का पता बताता है। कैशिंग से उत्तर TTL समय (जैसे 300 सेकंड) तक सेव रहता है, जिससे पहली बार के 150ms की तुलना में दूसरी बार केवल 2ms लगते हैं।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "In which DNS resolution does the resolver take full responsibility and return only the final answer?",
+        "options": [
+          "Iterative",
+          "Recursive",
+          "Inverse",
+          "Static"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "In Recursive resolution, the resolver handles all intermediate queries and returns the final IP.",
+        "explanationHi": "रिकर्सिव रिज़ॉल्यूशन में रिज़ॉल्वर पूरी जिम्मेदारी लेकर अंतिम उत्तर देता है।"
+      },
+      {
+        "question": "TTL in DNS caching stands for:",
+        "options": [
+          "Total Transfer Limit",
+          "Time To Live",
+          "Transmission Table Link",
+          "Top Tree Level"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "TTL stands for Time To Live.",
+        "explanationHi": "TTL का अर्थ Time To Live है।"
+      }
+    ]
+  }
+}

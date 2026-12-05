@@ -1,0 +1,91 @@
+{
+  "unitId": "unit-1",
+  "unitNumber": 1,
+  "topicId": "dccn-u1-t3",
+  "topicCode": "1.3",
+  "topicTitle": "Mode of Communication: Simplex, Half Duplex, and Full Duplex",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:50:00+00:00",
+  "updatedAt": "2026-12-05T07:50:00+00:00",
+  "content": {
+    "definitionEn": "Modes of communication define the direction of data flow between two connected devices: Simplex (one-way only), Half Duplex (two-way, one at a time), and Full Duplex (two-way simultaneously).",
+    "definitionHi": "कम्युनिकेशन मोड दो जुड़े हुए डिवाइसों के बीच डेटा के बहने की दिशा तय करते हैं: सिम्पलेक्स (केवल एक दिशा), हाफ डुप्लेक्स (दोनों दिशाएं पर एक समय में एक), और फुल डुप्लेक्स (दोनों दिशाएं एक साथ)।",
+    "explanationEn": "1. Simplex Mode:\n• Data flows in only one direction.\n• One device acts solely as the sender, and the other solely as the receiver.\n• Communication is unidirectional (reversed path is not used).\n• Examples: Keyboard to CPU, TV broadcast.\n\n2. Half Duplex Mode:\n• Data can flow in both directions, but NOT simultaneously.\n• Devices take turns to send or receive data—when one transmits, the other waits for its turn.\n• Examples: Walkie-talkies, CB radios.\n\n3. Full Duplex Mode:\n• Data flows simultaneously in both directions.\n• Allows sending and receiving of data at the exact same time.\n• Examples: Telephone conversation, broadband internet.",
+    "explanationHi": "1. सिम्पलेक्स (Simplex):\n• डेटा केवल एक ही दिशा में बहता है।\n• एक डिवाइस हमेशा सेंडर और दूसरा हमेशा रिसीवर होता है।\n• उदाहरण: कीबोर्ड से CPU, टीवी प्रसारण (broadcast)।\n\n2. हाफ डुप्लेक्स (Half Duplex):\n• डेटा दोनों दिशाओं में जा सकता है, लेकिन एक साथ नहीं।\n• डिवाइस बारी-बारी से डेटा भेजते और प्राप्त करते हैं; जब एक भेजता है तो दूसरा इंतज़ार करता है।\n• उदाहरण: वॉकी-टॉकी (Walkie-talkie), CB रेडियो।\n\n3. फुल डुप्लेक्स (Full Duplex):\n• डेटा दोनों दिशाओं में एक साथ (simultaneously) बहता है।\n• दोनों डिवाइस एक ही समय में डेटा भेज और प्राप्त कर सकते हैं।\n• उदाहरण: टेलीफोन बातचीत, ब्रॉडबैंड इंटरनेट।",
+    "keyConcepts": [
+      {
+        "en": "Simplex: Unidirectional (One-Way)",
+        "hi": "सिम्पलेक्स: एक-तरफ़ा (Unidirectional)"
+      },
+      {
+        "en": "Half Duplex: Bidirectional (One at a Time)",
+        "hi": "हाफ डुप्लेक्स: दो-तरफ़ा (बारी-बारी से)"
+      },
+      {
+        "en": "Full Duplex: Simultaneous Two-Way",
+        "hi": "फुल डुप्लेक्स: एक साथ दो-तरफ़ा"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Walkie-Talkie vs Phone Call",
+        "en": "On a walkie-talkie (Half Duplex) you say 'Over' so the other person can speak; on a phone call (Full Duplex) both can talk and listen together.",
+        "hi": "वॉकी-टॉकी (हाफ डुप्लेक्स) में एक बोलता है तो दूसरा सुनता है; फोन कॉल (फुल डुप्लेक्स) में दोनों एक साथ बोल-सुन सकते हैं।"
+      }
+    ],
+    "mermaidDiagram": "flowchart LR\n  subgraph Simplex\n    S1[Sender] -->|One Way Only| R1[Receiver]\n  end\n  subgraph Half_Duplex\n    D1[Device A] <-->|Turn by Turn| D2[Device B]\n  end\n  subgraph Full_Duplex\n    A1[Device A] -->|Send| B1[Device B]\n    B1 -->|Send Simultaneously| A1\n  end",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "Give two examples of Simplex communication.",
+        "answerEn": "Keyboard to CPU and TV broadcasting.",
+        "answerHi": "कीबोर्ड से CPU और टीवी ब्रॉडकास्ट।"
+      },
+      {
+        "question": "How does Half Duplex differ from Full Duplex?",
+        "answerEn": "In Half Duplex, devices take turns sending and receiving one at a time. In Full Duplex, both devices send and receive simultaneously.",
+        "answerHi": "हाफ डुप्लेक्स में डिवाइस बारी-बारी से भेजते हैं, जबकि फुल डुप्लेक्स में दोनों एक साथ भेज और प्राप्त कर सकते हैं।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the three modes of data communication (Simplex, Half Duplex, Full Duplex) with suitable examples.",
+        "answerEn": "1. Simplex: Unidirectional flow where one device only sends and the other only receives (e.g., Keyboard -> CPU, TV broadcast). 2. Half Duplex: Bidirectional flow where each station can transmit and receive, but not at the same time (e.g., Walkie-talkie, CB radio). 3. Full Duplex: Simultaneous bidirectional flow where both stations transmit and receive at the same time (e.g., Telephone call, Broadband internet).",
+        "answerHi": "1. सिम्पलेक्स: डेटा केवल एक दिशा में जाता है (जैसे कीबोर्ड -> CPU, टीवी)। 2. हाफ डुप्लेक्स: डेटा दोनों दिशाओं में जाता है, पर एक समय में एक ही तरफ (जैसे वॉकी-टॉकी)। 3. फुल डुप्लेक्स: दोनों दिशाओं में एक साथ डेटा भेजना और प्राप्त करना संभव है (जैसे टेलीफोन कॉल, ब्रॉडबैंड इंटरनेट)।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "A walkie-talkie operates in which communication mode?",
+        "options": [
+          "Simplex",
+          "Half Duplex",
+          "Full Duplex",
+          "Multiplex"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Walkie-talkies allow two-way communication, but only one party can transmit at a time (Half Duplex).",
+        "explanationHi": "वॉकी-टॉकी में दोनों तरफ बात हो सकती है पर एक समय में एक ही बोलता है (हाफ डुप्लेक्स)।"
+      },
+      {
+        "question": "Which mode allows simultaneous sending and receiving of data?",
+        "options": [
+          "Simplex",
+          "Half Duplex",
+          "Full Duplex",
+          "Unidirectional"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Full Duplex supports simultaneous two-way transmission.",
+        "explanationHi": "फुल डुप्लेक्स एक साथ दो-तरफ़ा ट्रांसमिशन सपोर्ट करता है।"
+      }
+    ]
+  }
+}

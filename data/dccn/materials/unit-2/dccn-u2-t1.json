@@ -1,0 +1,95 @@
+{
+  "unitId": "unit-2",
+  "unitNumber": 2,
+  "topicId": "dccn-u2-t1",
+  "topicCode": "2.1",
+  "topicTitle": "Errors & Types of Errors (Single-Bit, Multiple-Bit, Burst Error), Redundancy, Error Detection vs Error Correction (FEC)",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:50:00+00:00",
+  "updatedAt": "2026-12-05T07:50:00+00:00",
+  "content": {
+    "definitionEn": "Data can be corrupted during transmission, so errors must be detected and corrected for reliable communication. Errors are classified into Single-bit, Multiple-bit (non-consecutive), and Burst errors (2 or more consecutive bits). Redundancy adds extra bits to original data so the receiver can verify integrity or reconstruct corrupted data.",
+    "definitionHi": "ट्रांसमिशन के दौरान डेटा खराब हो सकता है, इसलिए विश्वसनीय कम्युनिकेशन के लिए एरर डिटेक्शन और करेक्शन आवश्यक है। एरर तीन प्रकार के होते हैं: सिंगल-बिट, मल्टीपल-बिट (गैर-लगातार) और बर्स्ट एरर (2 या अधिक लगातार बिट्स)। रिडंडेंसी मूल डेटा में अतिरिक्त बिट्स जोड़ती है ताकि रिसीवर डेटा की जांच या सुधार कर सके।",
+    "explanationEn": "Types of Errors:\n1. Single-bit Error: Only one bit of a given data unit (byte, character, or packet) changes from 1 to 0 or 0 to 1.\n2. Multiple-bit Error: Two or more non-consecutive bits in the data unit change.\n3. Burst Error: Two or more consecutive bits in the data unit change from 1 to 0 or 0 to 1. The length of a burst error is measured from the first corrupted bit to the last corrupted bit (some bits in between may remain uncorrupted).\n\nRedundancy:\nAddition of extra bits to original data that carry no new information but enable the receiver to verify data integrity or reconstruct corrupted data using predetermined algorithms.\n\nError Detection vs Error Correction (FEC):\n• Error Detection: Transmitter computes E = f(Data) and appends it (total n bits = k data bits + error detection code). Receiver computes E' = f(Data) and compares E' with E to detect errors.\n• Error Correction (Forward Error Correction - FEC): Transmitter passes k-bit Data through an FEC encoder to produce an n-bit Codeword. Receiver's FEC decoder checks for No Error, Correctable Error (recovers Data), or Detectable but Not Correctable Error.",
+    "explanationHi": "एरर के प्रकार:\n1. सिंगल-बिट एरर: डेटा यूनिट में केवल 1 बिट (1 से 0 या 0 से 1) बदलता है।\n2. मल्टीपल-बिट एरर: दो या अधिक गैर-लगातार (non-consecutive) बिट्स बदलते हैं।\n3. बर्स्ट एरर (Burst Error): डेटा यूनिट में 2 या अधिक लगातार बिट्स बदल जाते हैं। इसकी लंबाई पहले खराब बिट से अंतिम खराब बिट तक मापी जाती है (बीच के कुछ बिट्स सही भी हो सकते हैं)।\n\nरिडंडेंसी (Redundancy): मूल डेटा में अतिरिक्त बिट्स जोड़ना ताकि रिसीवर डेटा की सत्यता जांच सके या उसे ठीक कर सके।\n\nएरर डिटेक्शन बनाम एरर करेक्शन:\n• एरर डिटेक्शन: सेंडर E = f(Data) जोड़कर भेजता है और रिसीवर E' = f(Data) से तुलना करके गलती पकड़ता है।\n• एरर करेक्शन (FEC): सेंडर FEC एनकोडर से n-बिट कोडवर्ड भेजता है; रिसीवर का FEC डिकोडर सही करने योग्य गलती को खुद ठीक कर लेता है।",
+    "keyConcepts": [
+      {
+        "en": "Single-Bit, Multiple-Bit & Burst Error",
+        "hi": "सिंगल-बिट, मल्टीपल-बिट और बर्स्ट एरर"
+      },
+      {
+        "en": "Redundancy (Extra Verification Bits)",
+        "hi": "रिडंडेंसी (अतिरिक्त जांच बिट्स)"
+      },
+      {
+        "en": "Error Detection (E vs E') & FEC Correction",
+        "hi": "एरर डिटेक्शन और FEC करेक्शन"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Lightning Noise Burst",
+        "en": "A brief electrical interference during wireless transmission often flips several consecutive bits—a Burst Error.",
+        "hi": "बिजली या शोर के कारण लगातार कई बिट्स का बदलना बर्स्ट एरर कहलाता है।"
+      }
+    ],
+    "mermaidDiagram": "flowchart LR\n  D[k-bit Data] --> ENC[Encoder / E = f Data]\n  ENC --> CW[n-bit Codeword]\n  CW -->|Channel| DEC[Receiver Decoder]\n  DEC --> OK[No Error / Corrected Data]\n  DEC --> ERR[Uncorrectable Error]",
+    "numericalExample": {
+      "applicable": true,
+      "problemEn": "If sent data is 101110110 and received data is 110100100, identify the error type and burst length.",
+      "problemHi": "यदि भेजा गया डेटा 101110110 है और प्राप्त डेटा 110100100 है, तो एरर का प्रकार और बर्स्ट लंबाई बताएं।",
+      "solutionSteps": [
+        "Compare bit positions (1 to 9): 1(same), 2(diff), 3(diff), 4(same), 5(diff), 6(same), 7(same), 8(diff), 9(same)",
+        "First corrupted bit = position 2; Last corrupted bit = position 8",
+        "Length of Burst Error = (8 - 2) + 1 = 7 bits (even though bits 4, 6, 7 were not corrupted)"
+      ]
+    },
+    "shortQuestions": [
+      {
+        "question": "How is the length of a burst error measured?",
+        "answerEn": "From the first corrupted bit to the last corrupted bit, inclusive (even if some bits in between are not corrupted).",
+        "answerHi": "पहले खराब बिट से लेकर अंतिम खराब बिट तक, भले ही बीच के कुछ बिट्स सही हों।"
+      },
+      {
+        "question": "What is Redundancy in data link layer?",
+        "answerEn": "Adding extra bits to original data so the receiver can verify data integrity or reconstruct corrupted data.",
+        "answerHi": "मूल डेटा में अतिरिक्त बिट्स जोड़ना ताकि रिसीवर डेटा की जांच या सुधार कर सके।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the three types of transmission errors and differentiate between Error Detection and Error Correction (FEC).",
+        "answerEn": "1. Single-bit error: only 1 bit flips. 2. Multiple-bit error: 2+ non-consecutive bits flip. 3. Burst error: 2+ consecutive bits flip (measured from first to last corrupted bit). Error Detection appends check bits E=f(Data) so the receiver compares E'=f(Data) to see if an error occurred. Error Correction (FEC) uses an encoder to build an n-bit codeword so the receiver's FEC decoder can reconstruct correctable errors without retransmission.",
+        "answerHi": "एरर तीन प्रकार के हैं: सिंगल-बिट (1 बिट खराब), मल्टीपल-बिट (गैर-लगातार कई बिट) और बर्स्ट एरर (लगातार 2+ बिट)। एरर डिटेक्शन में E व E' की तुलना कर गलती पकड़ी जाती है, जबकि एरर करेक्शन (FEC) में कोडवर्ड की मदद से रिसीवर खुद गलती सुधार लेता है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "In a burst error, the length is measured from:",
+        "options": [
+          "First bit of packet to last bit",
+          "First corrupted bit to last corrupted bit",
+          "Only consecutive 0s",
+          "Only parity bits"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Burst error length spans from the first corrupted bit to the last corrupted bit.",
+        "explanationHi": "बर्स्ट एरर की लंबाई पहले खराब बिट से अंतिम खराब बिट तक मापी जाती है।"
+      },
+      {
+        "question": "Which process adds extra bits purely to verify data integrity?",
+        "options": [
+          "Compression",
+          "Redundancy",
+          "Multiplexing",
+          "Routing"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Redundancy adds extra bits for error detection/correction.",
+        "explanationHi": "रिडंडेंसी डेटा की जांच के लिए अतिरिक्त बिट्स जोड़ती है।"
+      }
+    ]
+  }
+}

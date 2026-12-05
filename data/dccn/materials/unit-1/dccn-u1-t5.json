@@ -1,0 +1,91 @@
+{
+  "unitId": "unit-1",
+  "unitNumber": 1,
+  "topicId": "dccn-u1-t5",
+  "topicCode": "1.5",
+  "topicTitle": "Fundamentals, Need & Applications of Computer Network, Network Architecture (Peer-to-Peer vs Client-Server)",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:50:00+00:00",
+  "updatedAt": "2026-12-05T07:50:00+00:00",
+  "content": {
+    "definitionEn": "A Computer Network is a collection of interconnected computing devices that communicate and share resources (data, hardware, and software) with each other. Network architectures are mainly Peer-to-Peer (P2P), where all nodes have equal status without a dedicated server, and Client-Server, where dedicated servers provide resources/services to client computers.",
+    "definitionHi": "कंप्यूटर नेटवर्क आपस में जुड़े हुए कंप्यूटिंग डिवाइसों का एक समूह है जो डेटा, हार्डवेयर और सॉफ्टवेयर संसाधनों को साझा करते हैं। इसके मुख्य आर्किटेक्चर पीयर-टू-पीयर (P2P, जहाँ सभी कंप्यूटर बराबर होते हैं) और क्लाइंट-सर्वर (जहाँ सर्वर क्लाइंट्स को सेवाएं देता है) हैं।",
+    "explanationEn": "Need for Computer Network:\n• Enable data communication between systems.\n• Facilitate resource sharing (printers, files, internet connection).\n• Allow centralized data management and remote access.\n\nApplications of Computer Network:\n• Business Communication: E-mail, video conferencing, online collaboration tools.\n• Education: Online learning platforms, e-libraries.\n• Banking and E-Commerce: Online transactions, ATMs, secure payment gateways.\n\nNetwork Architecture:\n1. Peer-to-Peer (P2P) Network:\n   • Each computer (peer) has equal status and responsibility.\n   • Every computer acts as both client (requesting resource) and server (providing resource) without centralized control.\n   • No dedicated server and no need for specialized server hardware/software.\n2. Client-Server Network:\n   • One or more dedicated computers (servers) provide resources or services to other computers (clients) on the network.",
+    "explanationHi": "कंप्यूटर नेटवर्क की आवश्यकता:\n• सिस्टम के बीच डेटा कम्युनिकेशन संभव बनाना।\n• प्रिंटर, फाइल और इंटरनेट जैसे संसाधनों को साझा करना।\n• केंद्रीकृत (centralized) डेटा प्रबंधन और रिमोट एक्सेस की सुविधा देना।\n\nकंप्यूटर नेटवर्क के अनुप्रयोग:\n• बिज़नेस: ई-मेल, वीडियो कॉन्फ्रेंसिंग, ऑनलाइन सहयोग।\n• शिक्षा: ऑनलाइन लर्निंग प्लेटफॉर्म, ई-लाइब्रेरी।\n• बैंकिंग और ई-कॉमर्स: ऑनलाइन लेनदेन, ATM और सुरक्षित पेमेंट गेटवे।\n\nनेटवर्क आर्किटेक्चर:\n1. पीयर-टू-पीयर (P2P): सभी नोड्स बराबर होते हैं। प्रत्येक कंप्यूटर क्लाइंट और सर्वर दोनों की तरह काम करता है। इसमें किसी अलग समर्पित सर्वर की आवश्यकता नहीं होती।\n2. क्लाइंट-सर्वर: एक या अधिक शक्तिशाली सर्वर नेटवर्क पर जुड़े क्लाइंट कंप्यूटरों को संसाधन और सेवाएं प्रदान करते हैं।",
+    "keyConcepts": [
+      {
+        "en": "Resource Sharing & Centralized Management",
+        "hi": "संसाधन साझाकरण और केंद्रीकृत प्रबंधन"
+      },
+      {
+        "en": "Peer-to-Peer (P2P): Equal Nodes, No Dedicated Server",
+        "hi": "पीयर-टू-पीयर (P2P): बराबर नोड्स, कोई अलग सर्वर नहीं"
+      },
+      {
+        "en": "Client-Server: Dedicated Server Serving Clients",
+        "hi": "क्लाइंट-सर्वर: क्लाइंट्स को सेवा देने वाला सर्वर"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Office Printer Sharing (P2P) vs Web Banking (Client-Server)",
+        "en": "Sharing files between 3 laptops directly is P2P; logging into your bank's website from your phone is Client-Server.",
+        "hi": "3 लैपटॉप के बीच सीधे फाइल शेयर करना P2P है; बैंक की वेबसाइट से जुड़ना क्लाइंट-सर्वर है।"
+      }
+    ],
+    "mermaidDiagram": "flowchart TD\n  subgraph P2P[Peer-to-Peer]\n    P1[Peer 1] <--> P2[Peer 2]\n    P2 <--> P3[Peer 3]\n    P3 <--> P1\n  end\n  subgraph CS[Client-Server]\n    SV[Central Server] --> C1[Client 1]\n    SV --> C2[Client 2]\n    SV --> C3[Client 3]\n  end",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "List three applications of computer networks.",
+        "answerEn": "Business communication (email/video conferencing), Education (e-libraries/online learning), and Banking/E-commerce (ATMs/online payments).",
+        "answerHi": "बिज़नेस कम्युनिकेशन, शिक्षा (ई-लाइब्रेरी) और बैंकिंग/ई-कॉमर्स (ATM व ऑनलाइन पेमेंट)।"
+      },
+      {
+        "question": "What is a Peer-to-Peer (P2P) network?",
+        "answerEn": "A network where all computers have equal status and act as both client and server without a dedicated central server.",
+        "answerHi": "ऐसा नेटवर्क जहाँ सभी कंप्यूटर बराबर होते हैं और बिना किसी अलग सर्वर के क्लाइंट व सर्वर दोनों की तरह काम करते हैं।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Compare Peer-to-Peer (P2P) and Client-Server network architectures and state the need for computer networks.",
+        "answerEn": "Computer networks enable data communication, resource sharing (printers, files, internet), and centralized management. In P2P architecture, all nodes are equal, act as both client and server, and require no dedicated server hardware/software. In Client-Server architecture, dedicated servers manage and provide services/resources to multiple client devices.",
+        "answerHi": "कंप्यूटर नेटवर्क डेटा संचार, संसाधन साझाकरण और केंद्रीकृत प्रबंधन के लिए आवश्यक हैं। P2P में सभी कंप्यूटर बराबर होते हैं और कोई समर्पित सर्वर नहीं होता, जबकि क्लाइंट-सर्वर में एक केंद्रीय सर्वर सभी क्लाइंट्स को डेटा और सेवाएं प्रदान करता है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "In which network architecture does every node act as both client and server?",
+        "options": [
+          "Client-Server",
+          "Peer-to-Peer (P2P)",
+          "Mainframe",
+          "Star-only"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "In P2P networks, all nodes have equal status and act as both client and server.",
+        "explanationHi": "P2P नेटवर्क में सभी नोड्स क्लाइंट और सर्वर दोनों की तरह काम करते हैं।"
+      },
+      {
+        "question": "Which is NOT an advantage of a computer network?",
+        "options": [
+          "Resource sharing",
+          "Centralized data management",
+          "Remote access",
+          "Eliminating the need for protocols"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "Networks still require protocols to communicate.",
+        "explanationHi": "नेटवर्क को कम्युनिकेशन के लिए प्रोटोकॉल की आवश्यकता होती ही है।"
+      }
+    ]
+  }
+}

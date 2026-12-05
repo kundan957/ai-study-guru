@@ -1,0 +1,91 @@
+{
+  "unitId": "unit-3",
+  "unitNumber": 3,
+  "topicId": "dccn-u3-t3",
+  "topicCode": "3.3",
+  "topicTitle": "IPv6 (128-Bit Hexadecimal, Advantages, IPv4 vs IPv6 Comparison) & Tunneling in IPv6",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:55:00+00:00",
+  "updatedAt": "2026-12-05T07:55:00+00:00",
+  "content": {
+    "definitionEn": "IPv6 (Internet Protocol version 6) is the newest 128-bit IP version designed to replace 32-bit IPv4. Written as 8 groups of 16-bit hexadecimal numbers separated by colons, it offers ~340 undecillion addresses, built-in IPsec security, automatic address configuration, and no need for NAT. Tunneling encapsulates IPv6 packets inside IPv4 (or vice versa) to cross incompatible networks.",
+    "definitionHi": "IPv6 (इंटरनेट प्रोटोकॉल वर्ज़न 6) 128-बिट का नवीनतम प्रोटोकॉल है जिसे 32-बिट IPv4 की जगह लेने के लिए बनाया गया है। यह हेक्साडेसिमल (8 × 16 बिट्स) में लिखा जाता है, लगभग 340 अनडेसिलियन पते, अंतर्निहित सुरक्षा (IPsec) और ऑटो-कॉन्फ़िगरेशन देता है। टनलिंग से IPv6 पैकेट को IPv4 नेटवर्क के अंदर से गुजारा जाता है।",
+    "explanationEn": "IPv6 Structure:\n• 128 bits = 8 blocks of 16 bits in Hexadecimal (e.g., `2001:0DC8:E004:0001:0000:0000:0000:F00A`).\n• Advantages: New simpler header format, large address space, efficient routing, built-in security (IPsec). (Drawbacks: harder to remember, transition takes time, some old machines must be replaced).\n\nIPv4 vs IPv6 Comparison:\n• Size: 32-bit (Dotted Decimal `192.168.1.1`) vs 128-bit (Hexadecimal).\n• Address Space: ~4.3 billion vs ~340 undecillion.\n• NAT: Required in IPv4 vs NOT needed in IPv6.\n• IPsec Support: Optional vs Built-in.\n• Autoconfiguration: Manual or DHCP vs Automatic address configuration.\n• Header Complexity: Complex vs Simple.\n\nTunneling in IPv6:\n• When IPv6 data must pass through an IPv4 network (or IPv4 over IPv6), the packet is encapsulated inside an IPv4 header (Protocol 41) to travel through the tunnel.\n• IPv6 has NO router-to-router fragmentation, whereas IPv4 does fragmentation in the tunnel.",
+    "explanationHi": "IPv6 की विशेषताएँ:\n• 128 बिट्स (16-16 बिट्स के 8 हेक्साडेसिमल ब्लॉक)।\n• लाभ: नया सरल हेडर, विशाल एड्रेस स्पेस (~340 अनडेसिलियन), तेज़ राउटिंग और बिल्ट-इन IPsec सुरक्षा।\n\nIPv4 बनाम IPv6:\n• आकार: 32-बिट (डॉटेड डेसिमल) बनाम 128-बिट (हेक्साडेसिमल)।\n• NAT: IPv4 में ज़रूरी, IPv6 में ज़रूरत नहीं।\n• IPsec: IPv4 में वैकल्पिक, IPv6 में बिल्ट-इन।\n• हेडर: IPv4 जटिल, IPv6 सरल।\n\nटनलिंग (Tunneling):\n• जब डेटा सीधे फॉरवर्ड नहीं हो सकता, तो IPv6 पैकेट को IPv4 के अंदर (Protocol 41) लपेटकर टनल से भेजा जाता है। IPv6 में राउटर-टू-राउटर फ्रैगमेंटेशन नहीं होता।",
+    "keyConcepts": [
+      {
+        "en": "128-Bit Hexadecimal (8 × 16-bit blocks)",
+        "hi": "128-बिट हेक्साडेसिमल (8 × 16-बिट ब्लॉक)"
+      },
+      {
+        "en": "IPv4 (32-bit, NAT, Complex) vs IPv6 (128-bit, No NAT, Simple)",
+        "hi": "IPv4 बनाम IPv6 तुलना"
+      },
+      {
+        "en": "Tunneling: Encapsulating IPv6 inside IPv4 (Protocol 41)",
+        "hi": "टनलिंग: IPv4 के अंदर IPv6 भेजना"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "6to4 Tunneling",
+        "en": "An ISP still running IPv4 core routers wraps IPv6 traffic inside IPv4 packets (Protocol 41) until it reaches an IPv6 destination network.",
+        "hi": "पुराने IPv4 राउटर नेटवर्क से गुज़रने के लिए IPv6 पैकेट को IPv4 में बंद करके टनल किया जाता है।"
+      }
+    ],
+    "mermaidDiagram": "flowchart LR\n  V6A[IPv6 Network] --> T1[Tunnel Entry: Wrap IPv6 in IPv4]\n  T1 -->|IPv4 Core Network| T2[Tunnel Exit: Unwrap IPv6]\n  T2 --> V6B[IPv6 Network]",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "Why is NAT not needed in IPv6?",
+        "answerEn": "Because IPv6 has a massive 128-bit address space (~340 undecillion addresses), eliminating address shortage.",
+        "answerHi": "क्योंकि IPv6 में 128-बिट का विशाल एड्रेस स्पेस (~340 अनडेसिलियन पते) है।"
+      },
+      {
+        "question": "What is Tunneling in IPv6?",
+        "answerEn": "Encapsulating IPv6 packets inside IPv4 packets (Protocol 41) so they can travel across an IPv4 network.",
+        "answerHi": "IPv4 नेटवर्क से गुज़रने के लिए IPv6 पैकेट को IPv4 के अंदर लपेटकर भेजना।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Compare IPv4 and IPv6 in detail and explain Tunneling.",
+        "answerEn": "IPv4 is 32-bit dotted decimal (~4.3 billion addresses), requires NAT, has optional IPsec, manual/DHCP config, and a complex header. IPv6 is 128-bit hexadecimal (~340 undecillion addresses), needs no NAT, has built-in IPsec, automatic configuration, and a simple header. Tunneling lets IPv6 packets cross IPv4 networks by encapsulating them inside IPv4 headers (Protocol 41).",
+        "answerHi": "IPv4 32-बिट (4.3 बिलियन पते, NAT ज़रूरी, जटिल हेडर) है, जबकि IPv6 128-बिट हेक्साडेसिमल (~340 अनडेसिलियन पते, बिना NAT, बिल्ट-इन IPsec, सरल हेडर) है। टनलिंग से IPv6 पैकेट को IPv4 हेडर में रखकर पुराने नेटवर्क से भेजा जाता है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "How many bits are in an IPv6 address?",
+        "options": [
+          "32 bits",
+          "64 bits",
+          "128 bits",
+          "256 bits"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "IPv6 uses 128-bit addresses (8 groups of 16 bits).",
+        "explanationHi": "IPv6 एड्रेस 128 बिट्स का होता है।"
+      },
+      {
+        "question": "In IPv6 vs IPv4, which feature is built-in by default in IPv6?",
+        "options": [
+          "NAT",
+          "IPsec security",
+          "Complex header",
+          "Broadcast"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "IPsec security is built-in in IPv6 (optional in IPv4).",
+        "explanationHi": "IPv6 में IPsec सुरक्षा बिल्ट-इन होती है।"
+      }
+    ]
+  }
+}

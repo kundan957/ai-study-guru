@@ -1,0 +1,91 @@
+{
+  "unitId": "unit-1",
+  "unitNumber": 1,
+  "topicId": "dccn-u1-t4",
+  "topicCode": "1.4",
+  "topicTitle": "Analog and Digital Signal Transmission, Conversion Process (ADC: Sampling, Quantization, Encoding & DAC)",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:50:00+00:00",
+  "updatedAt": "2026-12-05T07:50:00+00:00",
+  "content": {
+    "definitionEn": "An Analog Signal is a continuous signal that varies smoothly over time and takes infinite values within a range. A Digital Signal is a discrete signal representing data using binary values (0s and 1s). Analog-to-Digital Conversion (ADC) converts continuous analog signals into discrete digital signals via Sampling, Quantization, and Encoding, while DAC converts binary data back to analog.",
+    "definitionHi": "एनालॉग सिग्नल एक निरंतर (continuous) सिग्नल है जो समय के साथ लगातार बदलता है। डिजिटल सिग्नल एक असतत (discrete) सिग्नल है जो बाइनरी मान (0 और 1) का उपयोग करता है। ADC (एनालॉग-टू-डिजिटल) सैंपलिंग, क्वांटाइज़ेशन और एनकोडिंग द्वारा एनालॉग को डिजिटल में बदलता है, जबकि DAC डिजिटल को वापस एनालॉग में बदलता है।",
+    "explanationEn": "Analog Signal:\n• Continuous in time and amplitude.\n• Susceptible to noise and distortion.\n• Used in traditional radio, TV broadcasting, and human voice over traditional telephone lines.\n\nDigital Signal:\n• Discrete in time and amplitude (0s and 1s).\n• More reliable and less affected by noise.\n• Easier to store, process, and transmit (used in computer networks and digital mobile communication).\n\nConversion Process:\n1. Analog-to-Digital Conversion (ADC) steps:\n   a) Sampling: Measuring the amplitude of the analog signal at regular time intervals.\n   b) Quantization: Approximating each sampled value to the nearest fixed level.\n   c) Encoding: Representing quantized values as binary digits (0s and 1s).\n   Example: Voice recording on a smartphone—microphone captures analog sound and converts it into a digital file.\n2. Digital-to-Analog Conversion (DAC):\n   Converts digital binary data back into analog form. Example: When playing a digital audio file, the DAC inside your device converts binary data into an analog sound signal for your speaker or headphones.",
+    "explanationHi": "एनालॉग सिग्नल:\n• समय और आयाम (amplitude) दोनों में निरंतर होता है।\n• शोर (noise) और विकृति (distortion) से जल्दी प्रभावित होता है।\n• उदाहरण: पारंपरिक रेडियो, टीवी और टेलीफोन लाइन पर मानवीय आवाज़।\n\nडिजिटल सिग्नल:\n• समय और आयाम में असतत (discrete) होता है (0 और 1)।\n• अधिक विश्वसनीय और शोर से कम प्रभावित होता है।\n• स्टोर, प्रोसेस और ट्रांसमिट करना आसान है।\n\nरूपांतरण प्रक्रिया (Conversion Process):\n1. एनालॉग-टू-डिजिटल (ADC) के चरण:\n   a) सैंपलिंग (Sampling): नियमित समय अंतराल पर सिग्नल के आयाम को मापना।\n   b) क्वांटाइज़ेशन (Quantization): प्रत्येक सैंपल को निकटतम निश्चित स्तर (fixed level) पर लाना।\n   c) एनकोडिंग (Encoding): क्वांटाइज़्ड मान को बाइनरी बिट्स (0 और 1) में बदलना।\n   उदाहरण: स्मार्टफोन में माइक द्वारा आवाज़ रिकॉर्ड करना।\n2. डिजिटल-टू-एनालॉग (DAC): बाइनरी डेटा को वापस एनालॉग सिग्नल में बदलना। उदाहरण: स्पीकर या हेडफोन पर डिजिटल गाना सुनते समय DAC बाइनरी को ध्वनि तरंगों में बदलता है।",
+    "keyConcepts": [
+      {
+        "en": "Analog (Continuous) vs Digital (Discrete 0/1)",
+        "hi": "एनालॉग (निरंतर) बनाम डिजिटल (असतत 0/1)"
+      },
+      {
+        "en": "ADC: Sampling → Quantization → Encoding",
+        "hi": "ADC: सैंपलिंग → क्वांटाइज़ेशन → एनकोडिंग"
+      },
+      {
+        "en": "DAC: Binary Data → Analog Sound/Signal",
+        "hi": "DAC: बाइनरी डेटा → एनालॉग सिग्नल"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Smartphone Mic & Speaker",
+        "en": "Microphone performs ADC to save your voice as an MP3/digital file; Speaker uses DAC to play it back as analog sound waves.",
+        "hi": "माइक ADC करके आवाज़ को डिजिटल फाइल बनाता है, और स्पीकर DAC करके वापस ध्वनि तरंगों में बदलता है।"
+      }
+    ],
+    "mermaidDiagram": "flowchart LR\n  A[Analog Signal] --> S[1. Sampling]\n  S --> Q[2. Quantization]\n  Q --> E[3. Encoding]\n  E --> D[Digital Signal 0s & 1s]\n  D -->|DAC| A2[Analog Output for Speaker]",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What are the three steps of Analog-to-Digital Conversion (ADC)?",
+        "answerEn": "Sampling, Quantization, and Encoding.",
+        "answerHi": "सैंपलिंग, क्वांटाइज़ेशन और एनकोडिंग।"
+      },
+      {
+        "question": "Why are digital signals preferred over analog signals in computer networks?",
+        "answerEn": "Digital signals are more reliable, less affected by noise, and easier to store, process, and transmit.",
+        "answerHi": "डिजिटल सिग्नल अधिक विश्वसनीय होते हैं, शोर से कम प्रभावित होते हैं और इन्हें स्टोर व प्रोसेस करना आसान होता है।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Compare Analog and Digital signals and explain the ADC and DAC conversion processes with real-world examples.",
+        "answerEn": "Analog signals are continuous in time and amplitude (e.g., human voice, traditional radio) and susceptible to noise. Digital signals are discrete (0s and 1s), noise-resistant, and easy to process. ADC converts analog to digital via: (a) Sampling (measuring amplitude at regular intervals), (b) Quantization (rounding to nearest fixed level), (c) Encoding (converting to binary). Example: smartphone mic recording voice. DAC reverses this by converting binary audio files back into analog waves for speakers/headphones.",
+        "answerHi": "एनालॉग सिग्नल निरंतर होते हैं और शोर से प्रभावित होते हैं, जबकि डिजिटल सिग्नल (0 और 1) विश्वसनीय और प्रोसेस करने में आसान होते हैं। ADC के तीन चरण हैं: सैंपलिंग, क्वांटाइज़ेशन और एनकोडिंग (उदाहरण: माइक से वॉइस रिकॉर्डिंग)। DAC बाइनरी डेटा को वापस एनालॉग सिग्नल में बदलता है (उदाहरण: स्पीकर पर गाना बजना)।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which step of ADC approximates each sampled value to the nearest fixed level?",
+        "options": [
+          "Sampling",
+          "Quantization",
+          "Encoding",
+          "Modulation"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Quantization rounds each sampled amplitude to the nearest fixed discrete level.",
+        "explanationHi": "क्वांटाइज़ेशन प्रत्येक सैंपल मान को निकटतम निश्चित स्तर पर लाता है।"
+      },
+      {
+        "question": "Which device converts binary audio data back to analog sound for headphones?",
+        "options": [
+          "ADC",
+          "DAC",
+          "Router",
+          "Repeater"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "A Digital-to-Analog Converter (DAC) converts binary audio back to analog sound waves.",
+        "explanationHi": "DAC बाइनरी ऑडियो को वापस एनालॉग ध्वनि तरंगों में बदलता है।"
+      }
+    ]
+  }
+}

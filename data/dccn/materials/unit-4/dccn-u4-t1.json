@@ -1,0 +1,91 @@
+{
+  "unitId": "unit-4",
+  "unitNumber": 4,
+  "topicId": "dccn-u4-t1",
+  "topicCode": "4.1",
+  "topicTitle": "Process-to-Process Delivery: Client/Server Paradigm, Multiplexing & Demultiplexing",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:55:00+00:00",
+  "updatedAt": "2026-12-05T07:55:00+00:00",
+  "content": {
+    "definitionEn": "The Transport Layer provides Process-to-Process delivery using the Client/Server paradigm (active Client requests service; passive Server responds). To send data from multiple applications over one network link, it performs Multiplexing at the sender and Demultiplexing at the receiver.",
+    "definitionHi": "ट्रांसपोर्ट लेयर प्रोसेस-टू-प्रोसेस डिलीवरी प्रदान करती है, जिसमें क्लाइंट/सर्वर मॉडल (सक्रिय क्लाइंट रिक्वेस्ट करता है और निष्क्रिय सर्वर जवाब देता है) उपयोग होता है। कई ऐप्स का डेटा एक लिंक पर भेजने के लिए सेंडर पर मल्टीप्लेक्सिंग और रिसीवर पर डीमल्टीप्लेक्सिंग होती है।",
+    "explanationEn": "1. Client/Server Paradigm:\n• A communication model where one process (Client) requests services and another (Server) provides those services.\n• Client: Active process initiating the request (e.g., 'Please get the emails').\n• Server: Passive process waiting for requests, then responding ('Here are your emails').\n• Follows a Request-Response pattern.\n\n2. Multiplexing (at Sender):\n• Combining data from multiple applications/processes (e.g., web browser, email, and game) into a single stream before sending onto the network communication channel.\n\n3. Demultiplexing (at Receiver):\n• Receiving one combined data stream from the channel, checking headers/ports, and breaking it into separate parts so each application/device gets only its own message.",
+    "explanationHi": "1. क्लाइंट/सर्वर पैराडाइम:\n• क्लाइंट (सक्रिय प्रोसेस) सेवा का अनुरोध करता है और सर्वर (निष्क्रिय प्रोसेस, जो इंतज़ार करता है) सेवा प्रदान करता है (Request-Response पैटर्न)।\n\n2. मल्टीप्लेक्सिंग (Multiplexing):\n• एक ही PC में चल रहे कई ऐप्स (वेब ब्राउज़र, ईमेल, गेम) के अलग-अलग डेटा को मिलाकर एक सिंगल स्ट्रीम में नेटवर्क पर भेजना।\n\n3. डीमल्टीप्लेक्सिंग (Demultiplexing):\n• रिसीवर पर उस मिली हुई स्ट्रीम को वापस अलग-अलग हिस्सों में तोड़कर प्रत्येक सही ऐप/प्रोसेस तक उसका डेटा पहुँचाना।",
+    "keyConcepts": [
+      {
+        "en": "Client (Active) & Server (Passive) Request-Response",
+        "hi": "क्लाइंट (सक्रिय) और सर्वर (निष्क्रिय) रिक्वेस्ट-रिस्पॉन्स"
+      },
+      {
+        "en": "Multiplexing: Many Processes -> One Channel",
+        "hi": "मल्टीप्लेक्सिंग: कई प्रोसेस -> एक चैनल"
+      },
+      {
+        "en": "Demultiplexing: One Channel -> Correct Processes",
+        "hi": "डीमल्टीप्लेक्सिंग: एक चैनल -> सही प्रोसेस"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Browser + Email + Game Together",
+        "en": "Your PC sends browser, email, and online game traffic together over one Wi-Fi link (Multiplexing) and separates incoming packets back to each app (Demultiplexing).",
+        "hi": "आपका PC ब्राउज़र, ईमेल और गेम का डेटा एक साथ भेजता है (मल्टीप्लेक्सिंग) और आने पर सबको अलग-अलग ऐप में बांटता है (डीमल्टीप्लेक्सिंग)।"
+      }
+    ],
+    "mermaidDiagram": "flowchart LR\n  A1[Web Browser] --> MUX[Multiplexer]\n  A2[Email App] --> MUX\n  A3[Game] --> MUX\n  MUX -->|Single Channel| DEMUX[Demultiplexer]\n  DEMUX --> B1[Browser]\n  DEMUX --> B2[Email]\n  DEMUX --> B3[Game]",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "Distinguish between Client and Server processes.",
+        "answerEn": "Client is the active process that initiates requests; Server is the passive process that waits for requests and provides services.",
+        "answerHi": "क्लाइंट सक्रिय प्रोसेस है जो रिक्वेस्ट शुरू करता है; सर्वर निष्क्रिय प्रोसेस है जो रिक्वेस्ट का इंतज़ार कर सेवा देता है।"
+      },
+      {
+        "question": "Define Multiplexing and Demultiplexing.",
+        "answerEn": "Multiplexing combines data from multiple processes into one stream; Demultiplexing splits the received stream back to each respective process.",
+        "answerHi": "मल्टीप्लेक्सिंग कई प्रोसेस के डेटा को एक स्ट्रीम में जोड़ती है, और डीमल्टीप्लेक्सिंग उसे वापस अलग-अलग प्रोसेस में बांटती है।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain Process-to-Process delivery using the Client/Server paradigm, Multiplexing, and Demultiplexing.",
+        "answerEn": "Transport layer delivers data to specific processes. In the Client/Server paradigm, an active Client sends requests and a passive Server waits and responds. Multiplexing gathers data from multiple local applications (browser, email, game) into one communication channel. Demultiplexing at the receiver inspects headers and delivers each segment to its exact destination process.",
+        "answerHi": "ट्रांसपोर्ट लेयर क्लाइंट-सर्वर मॉडल (सक्रिय क्लाइंट, निष्क्रिय सर्वर) से प्रोसेस-टू-प्रोसेस डिलीवरी करती है। मल्टीप्लेक्सिंग कई ऐप्स का डेटा एक चैनल में मिलाती है और डीमल्टीप्लेक्सिंग रिसीवर पर प्रत्येक ऐप को उसका सही डेटा देती है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "In the Client/Server paradigm, which process is passive and waits for requests?",
+        "options": [
+          "Client",
+          "Server",
+          "Multiplexer",
+          "Router"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Server is a passive process waiting for incoming client requests.",
+        "explanationHi": "सर्वर निष्क्रिय प्रोसेस है जो क्लाइंट की रिक्वेस्ट का इंतज़ार करता है।"
+      },
+      {
+        "question": "Breaking one combined received stream into separate messages for each app is:",
+        "options": [
+          "Multiplexing",
+          "Demultiplexing",
+          "Encapsulation",
+          "Tunneling"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Demultiplexing delivers each part of the combined stream to its correct application.",
+        "explanationHi": "डीमल्टीप्लेक्सिंग मिली हुई स्ट्रीम को अलग-अलग ऐप्स तक पहुँचाती है।"
+      }
+    ]
+  }
+}

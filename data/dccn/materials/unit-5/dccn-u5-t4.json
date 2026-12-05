@@ -1,0 +1,95 @@
+{
+  "unitId": "unit-5",
+  "unitNumber": 5,
+  "topicId": "dccn-u5-t4",
+  "topicCode": "5.4",
+  "topicTitle": "WWW Architecture, URL Structure, Cookies (Session, Persistent, Third-Party) & HTTP/HTTPS (Persistent vs Non-Persistent, Proxy Server)",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:55:00+00:00",
+  "updatedAt": "2026-12-05T07:55:00+00:00",
+  "content": {
+    "definitionEn": "WWW (World Wide Web) is a system of interlinked hypertext documents accessed via the internet, consisting of three main components: Client (Web Browser), Server (Web Server), and URL/HTTP Protocol. HTTP Transactions can be Non-Persistent (HTTP/1.0, 2 RTTs per object) or Persistent (HTTP/1.1, connection stays open, 1 RTT).",
+    "definitionHi": "WWW इंटरनेट पर जुड़े हुए हाइपरटेक्स्ट दस्तावेजों की प्रणाली है, जिसके तीन मुख्य घटक हैं: क्लाइंट (वेब ब्राउज़र), सर्वर (वेब सर्वर) और URL/HTTP प्रोटोकॉल। HTTP ट्रांजैक्शन नॉन-पर्सिस्टेंट (HTTP/1.0, प्रति ऑब्जेक्ट 2 RTT) या पर्सिस्टेंट (HTTP/1.1, कनेक्शन खुला रहता है) हो सकता है।",
+    "explanationEn": "1. WWW Architecture & Web Browser:\n• Components: Client (Web Browser like Chrome, Mozilla, Safari), Web Server (+ DB), and URL/HTTP.\n• Browser Functions: Sends HTTP request, receives HTML/CSS/JS, displays content, stores small data (cookies, caches).\n\n2. URL (Uniform Resource Locator):\n• Address of a web resource specifying where it is located and how to access it.\n• Example: `https://www.example.com/folder/page.html` -> Protocol (`https`), Hostname (`www.example.com`), Path (`/folder/page.html`).\n\n3. Cookies:\nSmall piece of data stored by the browser on the user's device, sent by the web server.\n• Session Cookies: Temporary, deleted when browser closes.\n• Persistent Cookies: Stored for longer duration (used for login memory or preferences).\n• Third-Party Cookies: Set by another domain (used for ads/tracking).\n\n4. HTTP Transaction & Proxy Server:\n• Steps: Connection -> Request -> Response -> Close.\n• Persistent HTTP (HTTP/1.1): Server leaves connection open after sending response -> less overhead (1 RTT).\n• Non-Persistent HTTP (HTTP/1.0): Requires 2 RTTs per object -> more overhead.\n• Proxy Server: An intermediate server between client and web server that forwards requests/responses, saves user IP/location, and helps with cookies & caching.",
+    "explanationHi": "1. WWW और वेब ब्राउज़र:\n• मुख्य घटक: क्लाइंट (ब्राउज़र), वेब सर्वर और URL/HTTP।\n• ब्राउज़र HTTP रिक्वेस्ट भेजता है, HTML/CSS/JS प्राप्त कर दिखाता है और कुकीज़/कैश स्टोर करता है।\n\n2. URL: संसाधन का पता (`Protocol` + `Hostname` + `Path`)।\n\n3. कुकीज़ (Cookies):\n• सेशन कुकीज़: अस्थायी, ब्राउज़र बंद होने पर मिट जाती हैं।\n• पर्सिस्टेंट कुकीज़: लंबे समय तक लॉगिन/पसंद याद रखती हैं।\n• थर्ड-पार्टी कुकीज़: दूसरे डोमेन (विज्ञापन आदि) द्वारा सेट की जाती हैं।\n\n4. HTTP/1.1 बनाम HTTP/1.0 और प्रॉक्सी सर्वर:\n• पर्सिस्टेंट (HTTP/1.1): रिस्पॉन्स के बाद कनेक्शन खुला रहता है (कम ओवरहेड)।\n• नॉन-पर्सिस्टेंट (HTTP/1.0): हर ऑब्जेक्ट के लिए नया कनेक्शन (2 RTT)।\n• प्रॉक्सी सर्वर: क्लाइंट और वेब सर्वर के बीच मध्यस्थ सर्वर जो कैशिंग और IP सुरक्षा में मदद करता है।",
+    "keyConcepts": [
+      {
+        "en": "WWW: Web Browser + Web Server + URL/HTTP",
+        "hi": "WWW: वेब ब्राउज़र + वेब सर्वर + URL/HTTP"
+      },
+      {
+        "en": "Cookies: Session, Persistent, Third-Party",
+        "hi": "कुकीज़: सेशन, पर्सिस्टेंट, थर्ड-पार्टी"
+      },
+      {
+        "en": "Persistent HTTP/1.1 (1 RTT) vs Non-Persistent HTTP/1.0 (2 RTT)",
+        "hi": "पर्सिस्टेंट (HTTP/1.1) बनाम नॉन-पर्सिस्टेंट (HTTP/1.0)"
+      },
+      {
+        "en": "Proxy Server (Intermediate Caching & Privacy)",
+        "hi": "प्रॉक्सी सर्वर (कैशिंग व गोपनीयता)"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "URL Breakdown",
+        "en": "In https://www.example.com/folder/page.html: https is Protocol, www.example.com is Hostname, and /folder/page.html is Path.",
+        "hi": "https://www.example.com/folder/page.html में https प्रोटोकॉल, www.example.com होस्टनेम और /folder/page.html पाथ है।"
+      }
+    ],
+    "mermaidDiagram": "flowchart LR\n  BR[Web Browser] -->|HTTP Request| PX[Proxy Server]\n  PX -->|Forward| WS[Web Server]\n  WS -->|HTML/CSS/JS + Cookie| PX\n  PX -->|Response| BR",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What are the three parts of a URL?",
+        "answerEn": "Protocol (e.g., https), Hostname (e.g., www.example.com), and Path (e.g., /folder/page.html).",
+        "answerHi": "प्रोटोकॉल, होस्टनेम और पाथ।"
+      },
+      {
+        "question": "Differentiate between Persistent and Non-Persistent HTTP.",
+        "answerEn": "Persistent HTTP (HTTP/1.1) keeps the connection open after sending a response (less overhead). Non-Persistent HTTP (HTTP/1.0) closes and reopens a connection per object (2 RTTs, more overhead).",
+        "answerHi": "पर्सिस्टेंट HTTP/1.1 कनेक्शन खुला रखता है, जबकि नॉन-पर्सिस्टेंट HTTP/1.0 हर ऑब्जेक्ट के लिए 2 RTT लेता है।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain WWW Architecture, Types of Cookies, Persistent vs Non-Persistent HTTP, and Proxy Server.",
+        "answerEn": "WWW connects Clients (web browsers), Web Servers, and URL/HTTP. Cookies store small client-side data: Session (deleted on close), Persistent (long-term login/prefs), and Third-Party (ads). HTTP/1.1 Persistent keeps connections open with less overhead, while HTTP/1.0 Non-Persistent needs 2 RTTs per object. A Proxy Server sits between client and web server to forward requests, protect user IP, and cache responses.",
+        "answerHi": "WWW में ब्राउज़र, वेब सर्वर और URL/HTTP होते हैं। कुकीज़ तीन प्रकार की हैं: सेशन, पर्सिस्टेंट और थर्ड-पार्टी। HTTP/1.1 कनेक्शन खुला रखता है (कम ओवरहेड), जबकि HTTP/1.0 में हर ऑब्जेक्ट पर 2 RTT लगते हैं। प्रॉक्सी सर्वर बीच में रहकर कैशिंग और IP सुरक्षा देता है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which type of cookie is automatically deleted when the browser is closed?",
+        "options": [
+          "Persistent Cookie",
+          "Session Cookie",
+          "Third-Party Cookie",
+          "Super Cookie"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Session cookies are temporary and deleted when the browser closes.",
+        "explanationHi": "सेशन कुकीज़ अस्थायी होती हैं और ब्राउज़र बंद होते ही मिट जाती हैं।"
+      },
+      {
+        "question": "Non-Persistent HTTP (HTTP/1.0) requires how many RTTs per object?",
+        "options": [
+          "1 RTT",
+          "2 RTTs",
+          "3 RTTs",
+          "4 RTTs"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "HTTP/1.0 requires 2 RTTs per object (connection + object).",
+        "explanationHi": "HTTP/1.0 को प्रति ऑब्जेक्ट 2 RTT लगते हैं।"
+      }
+    ]
+  }
+}

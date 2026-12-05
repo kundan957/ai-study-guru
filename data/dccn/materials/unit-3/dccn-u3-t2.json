@@ -1,0 +1,96 @@
+{
+  "unitId": "unit-3",
+  "unitNumber": 3,
+  "topicId": "dccn-u3-t2",
+  "topicCode": "3.2",
+  "topicTitle": "Subnetting, Supernetting and Network Address Translation (NAT: Static, Dynamic, PAT)",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:55:00+00:00",
+  "updatedAt": "2026-12-05T07:55:00+00:00",
+  "content": {
+    "definitionEn": "Subnetting divides a large network into smaller networks by borrowing bits from the host portion for efficient IP management and security. Supernetting is the opposite—combining multiple networks into a single larger network. NAT (Network Address Translation) translates private IP addresses to a public IP (and vice versa) via a router/firewall.",
+    "definitionHi": "सबनेटिंग होस्ट हिस्से से बिट्स उधार लेकर एक बड़े नेटवर्क को छोटे नेटवर्कों में बांटती है। सुपरनेटिंग इसका उल्टा है—कई छोटे नेटवर्कों को मिलाकर एक बड़ा नेटवर्क बनाना। NAT (नेटवर्क एड्रेस ट्रांसलेशन) प्राइवेट IP को पब्लिक IP में बदलता है ताकि इंटरनेट से जुड़ा जा सके।",
+    "explanationEn": "1. Subnetting:\n• Divides a large network into smaller sub-networks (e.g., separating Accounting and Marketing departments).\n• Helps in efficient IP address management and security.\n• Done by borrowing bits from the host part of the IP address.\n\n2. Supernetting:\n• Opposite of subnetting.\n• Combines multiple smaller networks into a single larger network.\n• Example: Combining `192.168.0.0/24` and `192.168.1.0/24` -> `192.168.0.0/23`.\n\n3. Network Address Translation (NAT):\n• Allows private IP addresses to connect to the internet using a public IP.\n• Translates Private IP <-> Public IP.\n• Used in Routers and Firewalls.\n• Types of NAT:\n  - Static NAT\n  - Dynamic NAT\n  - PAT (Port Address Translation)",
+    "explanationHi": "1. सबनेटिंग (Subnetting):\n• बड़े नेटवर्क को छोटे सब-नेटवर्क (जैसे Accounting और Marketing) में बांटना।\n• होस्ट हिस्से से बिट्स उधार लेकर किया जाता है; यह IP प्रबंधन और सुरक्षा बढ़ाता है।\n\n2. सुपरनेटिंग (Supernetting):\n• सबनेटिंग के विपरीत, कई नेटवर्कों को मिलाकर एक बड़ा नेटवर्क बनाना।\n• उदाहरण: `192.168.0.0/24` और `192.168.1.0/24` को मिलाकर `192.168.0.0/23`।\n\n3. NAT (Network Address Translation):\n• राउटर/फ़ायरवॉल में उपयोग होता है; प्राइवेट IP को पब्लिक IP में (और वापस) बदलता है।\n• प्रकार: Static NAT, Dynamic NAT और PAT (Port Address Translation)।",
+    "keyConcepts": [
+      {
+        "en": "Subnetting: Borrow Host Bits to Split Network",
+        "hi": "सबनेटिंग: होस्ट बिट्स उधार लेकर नेटवर्क बांटना"
+      },
+      {
+        "en": "Supernetting: Merge Networks (e.g. /24 + /24 -> /23)",
+        "hi": "सुपरनेटिंग: कई नेटवर्क मिलाकर एक बड़ा नेटवर्क"
+      },
+      {
+        "en": "NAT: Static NAT, Dynamic NAT, PAT",
+        "hi": "NAT: स्टैटिक NAT, डायनामिक NAT, PAT"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Home Wi-Fi Router NAT",
+        "en": "Your phone (192.168.1.5) and laptop (192.168.1.6) share one public IP from your ISP using PAT (Port Address Translation).",
+        "hi": "घर के Wi-Fi राउटर में PAT की मदद से सभी डिवाइस एक ही पब्लिक IP से इंटरनेट चलाते हैं।"
+      }
+    ],
+    "mermaidDiagram": "flowchart LR\n  PRIV[Private IPs 192.168.x.x] --> NAT[Router / Firewall NAT: Static, Dynamic, PAT]\n  NAT --> PUB[Public IP -> Internet]",
+    "numericalExample": {
+      "applicable": true,
+      "problemEn": "Combine two contiguous /24 networks: 192.168.0.0/24 and 192.168.1.0/24 using Supernetting.",
+      "problemHi": "सुपरनेटिंग द्वारा दो नेटवर्क 192.168.0.0/24 और 192.168.1.0/24 को मिलाएं।",
+      "solutionSteps": [
+        "Network 1: 192.168.0.0/24 (256 addresses)",
+        "Network 2: 192.168.1.0/24 (256 addresses)",
+        "Combining 2 contiguous /24 blocks reduces prefix length by 1 bit (24 - 1 = 23)",
+        "Resulting Supernet: 192.168.0.0/23 (512 addresses)"
+      ]
+    },
+    "shortQuestions": [
+      {
+        "question": "How is Subnetting performed?",
+        "answerEn": "By borrowing bits from the host portion of the IP address to create smaller sub-networks.",
+        "answerHi": "IP एड्रेस के होस्ट हिस्से से बिट्स उधार लेकर छोटे सब-नेटवर्क बनाए जाते हैं।"
+      },
+      {
+        "question": "What are the three types of NAT?",
+        "answerEn": "Static NAT, Dynamic NAT, and PAT (Port Address Translation).",
+        "answerHi": "स्टैटिक NAT, डायनामिक NAT और PAT (Port Address Translation)।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain Subnetting, Supernetting, and NAT with examples.",
+        "answerEn": "Subnetting divides a large network into smaller secure networks (e.g., Accounting & Marketing) by borrowing host bits. Supernetting is the opposite—combining multiple networks into one larger block (e.g., 192.168.0.0/24 + 192.168.1.0/24 -> 192.168.0.0/23). NAT translates private IP addresses to public IPs in routers/firewalls using Static NAT, Dynamic NAT, or PAT.",
+        "answerHi": "सबनेटिंग होस्ट बिट्स उधार लेकर बड़े नेटवर्क को छोटे भागों में बांटती है। सुपरनेटिंग कई नेटवर्कों को जोड़ती है (जैसे /24 + /24 = /23)। NAT राउटर/फ़ायरवॉल पर प्राइवेट IP को पब्लिक IP में बदलता है (Static, Dynamic, PAT)।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Combining 192.168.0.0/24 and 192.168.1.0/24 into 192.168.0.0/23 is an example of:",
+        "options": [
+          "Subnetting",
+          "Supernetting",
+          "PAT",
+          "ARP"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Merging multiple smaller networks into one larger block is Supernetting.",
+        "explanationHi": "कई छोटे नेटवर्कों को मिलाकर एक बड़ा नेटवर्क बनाना सुपरनेटिंग है।"
+      },
+      {
+        "question": "Which protocol allows private IPs to access the internet using a public IP?",
+        "options": [
+          "NAT",
+          "DNS",
+          "CRC",
+          "TDMA"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "NAT translates private IP addresses to public IP addresses.",
+        "explanationHi": "NAT प्राइवेट IP को पब्लिक IP में अनुवाद करता है।"
+      }
+    ]
+  }
+}

@@ -2,7 +2,7 @@
 (function () {
   const SUBJECT_REGISTRY = [
     { id: "software-engineering", name: "Software Engineering", nameHi: "सॉफ़्टवेयर इंजीनियरिंग", icon: "📘", desc: "6 Units • 25 Official Topics • Bilingual Notes & Video Lectures", active: true, units: 6 },
-    { id: "dccn", name: "DCCN (Data Communication & Computer Networks)", nameHi: "डेटा कम्युनिकेशन एवं कंप्यूटर नेटवर्क", icon: "🌐", desc: "OSI Model, TCP/IP, Routing & Network Protocols", active: false, templates: ["OSI 7-Layer Model", "TCP/IP Stack", "TCP 3-Way Handshake"] },
+    { id: "dccn", name: "DCCN (Data Communication & Computer Networks)", nameHi: "डेटा कम्युनिकेशन एवं कंप्यूटर नेटवर्क", icon: "🌐", desc: "5 Units • 25 Topics • Handwritten PDF Notes, Diagrams & Video Lectures", active: true, units: 5 },
     { id: "data-science", name: "Data Science", nameHi: "डेटा साइंस", icon: "📊", desc: "Data Analysis, Visualization & Statistical Modeling", active: false, templates: ["Data Pipeline", "EDA Workflow", "Hypothesis Testing"] },
     { id: "iot", name: "IoT (Internet of Things)", nameHi: "इंटरनेट ऑफ़ थिंग्स", icon: "📡", desc: "Sensors, Microcontrollers, MQTT & Cloud Gateways", active: false, templates: ["Sensor-Gateway-Cloud Architecture", "MQTT Pub-Sub", "IoT Protocol Stack"] },
     { id: "ai", name: "Artificial Intelligence", nameHi: "आर्टिफिशियल इंटेलिजेंस", icon: "🤖", desc: "Intelligent Agents, Search Algorithms & Knowledge Representation", active: false, templates: ["Intelligent Agent", "BFS/DFS Search Tree", "Knowledge Base"] },
@@ -207,6 +207,9 @@
     const key = `${material.unitId}/${material.topicId}`;
     if (VERIFIED_DIAGRAMS[key]) {
       return VERIFIED_DIAGRAMS[key];
+    }
+    if (window.AIStudyGuruDCCNDiagrams?.[key]) {
+      return window.AIStudyGuruDCCNDiagrams[key];
     }
     const c = material.content || {};
     if (Array.isArray(c.diagramComponents) && c.diagramComponents.length > 0) {

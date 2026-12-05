@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ai-study-guru
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    envVars:
+      - key: FORCE_HTTPS
+        value: "1"

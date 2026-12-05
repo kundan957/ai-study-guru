@@ -1,0 +1,87 @@
+{
+  "unitId": "unit-4",
+  "unitNumber": 4,
+  "topicId": "dccn-u4-t2",
+  "topicCode": "4.2",
+  "topicTitle": "Connection-Oriented vs Connectionless Service and Reliable vs Unreliable Service",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:55:00+00:00",
+  "updatedAt": "2026-12-05T07:55:00+00:00",
+  "content": {
+    "definitionEn": "Transport Layer offers Connection-Oriented service (like telephone system—all packets follow the same path, reliable, e.g., TCP) and Connectionless service (like postal system—packets take different paths, faster, less reliable, e.g., UDP). Reliable service guarantees delivery using ACKs and retransmission, while Unreliable service does not retransmit.",
+    "definitionHi": "ट्रांसपोर्ट लेयर दो सेवाएं देती है: कनेक्शन-ओरिएंटेड (टेलीफोन जैसा, एक ही रास्ता, विश्वसनीय—TCP) और कनेक्शनलेस (डाक व्यवस्था जैसा, अलग रास्ते, तेज़—UDP)। विश्वसनीय सेवा ACK और री-ट्रांसमिशन से डेटा पहुँचाती है, जबकि अविश्वसनीय सेवा में ACK नहीं होता।",
+    "explanationEn": "Connection-Oriented (TCP) vs Connectionless (UDP):\n• Analogy: Telephone system vs Postal system.\n• Path: All packets follow the same path vs Packets do not follow the same path.\n• Bandwidth & Speed: High bandwidth required, comparatively slower vs Low bandwidth, faster.\n• Suitability: Long and steady communication vs Bursty communication.\n• Implementation & Congestion: Circuit-switching style, congestion not possible vs Packet switching, congestion possible.\n• Reliability: More reliable vs Comparatively less reliable.\n\nReliable vs Unreliable Service:\n• Unreliable (e.g., UDP): Detects errors in header/data and drops/does not process corrupted packets (does NOT use ACK; another process may handle fixing).\n• Reliable (e.g., TCP): Ensures all data reaches the destination correctly; lost or damaged packets are retransmitted using Acknowledgments (ACK/NACK).",
+    "explanationHi": "कनेक्शन-ओरिएंटेड (TCP) बनाम कनेक्शनलेस (UDP):\n• उदाहरण: टेलीफोन प्रणाली बनाम डाक व्यवस्था।\n• रास्ता: सभी पैकेट एक ही रास्ते से जाते हैं बनाम पैकेट अलग-अलग रास्ते ले सकते हैं।\n• गति और बैंडविड्थ: अधिक बैंडविड्थ व धीमा बनाम कम बैंडविड्थ व तेज़।\n• विश्वसनीयता: अधिक विश्वसनीय (TCP) बनाम कम विश्वसनीय (UDP)।\n\nविश्वसनीय (Reliable) बनाम अविश्वसनीय (Unreliable):\n• अविश्वसनीय (UDP): एरर मिलने पर पैकेट प्रोसेस नहीं करता, ACK का उपयोग नहीं करता।\n• विश्वसनीय (TCP): ACK और री-ट्रांसमिशन की मदद से सुनिश्चित करता है कि पूरा डेटा सही-सलामत पहुँचे।",
+    "keyConcepts": [
+      {
+        "en": "Connection-Oriented (TCP, Telephone) vs Connectionless (UDP, Postal)",
+        "hi": "कनेक्शन-ओरिएंटेड (TCP) बनाम कनेक्शनलेस (UDP)"
+      },
+      {
+        "en": "Reliable (ACK + Retransmit) vs Unreliable (No ACK)",
+        "hi": "विश्वसनीय (ACK + री-ट्रांसमिशन) बनाम अविश्वसनीय"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "File Download vs Live Voice",
+        "en": "Downloading a PDF requires Reliable TCP so no bytes are lost; live voice/gaming uses fast Connectionless UDP.",
+        "hi": "फाइल डाउनलोड में विश्वसनीय TCP चाहिए, जबकि लाइव वॉइस/गेमिंग में तेज़ UDP उपयोग होता है।"
+      }
+    ],
+    "mermaidDiagram": "flowchart TD\n  TL[Transport Service] --> CO[Connection-Oriented: TCP]\n  TL --> CL[Connectionless: UDP]\n  CO --> R[Reliable: ACK + Retransmit]\n  CL --> U[Unreliable: Fast, No ACK]",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "Why is TCP considered a Reliable service?",
+        "answerEn": "Because it uses acknowledgments (ACKs) and retransmits lost or damaged packets to ensure complete, accurate delivery.",
+        "answerHi": "क्योंकि यह ACK का उपयोग करता है और खोए या खराब पैकेट को दोबारा भेजता है।"
+      },
+      {
+        "question": "Give the real-world analogies for Connection-Oriented and Connectionless services.",
+        "answerEn": "Connection-Oriented is similar to the telephone system; Connectionless is similar to the postal system.",
+        "answerHi": "कनेक्शन-ओरिएंटेड टेलीफोन प्रणाली जैसा और कनेक्शनलेस डाक व्यवस्था जैसा है।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Compare Connection-Oriented vs Connectionless services and Reliable vs Unreliable transport.",
+        "answerEn": "Connection-Oriented (TCP) is like a telephone call: high bandwidth, packets follow the same path, suitable for long steady communication, slower, and more reliable. Connectionless (UDP) is like postal mail: low bandwidth, packets take independent paths, suitable for bursty traffic, faster, but less reliable. Reliable services use ACK and retransmission to guarantee delivery, whereas Unreliable services do not use ACK.",
+        "answerHi": "कनेक्शन-ओरिएंटेड (TCP) टेलीफोन जैसा है (एक रास्ता, धीमा पर विश्वसनीय), जबकि कनेक्शनलेस (UDP) डाक जैसा है (तेज़, अलग रास्ते, कम विश्वसनीय)। विश्वसनीय सेवा ACK व री-ट्रांसमिशन का उपयोग करती है, अविश्वसनीय नहीं।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which service is similar to the postal system and suitable for bursty communication?",
+        "options": [
+          "Connection-Oriented (TCP)",
+          "Connectionless (UDP)",
+          "Circuit Switching",
+          "FTP"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Connectionless service (UDP) works like postal mail and suits bursty traffic.",
+        "explanationHi": "कनेक्शनलेस सेवा (UDP) डाक व्यवस्था जैसी होती है।"
+      },
+      {
+        "question": "Which mechanism makes TCP reliable?",
+        "options": [
+          "No header",
+          "ACK and Retransmission",
+          "Broadcast",
+          "Dropping packets"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "TCP uses ACK and retransmission for reliability.",
+        "explanationHi": "TCP विश्वसनीयता के लिए ACK और री-ट्रांसमिशन का उपयोग करता है।"
+      }
+    ]
+  }
+}

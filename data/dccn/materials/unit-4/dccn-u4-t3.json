@@ -1,0 +1,91 @@
+{
+  "unitId": "unit-4",
+  "unitNumber": 4,
+  "topicId": "dccn-u4-t3",
+  "topicCode": "4.3",
+  "topicTitle": "UDP (Header, Well-Known Ports, Pros/Cons, Use Cases) & TCP vs UDP Comparison (3-Way Handshake)",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:55:00+00:00",
+  "updatedAt": "2026-12-05T07:55:00+00:00",
+  "content": {
+    "definitionEn": "UDP (User Datagram Protocol) is a connectionless, lightweight transport protocol for fast transfer without establishing a connection. Its 8-byte header has Source Port (16 bits), Destination Port (16 bits), Length (16 bits), and Checksum (16 bits). TCP (Transmission Control Protocol) is connection-oriented and uses a 3-way handshake (SYN, SYN-ACK, ACK).",
+    "definitionHi": "UDP एक कनेक्शनलेस, हल्का ट्रांसपोर्ट प्रोटोकॉल है जो बिना कनेक्शन बनाए तेज़ डेटा भेजता है। इसके हेडर में Source Port (16), Destination Port (16), Length (16) और Checksum (16) होते हैं। TCP कनेक्शन-ओरिएंटेड है और 3-वे हैंडशेक (SYN, SYN-ACK, ACK) का उपयोग करता है।",
+    "explanationEn": "UDP (User Datagram Protocol):\n• Connectionless, lightweight, fast, minimal protocol overhead, low latency.\n• Header (4 fields × 16 bits = 8 bytes): Source Port (16), Destination Port (16), Length (16), Checksum (16) + Payload.\n• Disadvantages: Unreliable, no flow control, no congestion control.\n• Use Cases: Live video streaming, online gaming, DNS.\n• Well-known ports are reserved for standard applications (e.g., HTTP/HTTPS for web browsing, SMTP/POP3/IMAP for email).\n\nTCP vs UDP Comparison:\n1. Connection-oriented (TCP) vs Connectionless (UDP).\n2. Reliable (TCP) vs Less Reliable (UDP).\n3. Error control mandatory (TCP) vs Optional (UDP).\n4. Slow transmission (TCP) vs Fast transmission (UDP).\n5. More overhead (TCP) vs Less overhead (UDP).\n6. Flow & Congestion Control present (TCP) vs No FC/CC (UDP).\n7. TCP Handshake: Sender sends SYN -> Receiver replies SYN-ACK -> Sender sends ACK.",
+    "explanationHi": "UDP (User Datagram Protocol):\n• बिना कनेक्शन के तेज़ ट्रांसफर; कम लेटेंसी और कम ओवरहेड।\n• हेडर: Source Port (16), Destination Port (16), Length (16), Checksum (16)।\n• नुकसान: अविश्वसनीय, कोई फ्लो/कंजेशन कंट्रोल नहीं।\n• उपयोग: लाइव वीडियो स्ट्रीमिंग, ऑनलाइन गेमिंग।\n\nTCP बनाम UDP:\n1. कनेक्शन-ओरिएंटेड (TCP) बनाम कनेक्शनलेस (UDP)।\n2. विश्वसनीय (TCP) बनाम कम विश्वसनीय (UDP)।\n3. एरर कंट्रोल अनिवार्य (TCP) बनाम वैकल्पिक (UDP)।\n4. धीमा व अधिक ओवरहेड (TCP) बनाम तेज़ व कम ओवरहेड (UDP)।\n5. TCP में फ्लो और कंजेशन कंट्रोल होता है, UDP में नहीं। TCP कनेक्शन बनाने के लिए 3-वे हैंडशेक (SYN -> SYN-ACK -> ACK) करता है।",
+    "keyConcepts": [
+      {
+        "en": "UDP Header: Source Port, Dest Port, Length, Checksum (16 bits each)",
+        "hi": "UDP हेडर: Source Port, Dest Port, Length, Checksum"
+      },
+      {
+        "en": "TCP 3-Way Handshake: SYN -> SYN-ACK -> ACK",
+        "hi": "TCP 3-वे हैंडशेक: SYN -> SYN-ACK -> ACK"
+      },
+      {
+        "en": "UDP Use Cases: Live Streaming & Online Gaming",
+        "hi": "UDP उपयोग: लाइव स्ट्रीमिंग और ऑनलाइन गेमिंग"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Online Gaming vs Web Browsing",
+        "en": "Multiplayer games use UDP for low latency, whereas HTTPS web browsing uses TCP's 3-way handshake for guaranteed accuracy.",
+        "hi": "ऑनलाइन गेमिंग में कम लेटेंसी के लिए UDP और वेब ब्राउज़िंग (HTTPS) में सटीकता के लिए TCP उपयोग होता है।"
+      }
+    ],
+    "mermaidDiagram": "sequenceDiagram\n  participant C as Sender (TCP)\n  participant S as Receiver (TCP)\n  C->>S: 1. SYN\n  S-->>C: 2. SYN-ACK\n  C->>S: 3. ACK (Connection Established)",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "List the four fields of a UDP header.",
+        "answerEn": "Source Port (16 bits), Destination Port (16 bits), Length (16 bits), and Checksum (16 bits).",
+        "answerHi": "Source Port (16), Destination Port (16), Length (16) और Checksum (16)।"
+      },
+      {
+        "question": "What are the three steps of the TCP 3-Way Handshake?",
+        "answerEn": "1) SYN from sender, 2) SYN-ACK from receiver, 3) ACK from sender.",
+        "answerHi": "1) SYN, 2) SYN-ACK, 3) ACK।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain UDP with its header, advantages, disadvantages, and compare TCP vs UDP.",
+        "answerEn": "UDP is a lightweight, connectionless protocol with an 8-byte header (Source Port, Destination Port, Length, Checksum — 16 bits each). Pros: low latency, minimal overhead, fast (used in live streaming, gaming). Cons: unreliable, no flow/congestion control. Compared to TCP: TCP is connection-oriented (SYN/SYN-ACK/ACK handshake), reliable, mandatory error/flow/congestion control, slower with more overhead; UDP is connectionless, fast, less overhead, and optional error control.",
+        "answerHi": "UDP हल्का और कनेक्शनलेस प्रोटोकॉल है जिसके हेडर में 4 (16-बिट) फील्ड होते हैं। लाभ: कम लेटेंसी और तेज़ गति (वीडियो स्ट्रीमिंग, गेमिंग); हानि: अविश्वसनीय और कोई कंजेशन कंट्रोल नहीं। TCP कनेक्शन-ओरिएंटेड (3-वे हैंडशेक), विश्वसनीय और फ्लो/कंजेशन कंट्रोल वाला है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which of the following is NOT in the UDP header?",
+        "options": [
+          "Source Port",
+          "Destination Port",
+          "Sequence Number",
+          "Checksum"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "UDP header only has Source Port, Destination Port, Length, and Checksum.",
+        "explanationHi": "UDP हेडर में Sequence Number नहीं होता।"
+      },
+      {
+        "question": "Which protocol is best suited for live video streaming and online gaming?",
+        "options": [
+          "TCP",
+          "UDP",
+          "TELNET",
+          "RARP"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "UDP provides low latency and fast transmission ideal for live streaming and gaming.",
+        "explanationHi": "लाइव स्ट्रीमिंग और गेमिंग के लिए तेज़ UDP सबसे उपयुक्त है।"
+      }
+    ]
+  }
+}

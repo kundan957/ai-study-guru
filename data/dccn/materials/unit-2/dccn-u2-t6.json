@@ -1,0 +1,91 @@
+{
+  "unitId": "unit-2",
+  "unitNumber": 2,
+  "topicId": "dccn-u2-t6",
+  "topicCode": "2.6",
+  "topicTitle": "Ethernet (Bridge, Switched, Fast 100 Mbps, Gigabit 1000 Mbps) and Connecting Devices (Hub, Switch, Router/Gateway)",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:50:00+00:00",
+  "updatedAt": "2026-12-05T07:50:00+00:00",
+  "content": {
+    "definitionEn": "Ethernet evolved from Bridge Ethernet (learning MAC addresses to connect two segments) to Switched Ethernet (dedicated pathways), Fast Ethernet (100 Mbps), and Gigabit Ethernet (1000 Mbps / 1 Gbps). Connecting devices include Hub (broadcasts to all), Switch (intelligent LAN device using MAC addresses), Router, and Gateway (entry/exit point translating between different networks).",
+    "definitionHi": "ईथरनेट ब्रिज ईथरनेट (MAC एड्रेस सीखकर दो सेगमेंट जोड़ना) से स्विच्ड ईथरनेट (समर्पित रास्ता), फास्ट ईथरनेट (100 Mbps) और गीगाबिट ईथरनेट (1000 Mbps) तक विकसित हुआ। कनेक्टिंग डिवाइस में हब (सभी को ब्रॉडकास्ट), स्विच (MAC द्वारा केवल सही डिवाइस को भेजना), राउटर और गेटवे (दो अलग नेटवर्कों के बीच अनुवाद) शामिल हैं।",
+    "explanationEn": "Ethernet Types:\n1. Bridge Ethernet: Uses a Bridge to connect two network segments; learns MAC addresses and forwards traffic only where needed.\n2. Switched Ethernet: Uses a Switch to create a dedicated pathway between devices—each device gets its own connection (faster and smarter).\n3. Fast Ethernet: Speed = 100 Mbps, Cable = Cat5 or better, Distance = up to 100m.\n4. Gigabit Ethernet: Speed = 1000 Mbps (1 Gbps) — 10x faster than Fast Ethernet, Cable = Cat5e or better, Distance = up to 100m.\n\nConnecting Devices:\n• Hub: Basic networking device connecting multiple computers; receives data from one port and broadcasts it to ALL connected ports regardless of intended destination.\n• Switch: Intelligent network device connecting devices within a LAN; uses MAC addresses to forward data ONLY to the specific destination device.\n• Gateway: A device acting as an entry/exit point between two different networks that may use different protocols or architectures, translating between them.",
+    "explanationHi": "ईथरनेट के प्रकार:\n1. ब्रिज ईथरनेट: दो नेटवर्क सेगमेंट जोड़ता है; MAC एड्रेस सीखकर केवल ज़रूरी ट्रैफिक आगे भेजता है।\n2. स्विच्ड ईथरनेट: प्रत्येक डिवाइस को समर्पित (dedicated) रास्ता देता है—तेज़ और स्मार्ट।\n3. फास्ट ईथरनेट: स्पीड = 100 Mbps, केबल = Cat5 या बेहतर, दूरी = 100 मीटर तक।\n4. गीगाबिट ईथरनेट: स्पीड = 1000 Mbps (1 Gbps, फास्ट से 10 गुना तेज़), केबल = Cat5e या बेहतर, दूरी = 100 मीटर तक।\n\nकनेक्टिंग डिवाइस:\n• हब (Hub): एक पोर्ट से डेटा लेकर बिना पता देखे सभी जुड़े डिवाइसों को ब्रॉडकास्ट कर देता है।\n• स्विच (Switch): एक बुद्धिमान LAN डिवाइस जो MAC एड्रेस की मदद से डेटा केवल उसी विशेष डिवाइस को भेजता है जिसके लिए वह है।\n• गेटवे (Gateway): दो अलग-अलग नेटवर्कों (विभिन्न प्रोटोकॉल/आर्किटेक्चर) के बीच प्रवेश/निकास बिंदु जो अनुवाद (translate) करता है।",
+    "keyConcepts": [
+      {
+        "en": "Bridge & Switched Ethernet",
+        "hi": "ब्रिज और स्विच्ड ईथरनेट"
+      },
+      {
+        "en": "Fast (100 Mbps, Cat5) vs Gigabit (1000 Mbps, Cat5e)",
+        "hi": "फास्ट (100 Mbps) बनाम गीगाबिट (1000 Mbps)"
+      },
+      {
+        "en": "Hub (Broadcast) vs Switch (MAC) vs Gateway (Translate)",
+        "hi": "हब (ब्रॉडकास्ट) बनाम स्विच (MAC) बनाम गेटवे"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "College Computer Lab",
+        "en": "A modern computer lab uses a Gigabit Switch with Cat5e/Cat6 cables so each PC gets a dedicated 1 Gbps link without Hub collisions.",
+        "hi": "कॉलेज लैब में गीगाबिट स्विच और Cat5e केबल से हर PC को बिना टकराव के 1 Gbps स्पीड मिलती है।"
+      }
+    ],
+    "mermaidDiagram": "flowchart LR\n  PC1[Device A] --> SW[Switch / MAC Table]\n  SW -->|Only to B| PC2[Device B]\n  SW --> RT[Router / Gateway]\n  RT -->|Different Network| NET2[External Network]",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is the key difference between a Hub and a Switch?",
+        "answerEn": "A Hub broadcasts received data to all connected devices, whereas a Switch uses MAC addresses to forward data only to the intended device.",
+        "answerHi": "हब सभी डिवाइसों को डेटा ब्रॉडकास्ट करता है, जबकि स्विच MAC एड्रेस से केवल सही डिवाइस को डेटा भेजता है।"
+      },
+      {
+        "question": "Compare Fast Ethernet and Gigabit Ethernet specs.",
+        "answerEn": "Fast Ethernet runs at 100 Mbps (Cat5+, 100m), while Gigabit Ethernet runs at 1000 Mbps / 1 Gbps (Cat5e+, 100m).",
+        "answerHi": "फास्ट ईथरनेट 100 Mbps (Cat5+) और गीगाबिट ईथरनेट 1000 Mbps (Cat5e+) पर 100 मीटर तक चलता है।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain Ethernet variants (Bridge, Switched, Fast, Gigabit) and compare Hub, Switch, and Gateway.",
+        "answerEn": "Bridge Ethernet connects two segments by learning MAC addresses. Switched Ethernet provides dedicated pathways per device. Fast Ethernet offers 100 Mbps over Cat5 (100m), and Gigabit Ethernet offers 1000 Mbps over Cat5e (100m). Connecting devices: Hub broadcasts to all ports; Switch intelligently forwards via MAC address inside a LAN; Gateway acts as entry/exit translator between different network architectures/protocols.",
+        "answerHi": "ब्रिज ईथरनेट MAC सीखकर दो सेगमेंट जोड़ता है, स्विच्ड ईथरनेट समर्पित कनेक्शन देता है। फास्ट ईथरनेट (100 Mbps) व गीगाबिट ईथरनेट (1000 Mbps) 100m तक काम करते हैं। हब सभी को ब्रॉडकास्ट करता है, स्विच MAC से केवल सही पोर्ट पर भेजता है, और गेटवे अलग-अलग नेटवर्कों के बीच अनुवाद करता है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which connecting device broadcasts incoming data to ALL ports?",
+        "options": [
+          "Switch",
+          "Bridge",
+          "Hub",
+          "Gateway"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "A Hub broadcasts data to every connected device regardless of destination.",
+        "explanationHi": "हब बिना गंतव्य देखे सभी पोर्ट्स पर डेटा ब्रॉडकास्ट कर देता है।"
+      },
+      {
+        "question": "Gigabit Ethernet is how many times faster than Fast Ethernet?",
+        "options": [
+          "2x",
+          "5x",
+          "10x",
+          "100x"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "1000 Mbps / 100 Mbps = 10x faster.",
+        "explanationHi": "1000 Mbps, 100 Mbps से 10 गुना तेज़ है।"
+      }
+    ]
+  }
+}

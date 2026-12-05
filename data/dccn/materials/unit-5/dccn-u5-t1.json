@@ -1,0 +1,75 @@
+{
+  "unitId": "unit-5",
+  "unitNumber": 5,
+  "topicId": "dccn-u5-t1",
+  "topicCode": "5.1",
+  "topicTitle": "DNS (Domain Name System): Hierarchy of Name Servers, Root Server, Primary (Master) & Secondary (Slave) Servers",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:55:00+00:00",
+  "updatedAt": "2026-12-05T07:55:00+00:00",
+  "content": {
+    "definitionEn": "DNS (Domain Name System) is the internet's phonebook, translating human-readable domain names (e.g., www.example.com) into IP addresses (e.g., 192.168.1.1). It is organized hierarchically (Root -> TLD -> Second-level -> Subdomain -> Host) and managed by Root, Primary (Master), and Secondary (Slave) servers.",
+    "definitionHi": "DNS इंटरनेट की फोनबुक की तरह काम करता है, जो डोमेन नाम (जैसे www.example.com) को IP एड्रेस (192.168.1.1) में बदलता है। यह पदानुक्रम (Root -> TLD -> Second-level -> Subdomain -> Host) में व्यवस्थित होता है और Root, Primary (Master) व Secondary (Slave) सर्वरों द्वारा संचालित होता है।",
+    "explanationEn": "DNS Hierarchy:\n• Root Level -> Top-Level Domain (TLDs: `.com`, `.org`, `.edu`, `.net`) -> Second-Level Domain (e.g., `berkeley` under `.edu`) -> Subdomain (`cs.berkeley.edu`) -> Host (`eos`).\n\nTypes of Name Servers:\n1. Root Server: Starting point of the internet's address book; acts like a directory for the entire internet and guides queries to TLD servers.\n2. Primary (Master) Server: Holds the original authoritative copy of zone data; contains the master copy of the zone file with read-write access (all DNS record changes are made here first).\n3. Secondary (Slave) Server: Maintains a read-only copy of zone data obtained from the primary server; provides Redundancy (backup if primary fails) and Load Distribution (shares query load).",
+    "explanationHi": "DNS पदानुक्रम (Hierarchy):\n• Root -> Top-Level Domain (`.com`, `.org`, `.edu`, `.net`) -> Second-Level (`berkeley`) -> Subdomain (`cs`) -> Host (`eos`)।\n\nनेम सर्वर के प्रकार:\n1. रूट सर्वर (Root Server): इंटरनेट एड्रेस बुक का शुरुआती बिंदु, जो क्वेरी को सही TLD सर्वर तक निर्देशित करता है।\n2. प्राइमरी (मास्टर) सर्वर: ज़ोन डेटा की मूल प्रति रखता है (read-write एक्सेस); सभी बदलाव यहीं किए जाते हैं।\n3. सेकेंडरी (स्लेव) सर्वर: प्राइमरी से प्राप्त read-only कॉपी रखता है; यह बैकअप (Redundancy) और लोड वितरण (Load Distribution) प्रदान करता है।",
+    "keyConcepts": [
+      {
+        "en": "DNS Hierarchy: Root -> TLD -> 2nd Level -> Subdomain -> Host",
+        "hi": "DNS पदानुक्रम: Root -> TLD -> 2nd Level -> Subdomain -> Host"
+      },
+      {
+        "en": "Primary (Master, Read-Write) vs Secondary (Slave, Read-Only)",
+        "hi": "प्राइमरी (Read-Write) बनाम सेकेंडरी (Read-Only) सर्वर"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "University Domain",
+        "en": "In eos.cs.berkeley.edu: .edu is TLD, berkeley is second-level, cs is subdomain, and eos is the host.",
+        "hi": "eos.cs.berkeley.edu में .edu TLD है, berkeley सेकंड-लेवल, cs सबडोमेन और eos होस्ट है।"
+      }
+    ],
+    "mermaidDiagram": "flowchart TD\n  R[Root Server] --> C[.com]\n  R --> O[.org]\n  R --> E[.edu]\n  R --> N[.net]\n  E --> B[berkeley]\n  B --> CS[cs]\n  CS --> EOS[eos host]",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "Why is DNS called the internet's phonebook?",
+        "answerEn": "Because it translates human-readable domain names into numerical IP addresses.",
+        "answerHi": "क्योंकि यह डोमेन नामों को उनके IP एड्रेस में बदलता है।"
+      },
+      {
+        "question": "What are the two main purposes of a Secondary (Slave) DNS server?",
+        "answerEn": "Redundancy (backup if primary server fails) and Load Distribution (sharing query load with the primary server).",
+        "answerHi": "रिडंडेंसी (बैकअप) और लोड डिस्ट्रीब्यूशन (क्वेरी लोड बांटना)।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain the DNS hierarchy and differentiate between Root, Primary, and Secondary DNS servers.",
+        "answerEn": "DNS is a tree hierarchy: Root -> TLD (.com, .edu, .org, .net) -> Second-level domain -> Subdomain -> Host. Root servers act as the starting directory guiding queries. Primary (Master) servers store the original read-write zone file where all record edits happen. Secondary (Slave) servers keep a read-only copy for redundancy/backup and load distribution.",
+        "answerHi": "DNS एक वृक्ष जैसी संरचना है (Root -> TLD -> Second-level -> Subdomain -> Host)। रूट सर्वर क्वेरी को आगे राह दिखाता है। प्राइमरी सर्वर में मूल read-write ज़ोन फाइल होती है, जबकि सेकेंडरी सर्वर बैकअप और लोड बांटने के लिए read-only कॉपी रखता है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which DNS server holds the original read-write master copy of the zone file?",
+        "options": [
+          "Root Server",
+          "Primary (Master) Server",
+          "Secondary (Slave) Server",
+          "Proxy Server"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Primary (Master) server has read-write access to the master zone file.",
+        "explanationHi": "प्राइमरी (मास्टर) सर्वर के पास ज़ोन फाइल का read-write एक्सेस होता है।"
+      }
+    ]
+  }
+}

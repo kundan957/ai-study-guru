@@ -1,0 +1,91 @@
+{
+  "unitId": "unit-5",
+  "unitNumber": 5,
+  "topicId": "dccn-u5-t2",
+  "topicCode": "5.2",
+  "topicTitle": "DNS in the Internet: Generic Domains (.com, .org, .edu), Country Domains (ccTLD .in, .us) & Inverse Domain (Reverse DNS)",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:55:00+00:00",
+  "updatedAt": "2026-12-05T07:55:00+00:00",
+  "content": {
+    "definitionEn": "Internet DNS uses three main domain categories: Generic Domains (general-purpose worldwide extensions like .com, .org, .net, .edu, .gov, .info), Country Domains (two-letter ccTLDs like .in, .us, .uk, .ca, .jp, .de), and Inverse Domain (Reverse DNS) which converts an IP address back into a domain name.",
+    "definitionHi": "इंटरनेट DNS में तीन मुख्य डोमेन श्रेणियाँ हैं: जेनेरिक डोमेन (.com, .org, .net, .edu, .gov, .info), कंट्री डोमेन / ccTLD (.in, .us, .uk, .ca, .jp, .de) और इनवर्स डोमेन (Reverse DNS) जो IP एड्रेस को वापस डोमेन नाम में बदलता है।",
+    "explanationEn": "1. Generic Domains:\nGeneral-purpose extensions used worldwide, not tied to any specific country:\n• `.com` — Commercial / Business\n• `.org` — Organization\n• `.net` — Network Service\n• `.edu` — Educational\n• `.gov` — Government\n• `.info` — Information site\n\n2. Country Domains (ccTLD):\nTwo-letter domain extensions assigned to specific countries or territories:\n• `.us` (United States), `.uk` (United Kingdom), `.in` (India), `.ca` (Canada), `.jp` (Japan), `.de` (Germany).\n\n3. Inverse Domain (Reverse DNS):\nUsed for reverse DNS lookup—converting an IP address back into a domain name (opposite of normal DNS).\n• Normal DNS: `example.com` -> `192.168.1.1`\n• Inverse DNS: `192.168.1.1` -> `example.com`",
+    "explanationHi": "1. जेनेरिक डोमेन (Generic Domain):\nविश्वव्यापी उपयोग के लिए: `.com` (व्यापारिक), `.org` (संगठन), `.net` (नेटवर्क सेवा), `.edu` (शैक्षणिक), `.gov` (सरकारी), `.info` (सूचना)।\n\n2. कंट्री डोमेन (ccTLD):\nदो अक्षरों के देश कोड: `.in` (भारत), `.us` (अमेरिका), `.uk` (यूके), `.ca` (कनाडा), `.jp` (जापान), `.de` (जर्मनी)।\n\n3. इनवर्स डोमेन (Reverse DNS):\nसामान्य DNS का उल्टा—IP एड्रेस (`192.168.1.1`) से वापस डोमेन नाम (`example.com`) पता करना।",
+    "keyConcepts": [
+      {
+        "en": "Generic TLDs: .com, .org, .net, .edu, .gov, .info",
+        "hi": "जेनेरिक डोमेन: .com, .org, .net, .edu, .gov, .info"
+      },
+      {
+        "en": "Country Code TLDs (ccTLD): .in, .us, .uk, .ca, .jp, .de",
+        "hi": "कंट्री डोमेन: .in, .us, .uk, .ca, .jp, .de"
+      },
+      {
+        "en": "Inverse Domain: IP Address -> Domain Name",
+        "hi": "इनवर्स डोमेन: IP एड्रेस -> डोमेन नाम"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Reverse DNS Check",
+        "en": "Input IP 8.8.8.8 in Reverse DNS returns dns.google; 151.101.1.140 returns reddit.com.",
+        "hi": "Reverse DNS में 8.8.8.8 डालने पर dns.google और 151.101.1.140 पर reddit.com मिलता है।"
+      }
+    ],
+    "mermaidDiagram": "flowchart TD\n  DNS[DNS Domains] --> GEN[Generic: .com .org .edu .gov .net .info]\n  DNS --> CC[Country ccTLD: .in .us .uk .jp .de]\n  DNS --> INV[Inverse / Reverse DNS: IP to Name]",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What does ccTLD stand for? Give three examples.",
+        "answerEn": "Country Code Top-Level Domain; examples: .in (India), .us (USA), .uk (UK).",
+        "answerHi": "Country Code Top-Level Domain; उदाहरण: .in, .us, .uk।"
+      },
+      {
+        "question": "How does Inverse DNS differ from Normal DNS?",
+        "answerEn": "Normal DNS maps domain name to IP address; Inverse DNS maps an IP address back to its domain name.",
+        "answerHi": "सामान्य DNS नाम से IP देता है, जबकि इनवर्स DNS IP से डोमेन नाम पता करता है।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain Generic Domains, Country Domains (ccTLD), and Inverse Domain with examples.",
+        "answerEn": "Generic domains are global extensions (.com commercial, .org organization, .net network, .edu education, .gov government, .info info). Country domains (ccTLD) are two-letter country codes (.in India, .us US, .uk UK, .ca Canada, .jp Japan, .de Germany). Inverse domain performs Reverse DNS lookup, mapping an IP address (e.g., 8.8.8.8) back to its domain name (dns.google).",
+        "answerHi": "जेनेरिक डोमेन वैश्विक होते हैं (.com, .org, .net, .edu, .gov, .info)। कंट्री डोमेन दो अक्षरों के देश कोड हैं (.in, .us, .uk, .jp, .de)। इनवर्स डोमेन (Reverse DNS) IP एड्रेस से वापस डोमेन नाम (जैसे 8.8.8.8 -> dns.google) निकालता है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which extension is a two-letter Country Code Top-Level Domain (ccTLD)?",
+        "options": [
+          ".com",
+          ".edu",
+          ".in",
+          ".org"
+        ],
+        "correctIndex": 2,
+        "explanationEn": ".in is the ccTLD for India.",
+        "explanationHi": ".in भारत का ccTLD डोमेन है।"
+      },
+      {
+        "question": "Converting 8.8.8.8 into dns.google is an example of:",
+        "options": [
+          "Forward Lookup",
+          "Inverse / Reverse DNS",
+          "Subnetting",
+          "Tunneling"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Mapping an IP address back to a domain name is Reverse DNS.",
+        "explanationHi": "IP से डोमेन नाम निकालना Reverse DNS कहलाता है।"
+      }
+    ]
+  }
+}

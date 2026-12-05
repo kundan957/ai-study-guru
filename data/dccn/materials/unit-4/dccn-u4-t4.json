@@ -1,0 +1,75 @@
+{
+  "unitId": "unit-4",
+  "unitNumber": 4,
+  "topicId": "dccn-u4-t4",
+  "topicCode": "4.4",
+  "topicTitle": "Congestion Control: Open-Loop vs Closed-Loop Congestion Control Policies and Feedback",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:55:00+00:00",
+  "updatedAt": "2026-12-05T07:55:00+00:00",
+  "content": {
+    "definitionEn": "Congestion occurs when network load (data traffic) exceeds capacity, causing packet loss, delay, and retransmission. Open-Loop Congestion Control prevents congestion before it happens using source/network policies without feedback, while Closed-Loop Congestion Control reacts after congestion occurs using network feedback.",
+    "definitionHi": "जब नेटवर्क लोड (डेटा ट्रैफिक) क्षमता से अधिक हो जाता है तो कंजेशन होता है, जिससे पैकेट लॉस और देरी होती है। ओपन-लूप कंजेशन कंट्रोल बिना फीडबैक के पहले ही रोकथाम करता है, जबकि क्लोज़्ड-लूप कंजेशन होने के बाद नेटवर्क फीडबैक के आधार पर प्रतिक्रिया देता है।",
+    "explanationEn": "1. Open-Loop Congestion Control (Prevent before it happens):\n• Relies on policies and design made at the source and network level; does NOT use feedback from the network.\n• Policies:\n  - Retransmission policy\n  - Window policy\n  - ACK policy\n  - Discard policy\n  - Admission policy\n\n2. Closed-Loop Congestion Control (React after it occurs):\n• Uses feedback from the network (e.g., packet loss, delay, or explicit signals) to reduce congestion.\n• Mechanisms:\n  - Retransmission timeout\n  - Choke packet\n  - Implicit feedback\n  - Explicit feedback",
+    "explanationHi": "1. ओपन-लूप कंजेशन कंट्रोल (होने से पहले रोकथाम):\n• यह नेटवर्क से फीडबैक नहीं लेता, बल्कि पहले से तय नीतियों पर काम करता है:\n  - Retransmission policy, Window policy, ACK policy, Discard policy, Admission policy।\n\n2. क्लोज़्ड-लूप कंजेशन कंट्रोल (होने के बाद प्रतिक्रिया):\n• यह नेटवर्क से मिले फीडबैक (पैकेट लॉस, देरी) का उपयोग करता है:\n  - Retransmission timeout, Choke packet, Implicit feedback, Explicit feedback।",
+    "keyConcepts": [
+      {
+        "en": "Open-Loop: Prevention without Network Feedback",
+        "hi": "ओपन-लूप: बिना फीडबैक के रोकथाम"
+      },
+      {
+        "en": "Closed-Loop: Reaction using Network Feedback",
+        "hi": "क्लोज़्ड-लूप: फीडबैक के आधार पर प्रतिक्रिया"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Choke Packet",
+        "en": "When a router's buffer fills up, it sends a Choke Packet back to the sender telling it to slow down (Closed-Loop).",
+        "hi": "जब राउटर भरने लगता है तो वह सेंडर को गति कम करने के लिए Choke Packet भेजता है (क्लोज़्ड-लूप)।"
+      }
+    ],
+    "mermaidDiagram": "flowchart TD\n  CC[Congestion Control] --> OL[Open-Loop: Prevent Before]\n  CC --> CL[Closed-Loop: React After]\n  OL --> O1[Retransmission, Window, ACK, Discard, Admission Policies]\n  CL --> C1[Timeout, Choke Packet, Implicit & Explicit Feedback]",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What causes network congestion?",
+        "answerEn": "When network load (data traffic) exceeds network capacity, causing packet loss, delay, and retransmissions.",
+        "answerHi": "जब नेटवर्क पर डेटा ट्रैफिक उसकी क्षमता से अधिक हो जाता है।"
+      },
+      {
+        "question": "List the five Open-Loop congestion control policies.",
+        "answerEn": "Retransmission policy, Window policy, ACK policy, Discard policy, and Admission policy.",
+        "answerHi": "Retransmission, Window, ACK, Discard और Admission पॉलिसी।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Differentiate between Open-Loop and Closed-Loop Congestion Control with their mechanisms.",
+        "answerEn": "Open-Loop prevents congestion before it happens without network feedback, using Retransmission, Window, ACK, Discard, and Admission policies. Closed-Loop reacts after congestion occurs using feedback (packet loss, delay) via Retransmission timeout, Choke packets, Implicit feedback, and Explicit feedback.",
+        "answerHi": "ओपन-लूप बिना फीडबैक के कंजेशन रोकता है (Retransmission, Window, ACK, Discard, Admission नीतियाँ)। क्लोज़्ड-लूप कंजेशन होने के बाद फीडबैक (Timeout, Choke Packet, Implicit/Explicit फीडबैक) से नियंत्रण करता है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which congestion control type does NOT use feedback from the network?",
+        "options": [
+          "Closed-Loop",
+          "Open-Loop",
+          "Choke Packet",
+          "Explicit Feedback"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Open-Loop relies on pre-configured policies without network feedback.",
+        "explanationHi": "ओपन-लूप नेटवर्क से फीडबैक लिए बिना नीतियों पर काम करता है।"
+      }
+    ]
+  }
+}

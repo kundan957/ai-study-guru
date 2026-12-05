@@ -1,0 +1,108 @@
+{
+  "unitId": "unit-1",
+  "unitNumber": 1,
+  "topicId": "dccn-u1-t2",
+  "topicCode": "1.2",
+  "topicTitle": "Protocol & Key Elements (Syntax, Semantics, Timing), Standards & Organizations (ISO, ITU-T, IEEE, ANSI, SCC), Data Transmission Rate, Baud Rate & Bit Rate (bps)",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:50:00+00:00",
+  "updatedAt": "2026-12-05T07:50:00+00:00",
+  "content": {
+    "definitionEn": "A protocol is a set of rules dictating how data transmission occurs between devices, built on Syntax, Semantics, Timing, and Control/Security. Standards are agreed-upon guidelines ensuring compatibility and interoperability across manufacturers. Data Transmission Rate (bps) measures bits per second, while Baud Rate measures signal changes (symbols) per second.",
+    "definitionHi": "प्रोटोकॉल नियमों का समूह है जो बताता है कि डिवाइसों के बीच डेटा ट्रांसमिशन कैसे होगा; इसके मुख्य तत्व सिंटैक्स, सिमैंटिक्स, टाइमिंग और कंट्रोल हैं। स्टैंडर्ड वे नियम हैं जो अलग-अलग कंपनियों के डिवाइसों के बीच तालमेल (interoperability) सुनिश्चित करते हैं। डेटा ट्रांसमिशन रेट (bps) प्रति सेकंड बिट्स और बॉड रेट प्रति सेकंड सिग्नल बदलाव (symbol) को मापता है।",
+    "explanationEn": "Key Elements of a Protocol:\n• Syntax: Structure or format of the data (order, data composition).\n• Semantics: Meaning of each section of bits and what action to take.\n• Timing: When data should be sent, how fast it can be sent, and synchronizing sender and receiver.\n• Sequence Control, Flow Control, Error Control & Security: Maintaining data order and safe delivery.\n\nStandards & Standard Organizations:\nStandards ensure compatibility and interoperability between devices from different manufacturers. Key organizations:\n• ISO (International Organization for Standardization)\n• ITU-T (International Telecommunication Union - Telecom)\n• IEEE (Institute of Electrical and Electronics Engineers)\n• ANSI (American National Standards Institute)\n• SCC (Standards Council of Canada)\n\nTransmission Speed Metrics:\n• Data Transmission Rate (DTR): Number of bits transmitted per second (Kbps, Mbps).\n• Baud Rate: Number of signal changes or symbols transmitted per second (1 baud = 1 symbol/sec).\n• Bit Rate (bps): Actual data rate = Baud Rate × Number of bits per symbol.",
+    "explanationHi": "प्रोटोकॉल के मुख्य तत्व:\n• सिंटैक्स (Syntax): डेटा का ढांचा या फॉर्मेट (क्रम और संरचना)।\n• सिमैंटिक्स (Semantics): बिट्स के प्रत्येक हिस्से का अर्थ और उसके आधार पर की जाने वाली कार्रवाई।\n• टाइमिंग (Timing): डेटा कब और कितनी तेज़ी से भेजा जाए, तथा सेंडर-रिसीवर का सिंक्रोनाइज़ेशन।\n• सीक्वेंस, फ्लो, एरर कंट्रोल और सिक्योरिटी: डेटा का सही क्रम और सुरक्षित डिलीवरी बनाए रखना।\n\nस्टैंडर्ड संगठन:\nअलग-अलग निर्माताओं के उपकरणों में संगतता (compatibility) के लिए मानक बनाए जाते हैं: ISO, ITU-T, IEEE, ANSI और SCC।\n\nडेटा गति (Speed) माप:\n• डेटा ट्रांसमिशन रेट (DTR): प्रति सेकंड भेजे गए बिट्स की संख्या (Kbps, Mbps)।\n• बॉड रेट (Baud Rate): प्रति सेकंड सिग्नल में बदलाव या सिंबल की संख्या।\n• बिट रेट (bps): वास्तविक डेटा गति = बॉड रेट × प्रति सिंबल बिट्स की संख्या।",
+    "keyConcepts": [
+      {
+        "en": "Protocol Elements: Syntax, Semantics, Timing",
+        "hi": "प्रोटोकॉल तत्व: सिंटैक्स, सिमैंटिक्स, टाइमिंग"
+      },
+      {
+        "en": "Standard Organizations: ISO, ITU-T, IEEE, ANSI, SCC",
+        "hi": "मानक संगठन: ISO, ITU-T, IEEE, ANSI, SCC"
+      },
+      {
+        "en": "Baud Rate vs Bit Rate (bps = Baud × bits/symbol)",
+        "hi": "बॉड रेट बनाम बिट रेट (bps = बॉड × बिट्स/सिंबल)"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Modem Modulation",
+        "en": "Using QAM modulation, a single signal change (symbol) can carry 4 bits, allowing 2400 baud to achieve 9600 bps.",
+        "hi": "मॉड्यूलेशन में एक सिंबल 4 बिट ले जा सकता है, जिससे 2400 बॉड पर 9600 bps की स्पीड मिलती है।"
+      }
+    ],
+    "mermaidDiagram": "flowchart TD\n  P[Protocol] --> SY[Syntax: Format & Order]\n  P --> SE[Semantics: Meaning of Bits]\n  P --> TI[Timing: When & How Fast]\n  P --> CT[Sequence, Flow & Error Control]",
+    "numericalExample": {
+      "applicable": true,
+      "problemEn": "If the baud rate is 2400 and each symbol represents 4 bits, calculate the bit rate (bps).",
+      "problemHi": "यदि बॉड रेट 2400 है और प्रत्येक सिंबल 4 बिट्स को दर्शाता है, तो बिट रेट (bps) की गणना करें।",
+      "solutionSteps": [
+        "Given: Baud Rate = 2400 symbols/sec",
+        "Bits per symbol = 4 bits",
+        "Formula: Bit Rate = Baud Rate × Number of bits per symbol",
+        "Bit Rate = 2400 × 4 = 9600 bps"
+      ]
+    },
+    "shortQuestions": [
+      {
+        "question": "What is the difference between Syntax and Semantics in a protocol?",
+        "answerEn": "Syntax defines the structure/format of data, whereas Semantics defines the meaning of each section of bits and the action to take.",
+        "answerHi": "सिंटैक्स डेटा के फॉर्मेट/संरचना को बताता है, जबकि सिमैंटिक्स बिट्स के अर्थ और कार्रवाई को बताता है।"
+      },
+      {
+        "question": "Name five standard organizations in data communication.",
+        "answerEn": "ISO, ITU-T, IEEE, ANSI, and SCC.",
+        "answerHi": "ISO, ITU-T, IEEE, ANSI और SCC।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain Key Elements of a Protocol and differentiate between Baud Rate and Bit Rate with a numerical example.",
+        "answerEn": "Protocols consist of Syntax (data format), Semantics (meaning of bits), Timing (transmission speed & synchronization), and Control (sequence, flow, error, security). Baud Rate is the number of signal units/symbols per second, whereas Bit Rate (bps) is the actual number of bits transmitted per second. Formula: Bit Rate = Baud Rate × bits per symbol. For example, at 2400 baud with 4 bits/symbol, Bit Rate = 2400 × 4 = 9600 bps.",
+        "answerHi": "प्रोटोकॉल के तत्व हैं: सिंटैक्स (डेटा फॉर्मेट), सिमैंटिक्स (बिट्स का अर्थ), टाइमिंग (गति व सिंक्रोनाइज़ेशन) और कंट्रोल। बॉड रेट प्रति सेकंड सिग्नल बदलाव (सिंबल) है, जबकि बिट रेट प्रति सेकंड भेजे गए कुल बिट्स हैं। सूत्र: Bit Rate = Baud Rate × bits/symbol। उदाहरण: 2400 बॉड और 4 बिट्स/सिंबल पर बिट रेट = 2400 × 4 = 9600 bps।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which protocol element defines WHEN data should be sent and how fast?",
+        "options": [
+          "Syntax",
+          "Semantics",
+          "Timing",
+          "Parity"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Timing determines when data is sent and synchronizes sender and receiver.",
+        "explanationHi": "टाइमिंग यह तय करता है कि डेटा कब और कितनी तेज़ी से भेजा जाए।"
+      },
+      {
+        "question": "If baud rate is 2400 and each symbol carries 4 bits, what is the bit rate?",
+        "options": [
+          "600 bps",
+          "2400 bps",
+          "4800 bps",
+          "9600 bps"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "Bit rate = 2400 × 4 = 9600 bps.",
+        "explanationHi": "बिट रेट = 2400 × 4 = 9600 bps।"
+      },
+      {
+        "question": "IEEE stands for:",
+        "options": [
+          "International Electrical Engineering Enterprise",
+          "Institute of Electrical and Electronics Engineers",
+          "Indian Electronics Engineering Establishment",
+          "Internet Engineering Exchange Entity"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "IEEE stands for Institute of Electrical and Electronics Engineers.",
+        "explanationHi": "IEEE का पूरा नाम Institute of Electrical and Electronics Engineers है।"
+      }
+    ]
+  }
+}

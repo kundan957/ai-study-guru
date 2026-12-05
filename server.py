@@ -11,7 +11,7 @@ import re
 import secrets
 import time
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, quote, urlparse
 import urllib.request
 
 ROOT_DIR = Path(__file__).resolve().parent
@@ -183,10 +183,22 @@ def sanitize_error(msg: str) -> str:
     return re.sub(r"key=[^&\s]+", "key=REDACTED", str(msg))
 
 
-def material_path(unit_id: str, topic_id: str) -> Path | None:
+def subject_paths(subject_id: str | None) -> tuple[Path, Path] | None:
+    if not subject_id or subject_id == "software-engineering":
+        return SYLLABUS_FILE, MATERIALS_DIR
+    if not SAFE_ID_RE.match(subject_id):
+        return None
+    return DATA_DIR / subject_id / "syllabus.json", DATA_DIR / subject_id / "materials"
+
+
+def material_path(unit_id: str, topic_id: str, subject_id: str | None = None) -> Path | None:
     if not SAFE_ID_RE.match(unit_id) or not SAFE_ID_RE.match(topic_id):
         return None
-    return MATERIALS_DIR / unit_id / f"{topic_id}.json"
+    paths = subject_paths(subject_id)
+    if paths is None:
+        return None
+    _, mat_dir = paths
+    return mat_dir / unit_id / f"{topic_id}.json"
 
 
 def update_syllabus_topic_status(unit_id: str, topic_id: str, new_status: str):
@@ -411,7 +423,10 @@ class StudyGuruHandler(SimpleHTTPRequestHandler):
         self.wfile.write(body)
 
     def do_GET(self):
-        path = urlparse(self.path).path
+        parsed_url = urlparse(self.path)
+        path = parsed_url.path
+        query = parse_qs(parsed_url.query)
+        subject_id = query.get("subject", [""])[0] or None
 
         # Optional HTTPS redirect in production behind proxy
         if FORCE_HTTPS and self.headers.get("X-Forwarded-Proto", "").lower() == "http":
@@ -459,10 +474,15 @@ class StudyGuruHandler(SimpleHTTPRequestHandler):
             return
 
         if path == "/api/syllabus":
-            if not SYLLABUS_FILE.exists():
+            paths = subject_paths(subject_id)
+            if paths is None:
+                self._send_json(400, {"error": "Invalid subject id"})
+                return
+            syl_file, _ = paths
+            if not syl_file.exists():
                 self._send_json(404, {"error": "syllabus.json not found"})
                 return
-            data = json.loads(SYLLABUS_FILE.read_text(encoding="utf-8"))
+            data = json.loads(syl_file.read_text(encoding="utf-8"))
             self._send_json(200, data)
             return
 
@@ -482,10 +502,15 @@ class StudyGuruHandler(SimpleHTTPRequestHandler):
             return
 
         if path == "/api/materials":
+            paths = subject_paths(subject_id)
+            if paths is None:
+                self._send_json(400, {"error": "Invalid subject id"})
+                return
+            _, mat_dir = paths
             is_admin, _ = self._is_admin()
             summary = {}
-            if MATERIALS_DIR.exists():
-                for unit_dir in MATERIALS_DIR.iterdir():
+            if mat_dir.exists():
+                for unit_dir in mat_dir.iterdir():
                     if not unit_dir.is_dir():
                         continue
                     for mat_file in unit_dir.glob("*.json"):
@@ -510,7 +535,7 @@ class StudyGuruHandler(SimpleHTTPRequestHandler):
             parts = path.strip("/").split("/")
             if len(parts) == 4:
                 _, _, unit_id, topic_id = parts
-                target = material_path(unit_id, topic_id)
+                target = material_path(unit_id, topic_id, subject_id)
                 if target is None:
                     self._send_json(400, {"error": "Invalid unit or topic id"})
                     return
@@ -525,10 +550,62 @@ class StudyGuruHandler(SimpleHTTPRequestHandler):
                 self._send_json(200, data)
                 return
 
+        if path == "/api/tts":
+            q = (query.get("q", [""])[0] or "").strip()[:200]
+            lang = (query.get("lang", ["hi"])[0] or "hi").split("-")[0].lower()
+            if lang not in ("hi", "en"):
+                lang = "hi"
+            if not q:
+                self._send_json(400, {"error": "Missing text"})
+                return
+            cache_dir = DATA_DIR / "tts_cache"
+            cache_dir.mkdir(parents=True, exist_ok=True)
+            key = hashlib.sha256(f"{lang}:{q}".encode("utf-8")).hexdigest()[:24]
+            mp3_file = cache_dir / f"{key}.mp3"
+            if not mp3_file.exists():
+                tts_url = f"https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl={lang}&q={quote(q)}"
+                req = urllib.request.Request(tts_url, headers={"User-Agent": "Mozilla/5.0"})
+                try:
+                    with urllib.request.urlopen(req, timeout=10) as resp:
+                        mp3_bytes = resp.read()
+                    if mp3_bytes:
+                        mp3_file.write_bytes(mp3_bytes)
+                except Exception as exc:
+                    self._send_json(502, {"error": f"TTS fetch failed: {exc}"})
+                    return
+            audio_bytes = mp3_file.read_bytes()
+            self.send_response(200)
+            self.send_header("Content-Type", "audio/mpeg")
+            self.send_header("Content-Length", str(len(audio_bytes)))
+            self.send_header("Cache-Control", "public, max-age=86400")
+            self.end_headers()
+            self.wfile.write(audio_bytes)
+            return
+
+        if path.startswith("/api/dccn/audio/"):
+            topic_id = path.split("/")[-1]
+            if not SAFE_ID_RE.match(topic_id):
+                self._send_json(400, {"error": "Invalid topic id"})
+                return
+            audio_file = DATA_DIR / "dccn" / "audio" / f"{topic_id}.webm"
+            if not audio_file.exists():
+                self._send_json(404, {"error": "No custom audio"})
+                return
+            audio_bytes = audio_file.read_bytes()
+            self.send_response(200)
+            self.send_header("Content-Type", "audio/webm")
+            self.send_header("Content-Length", str(len(audio_bytes)))
+            self.end_headers()
+            self.wfile.write(audio_bytes)
+            return
+
         super().do_GET()
 
     def do_POST(self):
-        path = urlparse(self.path).path
+        parsed_url = urlparse(self.path)
+        path = parsed_url.path
+        query = parse_qs(parsed_url.query)
+        subject_id = query.get("subject", [""])[0] or None
         ip = self._client_ip()
 
         if path == "/api/auth/setup":
@@ -801,6 +878,37 @@ class StudyGuruHandler(SimpleHTTPRequestHandler):
                 update_syllabus_topic_status(unit_id, topic_id, status)
                 self._send_json(200, {"ok": True, "material": parsed})
                 return
+
+        if path == "/api/dccn/upload-pdf":
+            length = int(self.headers.get("Content-Length", "0") or 0)
+            if length <= 0 or length > 60 * 1024 * 1024:
+                self._send_json(400, {"error": "Invalid PDF size (max 60MB)"})
+                return
+            pdf_bytes = self.rfile.read(length)
+            if not pdf_bytes.startswith(b"%PDF"):
+                self._send_json(400, {"error": "Uploaded file is not a valid PDF"})
+                return
+            out_pdf = DATA_DIR / "dccn" / "dccn_notes.pdf"
+            out_pdf.parent.mkdir(parents=True, exist_ok=True)
+            out_pdf.write_bytes(pdf_bytes)
+            self._send_json(200, {"ok": True, "path": "data/dccn/dccn_notes.pdf", "bytes": len(pdf_bytes)})
+            return
+
+        if path.startswith("/api/dccn/audio/"):
+            topic_id = path.split("/")[-1]
+            if not SAFE_ID_RE.match(topic_id):
+                self._send_json(400, {"error": "Invalid topic id"})
+                return
+            length = int(self.headers.get("Content-Length", "0") or 0)
+            if length <= 0 or length > 25 * 1024 * 1024:
+                self._send_json(400, {"error": "Invalid audio size (max 25MB)"})
+                return
+            audio_bytes = self.rfile.read(length)
+            out_audio = DATA_DIR / "dccn" / "audio" / f"{topic_id}.webm"
+            out_audio.parent.mkdir(parents=True, exist_ok=True)
+            out_audio.write_bytes(audio_bytes)
+            self._send_json(200, {"ok": True, "topicId": topic_id, "bytes": len(audio_bytes)})
+            return
 
         self._send_json(404, {"error": "Not found"})
 

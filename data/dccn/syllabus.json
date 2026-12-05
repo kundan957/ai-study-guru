@@ -1,0 +1,213 @@
+{
+  "courseTitle": "DCCN (Data Communication & Computer Networks)",
+  "courseTitleHi": "डेटा कम्युनिकेशन एवं कंप्यूटर नेटवर्क",
+  "lastUpdated": "2026-12-05T07:45:00+00:00",
+  "units": [
+    {
+      "id": "unit-1",
+      "number": 1,
+      "title": "Unit-1.0 Data Communication and Transmission",
+      "titleHi": "यूनिट 1.0 — डेटा कम्युनिकेशन और ट्रांसमिशन",
+      "status": "complete",
+      "incompleteReason": "",
+      "topics": [
+        {
+          "id": "dccn-u1-t1",
+          "code": "1.1",
+          "title": "Process of Data Communication and its Components (Message, Sender, Receiver, Transmission Medium, Protocol)",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u1-t2",
+          "code": "1.2",
+          "title": "Protocol & Key Elements (Syntax, Semantics, Timing), Standards & Organizations (ISO, ITU-T, IEEE, ANSI, SCC), Data Transmission Rate, Baud Rate & Bit Rate (bps)",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u1-t3",
+          "code": "1.3",
+          "title": "Mode of Communication: Simplex, Half Duplex, and Full Duplex",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u1-t4",
+          "code": "1.4",
+          "title": "Analog and Digital Signal Transmission, Conversion Process (ADC: Sampling, Quantization, Encoding & DAC)",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u1-t5",
+          "code": "1.5",
+          "title": "Fundamentals, Need & Applications of Computer Network, Network Architecture (Peer-to-Peer vs Client-Server)",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u1-t6",
+          "code": "1.6",
+          "title": "Communication Media: Guided (Twisted Pair, Coaxial, Fiber-Optic) & Unguided (Radio Wave, Microwave, Infrared, Satellite)",
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "unit-2",
+      "number": 2,
+      "title": "Unit-2.0 Data Link Layer",
+      "titleHi": "यूनिट 2.0 — डेटा लिंक लेयर",
+      "status": "complete",
+      "incompleteReason": "",
+      "topics": [
+        {
+          "id": "dccn-u2-t1",
+          "code": "2.1",
+          "title": "Errors & Types of Errors (Single-Bit, Multiple-Bit, Burst Error), Redundancy, Error Detection vs Error Correction (FEC)",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u2-t2",
+          "code": "2.2",
+          "title": "Block Coding & Error Techniques: Simple Parity, 2D Parity, Checksum, CRC (Cyclic Redundancy Check), Hamming Distance & Correction",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u2-t3",
+          "code": "2.3",
+          "title": "Framing: Character-Oriented Protocol, Byte Stuffing & Unstuffing, Fixed Size Framing (ATM 53-Byte Cell) & Variable Size Framing",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u2-t4",
+          "code": "2.4",
+          "title": "Flow Control & Error Control (Simplest, Stop-and-Wait, Go-Back-N, Selective Repeat, Piggybacking) & Point-to-Point Protocol (PPP)",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u2-t5",
+          "code": "2.5",
+          "title": "Multiple Access & Random Access Protocols (ALOHA, CSMA, CSMA/CD, CSMA/CA) and Channelization (FDMA, TDMA, CDMA)",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u2-t6",
+          "code": "2.6",
+          "title": "Ethernet (Bridge, Switched, Fast 100 Mbps, Gigabit 1000 Mbps) and Connecting Devices (Hub, Switch, Router/Gateway)",
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "unit-3",
+      "number": 3,
+      "title": "Unit-3.0 Network Layer",
+      "titleHi": "यूनिट 3.0 — नेटवर्क लेयर",
+      "status": "complete",
+      "incompleteReason": "",
+      "topics": [
+        {
+          "id": "dccn-u3-t1",
+          "code": "3.1",
+          "title": "IPv4 Logical Addressing & Anatomy (32-Bit, 4 Octets, Binary & Dotted-Decimal Notation, Network + Host ID, Classful Addressing A–E)",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u3-t2",
+          "code": "3.2",
+          "title": "Subnetting, Supernetting and Network Address Translation (NAT: Static, Dynamic, PAT)",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u3-t3",
+          "code": "3.3",
+          "title": "IPv6 (128-Bit Hexadecimal, Advantages, IPv4 vs IPv6 Comparison) & Tunneling in IPv6",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u3-t4",
+          "code": "3.4",
+          "title": "Address Mapping: Logical to Physical Address (ARP) & Physical to Logical Address (RARP)",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u3-t5",
+          "code": "3.5",
+          "title": "Router Forwarding Table & Routing Protocols: Unicast Routing vs Multicast Routing",
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "unit-4",
+      "number": 4,
+      "title": "Unit-4.0 Transport Layer",
+      "titleHi": "यूनिट 4.0 — ट्रांसपोर्ट लेयर",
+      "status": "complete",
+      "incompleteReason": "",
+      "topics": [
+        {
+          "id": "dccn-u4-t1",
+          "code": "4.1",
+          "title": "Process-to-Process Delivery: Client/Server Paradigm, Multiplexing & Demultiplexing",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u4-t2",
+          "code": "4.2",
+          "title": "Connection-Oriented vs Connectionless Service and Reliable vs Unreliable Service",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u4-t3",
+          "code": "4.3",
+          "title": "UDP (Header, Well-Known Ports, Pros/Cons, Use Cases) & TCP vs UDP Comparison (3-Way Handshake)",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u4-t4",
+          "code": "4.4",
+          "title": "Congestion Control: Open-Loop vs Closed-Loop Congestion Control Policies and Feedback",
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "unit-5",
+      "number": 5,
+      "title": "Unit-5.0 Application Layer",
+      "titleHi": "यूनिट 5.0 — एप्लीकेशन लेयर",
+      "status": "complete",
+      "incompleteReason": "",
+      "topics": [
+        {
+          "id": "dccn-u5-t1",
+          "code": "5.1",
+          "title": "DNS (Domain Name System): Hierarchy of Name Servers, Root Server, Primary (Master) & Secondary (Slave) Servers",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u5-t2",
+          "code": "5.2",
+          "title": "DNS in the Internet: Generic Domains (.com, .org, .edu), Country Domains (ccTLD .in, .us) & Inverse Domain (Reverse DNS)",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u5-t3",
+          "code": "5.3",
+          "title": "DNS Resolution: Resolver, Forward & Reverse Lookup, Recursive vs Iterative Resolution, Caching & TTL",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u5-t4",
+          "code": "5.4",
+          "title": "WWW Architecture, URL Structure, Cookies (Session, Persistent, Third-Party) & HTTP/HTTPS (Persistent vs Non-Persistent, Proxy Server)",
+          "status": "published"
+        },
+        {
+          "id": "dccn-u5-t5",
+          "code": "5.5",
+          "title": "DHCP (DORA Process & Parameters), Remote Logging (TELNET) & Electronic Mail Architecture (UA, MTA, MAA)",
+          "status": "published"
+        }
+      ]
+    }
+  ]
+}

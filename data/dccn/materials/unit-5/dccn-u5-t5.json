@@ -1,0 +1,91 @@
+{
+  "unitId": "unit-5",
+  "unitNumber": 5,
+  "topicId": "dccn-u5-t5",
+  "topicCode": "5.5",
+  "topicTitle": "DHCP (DORA Process & Parameters), Remote Logging (TELNET) & Electronic Mail Architecture (UA, MTA, MAA)",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:55:00+00:00",
+  "updatedAt": "2026-12-05T07:55:00+00:00",
+  "content": {
+    "definitionEn": "DHCP (Dynamic Host Configuration Protocol) automatically assigns IP addresses and network parameters (Subnet Mask, Default Gateway, DNS Server) using the 4-step DORA process (Discover, Offer, Request, Ack). TELNET is an application-layer remote login protocol (not secure). Electronic Email uses three agents: User Agent (UA), Message Transfer Agent (MTA), and Message Access Agent (MAA).",
+    "definitionHi": "DHCP नेटवर्क पर डिवाइस को स्वतः IP एड्रेस, सबनेट मास्क, डिफ़ॉल्ट गेटवे और DNS सर्वर प्रदान करता है (DORA प्रक्रिया: Discover, Offer, Request, Ack)। TELNET रिमोट लॉगिन प्रोटोकॉल है (पर सुरक्षित नहीं)। ई-मेल आर्किटेक्चर में User Agent (UA), Message Transfer Agent (MTA) और Message Access Agent (MAA) होते हैं।",
+    "explanationEn": "1. DHCP (Dynamic Host Configuration Protocol):\n• Automatically assigns IPv4/IPv6 addresses and network configuration parameters to devices so they can communicate.\n• 4-Step DORA Handshake (Client <-> Server):\n  1) Discover (Client -> Server)\n  2) Offer (Server -> Client)\n  3) Request (Client -> Server)\n  4) Ack (Server -> Client)\n• Parameters Configured: IP Address, Subnet Mask, Default Gateway, DNS Server.\n\n2. Remote Logging — TELNET (Teletype / Telecommunication Network):\n• Application-layer protocol allowing users to remotely access and manage another computer/device over TCP/IP (LAN or Internet) via a TELNET server.\n• Note: TELNET unlocks/accesses long-distance PCs, but is NOT secure (unencrypted).\n\n3. Electronic Email:\n• System allowing users to exchange digital messages over the internet or computer network.\n• Architecture of E-mail (3 Components):\n  1) User Agent (UA)\n  2) Message Transfer Agent (MTA)\n  3) Message Access Agent (MAA)",
+    "explanationHi": "1. DHCP:\n• स्वतः IP एड्रेस, सबनेट मास्क, डिफ़ॉल्ट गेटवे और DNS सर्वर असाइन करता है।\n• DORA चरण: Discover -> Offer -> Request -> Ack।\n\n2. रिमोट लॉगिंग (TELNET):\n• TCP/IP नेटवर्क पर किसी दूर स्थित कंप्यूटर (जैसे ऑफिस PC) को रिमोटली एक्सेस करने के लिए, लेकिन यह सुरक्षित (secure) नहीं है।\n\n3. इलेक्ट्रॉनिक ई-मेल (E-mail):\n• इंटरनेट पर डिजिटल संदेश भेजने की प्रणाली। इसके तीन मुख्य भाग हैं:\n  1) User Agent (UA)\n  2) Message Transfer Agent (MTA)\n  3) Message Access Agent (MAA)।",
+    "keyConcepts": [
+      {
+        "en": "DHCP DORA: Discover -> Offer -> Request -> Ack",
+        "hi": "DHCP DORA: Discover -> Offer -> Request -> Ack"
+      },
+      {
+        "en": "TELNET: Remote Login over TCP/IP (Not Secure)",
+        "hi": "TELNET: रिमोट लॉगिन (असुरक्षित)"
+      },
+      {
+        "en": "E-mail Architecture: UA, MTA, MAA",
+        "hi": "ई-मेल आर्किटेक्चर: UA, MTA, MAA"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Connecting Phone to Wi-Fi",
+        "en": "When you join a Wi-Fi network, DHCP's DORA process immediately gives your phone an IP, Subnet Mask, Default Gateway, and DNS Server.",
+        "hi": "Wi-Fi से जुड़ते ही DHCP (DORA) आपके फोन को IP, सबनेट मास्क, गेटवे और DNS दे देता है।"
+      }
+    ],
+    "mermaidDiagram": "sequenceDiagram\n  participant C as DHCP Client\n  participant S as DHCP Server\n  C->>S: 1. Discover\n  S-->>C: 2. Offer (IP + Mask + Gateway + DNS)\n  C->>S: 3. Request\n  S-->>C: 4. Ack",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What are the 4 steps of DHCP and what parameters does it assign?",
+        "answerEn": "Steps: Discover, Offer, Request, Ack (DORA). Parameters: IP Address, Subnet Mask, Default Gateway, DNS Server.",
+        "answerHi": "चरण: Discover, Offer, Request, Ack। पैरामीटर: IP एड्रेस, सबनेट मास्क, डिफ़ॉल्ट गेटवे, DNS सर्वर।"
+      },
+      {
+        "question": "Name the three components of E-mail architecture.",
+        "answerEn": "User Agent (UA), Message Transfer Agent (MTA), and Message Access Agent (MAA).",
+        "answerHi": "User Agent (UA), Message Transfer Agent (MTA) और Message Access Agent (MAA)।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain DHCP (with DORA diagram), TELNET, and Electronic Email architecture.",
+        "answerEn": "DHCP dynamically assigns IP, Subnet Mask, Default Gateway, and DNS via Discover -> Offer -> Request -> Ack. TELNET allows remote login to another PC/device over TCP/IP via a TELNET server, though it is not secure. Electronic Email enables digital messaging using three architectural agents: User Agent (UA), Message Transfer Agent (MTA), and Message Access Agent (MAA).",
+        "answerHi": "DHCP DORA प्रक्रिया (Discover, Offer, Request, Ack) से IP, सबनेट मास्क, गेटवे और DNS देता है। TELNET रिमोट लॉगिन कराता है पर सुरक्षित नहीं है। ई-मेल आर्किटेक्चर में UA, MTA और MAA तीन मुख्य घटक होते हैं।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "What is the correct order of DHCP messages?",
+        "options": [
+          "Offer, Discover, Ack, Request",
+          "Discover, Offer, Request, Ack",
+          "Request, Ack, Discover, Offer",
+          "Ack, Offer, Discover, Request"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "DORA: Discover -> Offer -> Request -> Ack.",
+        "explanationHi": "सही क्रम DORA है: Discover -> Offer -> Request -> Ack।"
+      },
+      {
+        "question": "Which statement about TELNET is true according to the notes?",
+        "options": [
+          "It is fully encrypted and secure",
+          "It is used for remote access over TCP/IP but is not secure",
+          "It assigns IP addresses",
+          "It translates domain names"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "TELNET allows remote access over TCP/IP, but is not secure.",
+        "explanationHi": "TELNET रिमोट एक्सेस देता है लेकिन सुरक्षित नहीं है।"
+      }
+    ]
+  }
+}

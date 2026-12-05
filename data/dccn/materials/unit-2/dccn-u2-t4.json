@@ -1,0 +1,91 @@
+{
+  "unitId": "unit-2",
+  "unitNumber": 2,
+  "topicId": "dccn-u2-t4",
+  "topicCode": "2.4",
+  "topicTitle": "Flow Control & Error Control (Simplest, Stop-and-Wait, Go-Back-N, Selective Repeat, Piggybacking) & Point-to-Point Protocol (PPP)",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:50:00+00:00",
+  "updatedAt": "2026-12-05T07:50:00+00:00",
+  "content": {
+    "definitionEn": "Flow Control manages the rate of data transmission so a fast sender does not overwhelm a slow receiver. Error Control detects and corrects errors during frame transmission. Protocols include Simplest Protocol (noiseless, no ACK), Stop-and-Wait, Go-Back-N, Selective Repeat, Piggybacking, and Point-to-Point Protocol (PPP).",
+    "definitionHi": "फ्लो कंट्रोल डेटा भेजने की गति को नियंत्रित करता है ताकि सेंडर रिसीवर को ओवरलोड न करे। एरर कंट्रोल ट्रांसमिशन के दौरान एरर को पकड़ता व ठीक करता है। मुख्य प्रोटोकॉल हैं: सिम्पलेस्ट, स्टॉप-एंड-वेट, गो-बैक-N, सेलेक्टिव रिपीट, पिगीबैकिंग और PPP।",
+    "explanationEn": "1. Simplest Protocol (Noiseless Channel): Unidirectional (simplex); sender sends frames continuously with no ACKs and no flow/error control.\n2. Stop-and-Wait: Sender sends 1 frame (F1) and waits for ACK before sending F2; if corrupted/lost (NACK), resends the frame.\n3. Go-Back-N: Sender can send multiple frames (F1..F6); if F5 fails (NACK F5), sender retransmits F5 and all subsequent frames.\n4. Selective Repeat: Only the specific damaged/lost frame (e.g., F5) is retransmitted; subsequent correctly received frames are kept.\n5. Piggybacking: Used in bidirectional communication—instead of sending separate ACKs, the acknowledgment is attached (piggybacked) onto an outgoing data frame (F + ACK).\n6. Point-to-Point Protocol (PPP): Data link layer protocol for direct connection between two nodes (computers, routers, switches) over a serial link. It provides: Framing, Error Detection, Authentication, and Network Layer protocol configuration.",
+    "explanationHi": "1. सिम्पलेस्ट प्रोटोकॉल (Noiseless): एक-तरफ़ा (सिम्पलेक्स); बिना किसी ACK, फ्लो या एरर कंट्रोल के डेटा भेजा जाता है।\n2. स्टॉप-एंड-वेट (Stop-and-Wait): सेंडर एक फ्रेम भेजकर ACK का इंतज़ार करता है; एरर (NACK) आने पर वही फ्रेम दोबारा भेजता है।\n3. गो-बैक-N (Go-Back-N): कई फ्रेम एक साथ भेजे जाते हैं; यदि F5 खराब हो तो F5 के बाद के सभी फ्रेम दोबारा भेजे जाते हैं।\n4. सेलेक्टिव रिपीट (Selective Repeat): केवल खराब हुआ फ्रेम (जैसे F5) ही दोबारा भेजा जाता है।\n5. पिगीबैकिंग (Piggybacking): दो-तरफ़ा कम्युनिकेशन में अलग ACK भेजने के बजाय ACK को आउटगोइंग डेटा फ्रेम (F + ACK) के साथ जोड़ दिया जाता है।\n6. PPP (Point-to-Point Protocol): सीरियल लिंक पर दो नोड्स के बीच सीधा कनेक्शन बनाता है; यह फ्रेमिंग, एरर डिटेक्शन, ऑथेंटिकेशन और नेटवर्क लेयर कॉन्फ़िगरेशन प्रदान करता है।",
+    "keyConcepts": [
+      {
+        "en": "Flow Control vs Error Control",
+        "hi": "फ्लो कंट्रोल बनाम एरर कंट्रोल"
+      },
+      {
+        "en": "Stop-and-Wait, Go-Back-N, Selective Repeat",
+        "hi": "स्टॉप-एंड-वेट, गो-बैक-N, सेलेक्टिव रिपीट"
+      },
+      {
+        "en": "Piggybacking (F + ACK) & PPP Services",
+        "hi": "पिगीबैकिंग (F + ACK) और PPP सेवाएं"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Piggybacking Efficiency",
+        "en": "When two computers chat simultaneously, attaching ACK to the reply frame saves bandwidth compared to sending separate ACK packets.",
+        "hi": "दो कंप्यूटरों की बातचीत में रिप्लाई फ्रेम के साथ ACK जोड़ने से बैंडविड्थ की बचत होती है।"
+      }
+    ],
+    "mermaidDiagram": "sequenceDiagram\n  participant S as Sender\n  participant R as Receiver\n  S->>R: Frame F1\n  R-->>S: ACK F1\n  S->>R: Frame F2 (or F2 + ACK in Piggybacking)",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is Piggybacking?",
+        "answerEn": "In bidirectional communication, attaching the acknowledgment (ACK) onto an outgoing data frame instead of sending a separate ACK.",
+        "answerHi": "दो-तरफ़ा कम्युनिकेशन में अलग ACK भेजने के बजाय आउटगोइंग डेटा फ्रेम के साथ ACK जोड़ना।"
+      },
+      {
+        "question": "List four functions provided by PPP.",
+        "answerEn": "Framing, Error Detection, Authentication, and Network Layer protocol configuration.",
+        "answerHi": "फ्रेमिंग, एरर डिटेक्शन, ऑथेंटिकेशन और नेटवर्क लेयर प्रोटोकॉल कॉन्फ़िगरेशन।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Compare Stop-and-Wait, Go-Back-N, and Selective Repeat protocols, and explain PPP.",
+        "answerEn": "In Stop-and-Wait, the sender transmits one frame and waits for an ACK. In Go-Back-N, multiple frames are sent in a window, and if one frame fails, it and all following frames are resent. In Selective Repeat, only the specific failed frame is retransmitted. PPP (Point-to-Point Protocol) establishes direct serial links between two nodes and provides framing, error detection, authentication, and network-layer configuration.",
+        "answerHi": "स्टॉप-एंड-वेट में एक फ्रेम भेजकर ACK का इंतज़ार होता है। गो-बैक-N में गलती होने पर उस फ्रेम से आगे के सभी फ्रेम दोबारा भेजे जाते हैं, जबकि सेलेक्टिव रिपीट में केवल खराब फ्रेम ही दोबारा भेजा जाता है। PPP सीरियल लिंक पर फ्रेमिंग, एरर डिटेक्शन, ऑथेंटिकेशन और नेटवर्क कॉन्फ़िगरेशन देता है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which protocol retransmits ONLY the damaged frame without resending subsequent frames?",
+        "options": [
+          "Simplest",
+          "Stop-and-Wait",
+          "Go-Back-N",
+          "Selective Repeat"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "Selective Repeat only resends the specific frame that had a NACK/timeout.",
+        "explanationHi": "सेलेक्टिव रिपीट केवल उसी एक खराब फ्रेम को दोबारा भेजता है।"
+      },
+      {
+        "question": "Attaching an ACK to an outgoing data frame is called:",
+        "options": [
+          "Framing",
+          "Piggybacking",
+          "Stuffing",
+          "Tunneling"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Piggybacking combines outgoing data and acknowledgment in one frame.",
+        "explanationHi": "आउटगोइंग डेटा के साथ ACK भेजने को पिगीबैकिंग कहते हैं।"
+      }
+    ]
+  }
+}

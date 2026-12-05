@@ -1,0 +1,91 @@
+{
+  "unitId": "unit-1",
+  "unitNumber": 1,
+  "topicId": "dccn-u1-t6",
+  "topicCode": "1.6",
+  "topicTitle": "Communication Media: Guided (Twisted Pair, Coaxial, Fiber-Optic) & Unguided (Radio Wave, Microwave, Infrared, Satellite)",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:50:00+00:00",
+  "updatedAt": "2026-12-05T07:50:00+00:00",
+  "content": {
+    "definitionEn": "Guided (Wired) transmission media use physical cables like Twisted Pair, Coaxial, and Fiber-Optic cables to confine and direct signals. Unguided (Wireless) transmission media transmit electromagnetic signals through air or space without physical conductors, including Radio Waves, Microwaves, Infrared Waves, and Satellite Communication.",
+    "definitionHi": "गाइडेड (वायर्ड) मीडिया भौतिक केबल (ट्विस्टेड पेयर, कोएक्सियल, फाइबर-ऑप्टिक) का उपयोग करके सिग्नल को निर्देशित करती है। अनगाइडेड (वायरलेस) मीडिया बिना किसी तार के हवा या अंतरिक्ष के माध्यम से सिग्नल भेजती है, जैसे रेडियो वेव, माइक्रोवेव, इन्फ्रारेड और सैटेलाइट कम्युनिकेशन।",
+    "explanationEn": "Guided Transmission Media:\n1. Twisted Pair Cable: Two insulated copper wires twisted around each other inside a sheath to minimize electromagnetic interference (EMI) from external sources.\n2. Coaxial Cable: A central copper conductor surrounded by an insulating layer, a braided metallic shield/conductor, and an outer protective physical cover.\n3. Fiber-Optic Cable: Transmits data as pulses of light through thin strands of glass or plastic fiber.\n\nUnguided Transmission Media:\n1. Radio Wave (300 KHz – 300 GHz): Electromagnetic waves that can travel through air and walls; used for long-range wireless broadcast communication (AM/FM, cordless phones).\n2. Microwave (1 GHz – 300 GHz): High-frequency radio waves used for point-to-point Line-of-Sight (LOS) communication between two antennas; high data rate (cellular networks, satellite, radar).\n3. Infrared (IR) Wave: Frequencies just below visible light; used for short-range communication (remote control, wireless keyboard/mouse).\n4. Satellite Communication: Uses artificial satellites orbiting the Earth to relay data signals between distant locations (DTH TV broadcasting, GPS navigation, internet & military communication).",
+    "explanationHi": "गाइडेड (वायर्ड) ट्रांसमिशन मीडिया:\n1. ट्विस्टेड पेयर केबल: बाहरी विद्युत-चुंबकीय हस्तक्षेप (EMI) को कम करने के लिए दो इंसुलेटेड तांबे के तारों को आपस में मरोड़कर बनाया जाता है।\n2. कोएक्सियल केबल: बीच में तांबे का कंडक्टर, उसके ऊपर इंसुलेटर, फिर जालीदार मेटल शील्ड और सबसे बाहर सुरक्षात्मक कवर होता है।\n3. फाइबर-ऑप्टिक केबल: कांच या प्लास्टिक के पतले रेशों के माध्यम से प्रकाश की तरंगों (light pulses) के रूप में डेटा भेजती है।\n\nअनगाइडेड (वायरलेस) ट्रांसमिशन मीडिया:\n1. रेडियो वेव (300 KHz – 300 GHz): हवा और दीवारों को पार कर सकती हैं; AM/FM रेडियो और कॉर्डलेस फोन में उपयोग।\n2. माइक्रोवेव (1 GHz – 300 GHz): दो एंटीना के बीच सीधी रेखा (Line-of-Sight) में पॉइंट-टू-पॉइंट कम्युनिकेशन; सेलुलर नेटवर्क व रडार में उपयोग।\n3. इन्फ्रारेड (IR): दृश्य प्रकाश से कम आवृत्ति; कम दूरी के लिए जैसे टीवी रिमोट, वायरलेस कीबोर्ड/माउस।\n4. सैटेलाइट कम्युनिकेशन: पृथ्वी की परिक्रमा करने वाले उपग्रहों से लंबी दूरी तक सिग्नल भेजना (DTH टीवी, GPS नेविगेशन, इंटरनेट और सैन्य संचार)।",
+    "keyConcepts": [
+      {
+        "en": "Guided: Twisted Pair, Coaxial, Fiber-Optic",
+        "hi": "गाइडेड: ट्विस्टेड पेयर, कोएक्सियल, फाइबर-ऑप्टिक"
+      },
+      {
+        "en": "Unguided: Radio (300KHz-300GHz), Microwave (1-300GHz, LOS)",
+        "hi": "अनगाइडेड: रेडियो, माइक्रोवेव (LOS)"
+      },
+      {
+        "en": "Infrared (Short Range) & Satellite (DTH, GPS)",
+        "hi": "इन्फ्रारेड (कम दूरी) और सैटेलाइट (DTH, GPS)"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "TV Remote vs DTH Dish",
+        "en": "Your TV remote uses Infrared (short-range), while the DTH dish on your roof receives Satellite Microwave signals.",
+        "hi": "टीवी रिमोट इन्फ्रारेड का उपयोग करता है, जबकि छत की छतरी (DTH) सैटेलाइट सिग्नल प्राप्त करती है।"
+      }
+    ],
+    "mermaidDiagram": "flowchart TD\n  M[Communication Media] --> G[Guided / Wired]\n  M --> U[Unguided / Wireless]\n  G --> TP[Twisted Pair]\n  G --> CX[Coaxial Cable]\n  G --> FO[Fiber-Optic Cable]\n  U --> RW[Radio Wave]\n  U --> MW[Microwave LOS]\n  U --> IR[Infrared]\n  U --> SAT[Satellite]",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "Why are wires twisted in a Twisted Pair cable?",
+        "answerEn": "To minimize electromagnetic interference (EMI) from external sources.",
+        "answerHi": "बाहरी विद्युत-चुंबकीय हस्तक्षेप (EMI) को कम करने के लिए।"
+      },
+      {
+        "question": "What is Line-of-Sight (LOS) communication?",
+        "answerEn": "Communication where transmitting and receiving antennas must face each other along a clear straight path without obstacles, used in Microwave transmission.",
+        "answerHi": "माइक्रोवेव में सेंडर और रिसीवर एंटीना को बिना बाधा के एक सीधी रेखा में होना ज़रूरी होता है।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Classify Communication Media into Guided and Unguided media and explain each type briefly.",
+        "answerEn": "Guided media use physical paths: Twisted Pair (two twisted copper wires reducing EMI), Coaxial (copper core + insulator + braided metal shield + outer jacket), and Fiber-Optic (glass/plastic strands carrying light pulses). Unguided media use wireless space: Radio Waves (300 KHz–300 GHz, penetrate walls, AM/FM), Microwaves (1–300 GHz, Line-of-Sight, cellular/radar), Infrared (short-range, remotes), and Satellite (orbiting relays for DTH, GPS, military).",
+        "answerHi": "गाइडेड मीडिया में ट्विस्टेड पेयर (EMI कम करने के लिए मुड़े तार), कोएक्सियल (कॉपर कोर व मेटल शील्ड) और फाइबर-ऑप्टिक (प्रकाश पल्स द्वारा डेटा) आते हैं। अनगाइडेड में रेडियो वेव (दीवार पार करती हैं), माइक्रोवेव (LOS, सेलुलर), इन्फ्रारेड (रिमोट) और सैटेलाइट (DTH, GPS) शामिल हैं।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which guided medium transmits data as pulses of light?",
+        "options": [
+          "Twisted Pair",
+          "Coaxial Cable",
+          "Fiber-Optic Cable",
+          "Radio Wave"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Fiber-optic cables transmit light pulses through glass or plastic strands.",
+        "explanationHi": "फाइबर-ऑप्टिक केबल कांच या प्लास्टिक के रेशों से प्रकाश के रूप में डेटा भेजती है।"
+      },
+      {
+        "question": "Which unguided wave is used in TV remote controls?",
+        "options": [
+          "Radio Wave",
+          "Microwave",
+          "Infrared (IR)",
+          "Satellite"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Infrared waves are used for short-range line-of-sight devices like TV remotes.",
+        "explanationHi": "इन्फ्रारेड तरंगों का उपयोग टीवी रिमोट जैसे कम दूरी के उपकरणों में होता है।"
+      }
+    ]
+  }
+}

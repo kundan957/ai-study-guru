@@ -1,0 +1,87 @@
+{
+  "unitId": "unit-2",
+  "unitNumber": 2,
+  "topicId": "dccn-u2-t5",
+  "topicCode": "2.5",
+  "topicTitle": "Multiple Access & Random Access Protocols (ALOHA, CSMA, CSMA/CD, CSMA/CA) and Channelization (FDMA, TDMA, CDMA)",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:50:00+00:00",
+  "updatedAt": "2026-12-05T07:50:00+00:00",
+  "content": {
+    "definitionEn": "Multiple Access Protocols regulate how stations share a common communication channel. Random Access Protocols include ALOHA, CSMA, CSMA/CD (Collision Detection, used in Ethernet), and CSMA/CA (Collision Avoidance, used in Wi-Fi). Channelization divides the channel by Frequency (FDMA), Time (TDMA), or Code (CDMA).",
+    "definitionHi": "मल्टीपल एक्सेस प्रोटोकॉल तय करते हैं कि कई स्टेशन एक साझा चैनल का उपयोग कैसे करें। रैंडम एक्सेस में ALOHA, CSMA, CSMA/CD (ईथरनेट) और CSMA/CA आते हैं। चैनलाइज़ेशन में FDMA (फ्रीक्वेंसी), TDMA (समय) और CDMA (कोड) शामिल हैं।",
+    "explanationEn": "Random Access Protocols:\n1. ALOHA (developed at Univ. of Hawaii): A station immediately transmits its frame; if it collides, it waits and retransmits with probability p.\n2. CSMA (Carrier Sense Multiple Access): 'Listen before talk'—a node senses the channel and does not send if another node is already transmitting.\n3. CSMA/CD (Collision Detection, e.g., Ethernet): Listens while transmitting; stops immediately if interference/collision is detected. States: Contention, Transmission, or Idle.\n4. CSMA/CA (Collision Avoidance): Uses Interframe Space (IFS), Contention Window (binary exponential backoff), and timeout to avoid collisions.\n\nChannelization:\n1. FDMA (Frequency Division Multiple Access): Total bandwidth is divided into multiple frequency bands (e.g., 30 channels); each user gets a unique frequency simultaneously (used in 1G analog mobile).\n2. TDMA (Time Division Multiple Access): Stations share the same frequency by taking turns in assigned time slots (Slot 1..N); TDMA frame repeats cyclically (used in 2G/3G).\n3. CDMA (Code Division Multiple Access): Allows multiple users to share the same frequency band simultaneously using unique codes (used in digital cellular/3G-4G).",
+    "explanationHi": "रैंडम एक्सेस प्रोटोकॉल:\n1. ALOHA (हवाई विश्वविद्यालय): स्टेशन बिना जांचे तुरंत फ्रेम भेजता है; टकराव (collision) होने पर दोबारा भेजता है।\n2. CSMA: 'बोलने से पहले सुनना'—चैनल खाली होने पर ही डेटा भेजता है।\n3. CSMA/CD (ईथरनेट): भेजते समय भी सुनता है और टकराव होते ही ट्रांसमिशन रोक देता है।\n4. CSMA/CA: टकराव से बचने के लिए IFS और कंटेंशन विंडो (binary exponential) का उपयोग करता है।\n\nचैनलाइज़ेशन:\n1. FDMA: कुल बैंडविड्थ को अलग-अलग फ्रीक्वेंसी बैंड में बांटा जाता है (1G मोबाइल नेटवर्क)।\n2. TDMA: एक ही चैनल को टाइम स्लॉट्स (Slot 1..N) में बांटा जाता है; हर यूज़र अपनी बारी पर भेजता है (2G/3G)।\n3. CDMA: सभी यूज़र एक ही समय और एक ही फ्रीक्वेंसी बैंड पर अलग-अलग कोड के साथ डेटा भेजते हैं।",
+    "keyConcepts": [
+      {
+        "en": "ALOHA, CSMA, CSMA/CD (Ethernet), CSMA/CA",
+        "hi": "ALOHA, CSMA, CSMA/CD (ईथरनेट), CSMA/CA"
+      },
+      {
+        "en": "FDMA (Frequency), TDMA (Time Slots), CDMA (Codes)",
+        "hi": "FDMA (फ्रीक्वेंसी), TDMA (टाइम स्लॉट), CDMA (कोड)"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Ethernet vs 1G/2G Mobile",
+        "en": "Wired Ethernet uses CSMA/CD to detect collisions, 1G mobile used FDMA frequency channels, and 2G used TDMA time slots.",
+        "hi": "वायर्ड ईथरनेट CSMA/CD उपयोग करता है, 1G मोबाइल FDMA और 2G मोबाइल TDMA उपयोग करता था।"
+      }
+    ],
+    "mermaidDiagram": "flowchart TD\n  MAP[Multiple Access Protocols] --> RA[Random Access]\n  MAP --> CH[Channelization]\n  RA --> AL[ALOHA]\n  RA --> CS[CSMA]\n  RA --> CD[CSMA/CD - Ethernet]\n  RA --> CA[CSMA/CA]\n  CH --> FD[FDMA - Frequency]\n  CH --> TD[TDMA - Time Slots]\n  CH --> CM[CDMA - Unique Codes]",
+    "numericalExample": {
+      "applicable": false,
+      "problemEn": "",
+      "problemHi": "",
+      "solutionSteps": []
+    },
+    "shortQuestions": [
+      {
+        "question": "What is the basic rule of CSMA?",
+        "answerEn": "Carrier Sense ('listen before talk'): a node senses the medium and does not transmit if another node is already sending.",
+        "answerHi": "कैरियर सेंस ('बोलने से पहले सुनना'): यदि कोई और भेज रहा है तो नोड इंतज़ार करता है।"
+      },
+      {
+        "question": "Differentiate between FDMA, TDMA, and CDMA.",
+        "answerEn": "FDMA divides bandwidth into frequency bands, TDMA divides time into repeating time slots, and CDMA lets all users share the same band simultaneously using unique codes.",
+        "answerHi": "FDMA बैंडविड्थ को फ्रीक्वेंसी में, TDMA समय को स्लॉट्स में बांटता है, और CDMA कोड्स के ज़रिए एक साथ एक ही बैंड साझा करता है।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain Random Access Protocols (ALOHA, CSMA, CSMA/CD, CSMA/CA) and Channelization (FDMA, TDMA, CDMA).",
+        "answerEn": "Random Access: ALOHA transmits immediately and retransmits on collision. CSMA senses the carrier first. CSMA/CD (used in Ethernet) stops transmission upon detecting a collision. CSMA/CA avoids collisions using IFS and binary exponential contention windows. Channelization: FDMA assigns unique frequency bands (1G), TDMA assigns cyclic time slots (2G/3G), and CDMA allows simultaneous transmission on the same band using distinct codes.",
+        "answerHi": "रैंडम एक्सेस में ALOHA तुरंत भेजता है, CSMA पहले चैनल सुनता है, CSMA/CD (ईथरनेट) टकराव होने पर रुकता है और CSMA/CA टकराव से बचता है। चैनलाइज़ेशन में FDMA अलग फ्रीक्वेंसी (1G), TDMA टाइम स्लॉट्स (2G/3G) और CDMA कोड्स का उपयोग करता है।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which protocol is a classic example of CSMA/CD?",
+        "options": [
+          "1G Mobile",
+          "Ethernet",
+          "ALOHA",
+          "Satellite DTH"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Traditional wired Ethernet uses CSMA/CD.",
+        "explanationHi": "ईथरनेट CSMA/CD का प्रमुख उदाहरण है।"
+      },
+      {
+        "question": "In which channelization method are users assigned repeating time slots?",
+        "options": [
+          "FDMA",
+          "TDMA",
+          "CDMA",
+          "ALOHA"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "TDMA (Time Division Multiple Access) allocates time slots in a repeating frame.",
+        "explanationHi": "TDMA में प्रत्येक स्टेशन को दोहराए जाने वाले टाइम स्लॉट्स मिलते हैं।"
+      }
+    ]
+  }
+}

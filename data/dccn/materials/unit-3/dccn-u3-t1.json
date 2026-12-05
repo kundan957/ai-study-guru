@@ -1,0 +1,95 @@
+{
+  "unitId": "unit-3",
+  "unitNumber": 3,
+  "topicId": "dccn-u3-t1",
+  "topicCode": "3.1",
+  "topicTitle": "IPv4 Logical Addressing & Anatomy (32-Bit, 4 Octets, Binary & Dotted-Decimal Notation, Network + Host ID, Classful Addressing A–E)",
+  "status": "published",
+  "verificationStatus": "Published",
+  "model": "handwritten-pdf-verified",
+  "generatedAt": "2026-12-05T07:55:00+00:00",
+  "updatedAt": "2026-12-05T07:55:00+00:00",
+  "content": {
+    "definitionEn": "An IPv4 address is a 32-bit (4 bytes / 4 octets) logical address at the Network Layer used to uniquely identify a device on an IP network. It is divided into a Network portion and a Host portion using a subnet mask, written in Binary or Dotted-Decimal notation, and historically grouped into 5 classes (A, B, C, D, E).",
+    "definitionHi": "IPv4 एड्रेस नेटवर्क लेयर पर 32-बिट (4 बाइट / 4 ऑक्टेट) का लॉजिकल पता है जो IP नेटवर्क पर किसी डिवाइस की अनूठी पहचान करता है। इसे सबनेट मास्क की मदद से नेटवर्क हिस्से और होस्ट हिस्से में बांटा जाता है, डॉटेड-डेसिमल फॉर्मेट में लिखा जाता है, और 5 क्लासेस (A–E) में विभाजित किया जाता है।",
+    "explanationEn": "IPv4 Address Anatomy:\n• 32 binary bits broken into 4 octets (1 octet = 8 bits = 1 byte).\n• Each octet is converted to decimal and separated by a dot (Dotted-Decimal format), e.g., `11000000.10101000.00000001.10000011` = `192.168.1.131`.\n• Two Parts (like Street Name + House Number):\n  - Network Address: Uniquely identifies each network (e.g., Street: Wilshire Drive).\n  - Host Address: Uniquely identifies each machine on a network (e.g., House: 7862).\n\nNotation:\n• Binary Notation: 32 bits or 4 bytes (e.g., `10000000 00001011 00000011 00011111`).\n• Dotted-Decimal Notation: Compact and easy to read (e.g., `128.11.3.31`).\n\nClassful Addressing (5 Classes by First Byte):\n• Class A: Binary `0...` | First Byte: `0 – 127`\n• Class B: Binary `10...` | First Byte: `128 – 191`\n• Class C: Binary `110...` | First Byte: `192 – 223`\n• Class D: Binary `1110...` | First Byte: `224 – 239`\n• Class E: Binary `1111...` | First Byte: `240 – 255`",
+    "explanationHi": "IPv4 एड्रेस संरचना:\n• 32 बिट्स को 4 ऑक्टेट (1 ऑक्टेट = 8 बिट = 1 बाइट) में बांटा जाता है।\n• प्रत्येक ऑक्टेट को दशमलव में बदलकर डॉट (.) से अलग किया जाता है, जैसे `192.168.1.131`।\n• दो भाग: नेटवर्क एड्रेस (गली का नाम) और होस्ट एड्रेस (मकान नंबर)।\n\nक्लासफुल एड्रेसिंग (पहले बाइट के आधार पर 5 क्लास):\n• Class A (`0...`): `0 – 127`\n• Class B (`10...`): `128 – 191`\n• Class C (`110...`): `192 – 223`\n• Class D (`1110...`): `224 – 239`\n• Class E (`1111...`): `240 – 255`",
+    "keyConcepts": [
+      {
+        "en": "32 Bits = 4 Bytes = 4 Octets (Dotted Decimal)",
+        "hi": "32 बिट्स = 4 बाइट्स = 4 ऑक्टेट"
+      },
+      {
+        "en": "Network Address + Host Address = IP Address",
+        "hi": "नेटवर्क एड्रेस + होस्ट एड्रेस = IP एड्रेस"
+      },
+      {
+        "en": "Classful Addressing: Class A (0-127) to E (240-255)",
+        "hi": "क्लासफुल एड्रेसिंग: Class A से E"
+      }
+    ],
+    "practicalExamples": [
+      {
+        "title": "Class Identification",
+        "en": "227.12.14.87 -> Class D (224-239); 193.14.56.22 -> Class C (192-223); 14.23.120.8 -> Class A (0-127).",
+        "hi": "227.12.14.87 (Class D), 193.14.56.22 (Class C), 14.23.120.8 (Class A)।"
+      }
+    ],
+    "mermaidDiagram": "flowchart TD\n  IP[32-bit IPv4 Address] --> NET[Network Portion]\n  IP --> HOST[Host Portion]\n  IP --> CLS[Classful Ranges]\n  CLS --> A[Class A: 0-127]\n  CLS --> B[Class B: 128-191]\n  CLS --> C[Class C: 192-223]\n  CLS --> D[Class D: 224-239]\n  CLS --> E[Class E: 240-255]",
+    "numericalExample": {
+      "applicable": true,
+      "problemEn": "Find the class of each IPv4 address: (a) 227.12.14.87, (b) 193.14.56.22, (c) 14.23.120.8.",
+      "problemHi": "प्रत्येक IPv4 एड्रेस की क्लास बताएं: (a) 227.12.14.87, (b) 193.14.56.22, (c) 14.23.120.8।",
+      "solutionSteps": [
+        "(a) First byte = 227 (lies in 224–239) -> Class D",
+        "(b) First byte = 193 (lies in 192–223) -> Class C",
+        "(c) First byte = 14 (lies in 0–127) -> Class A"
+      ]
+    },
+    "shortQuestions": [
+      {
+        "question": "How many bits and octets are in an IPv4 address?",
+        "answerEn": "32 bits, divided into 4 octets (4 bytes) of 8 bits each.",
+        "answerHi": "32 बिट्स, जो 8-8 बिट के 4 ऑक्टेट (4 बाइट) में बंटे होते हैं।"
+      },
+      {
+        "question": "What are the two parts of an IP address?",
+        "answerEn": "Network address (identifies the network) and Host address (identifies the specific machine on that network).",
+        "answerHi": "नेटवर्क एड्रेस और होस्ट एड्रेस।"
+      }
+    ],
+    "longQuestions": [
+      {
+        "question": "Explain IPv4 address anatomy, notations (binary and dotted-decimal), and Classful Addressing (Classes A to E).",
+        "answerEn": "An IPv4 address is 32 bits (4 bytes/octets) split into Network and Host portions. It can be written in Binary (32 bits) or Dotted-Decimal (4 decimal numbers separated by dots, e.g., 192.168.1.131). Classful addressing divides the first byte into 5 classes: Class A (0–127, 0...), Class B (128–191, 10...), Class C (192–223, 110...), Class D (224–239, 1110...), and Class E (240–255, 1111...).",
+        "answerHi": "IPv4 एड्रेस 32-बिट का होता है (4 ऑक्टेट)। इसे बाइनरी या डॉटेड-डेसिमल में लिखते हैं। क्लासफुल एड्रेसिंग में पहला बाइट 5 क्लासेस में बंटा है: Class A (0-127), B (128-191), C (192-223), D (224-239) और E (240-255)।"
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "Which class does the IP address 193.14.56.22 belong to?",
+        "options": [
+          "Class A",
+          "Class B",
+          "Class C",
+          "Class D"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "First octet 193 falls in 192–223, which is Class C.",
+        "explanationHi": "पहला ऑक्टेट 193 (192–223) Class C में आता है।"
+      },
+      {
+        "question": "1 octet in IPv4 equals:",
+        "options": [
+          "4 bits",
+          "8 bits",
+          "16 bits",
+          "32 bits"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "1 octet = 8 bits = 1 byte.",
+        "explanationHi": "1 ऑक्टेट = 8 बिट्स = 1 बाइट।"
+      }
+    ]
+  }
+}
